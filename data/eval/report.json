@@ -1,0 +1,27 @@
+{
+ "generated_at": "2026-11-13 16:10:28",
+ "eval_set": 412,
+ "embed_backend": "local",
+ "llm_backend": "mock",
+ "indexed_chunks": 12103,
+ "status_accuracy": 1.0,
+ "retrieval_hit_rate": 1.0,
+ "citation_rate": 1.0,
+ "ok_answers": 398,
+ "avg_embed_search_ms": 30.77,
+ "avg_total_ms": 32.26,
+ "duration_s": 37.4,
+ "misses": [],
+ "targets": {
+  "retrieval_hit_rate": 0.9,
+  "status_accuracy": 0.95,
+  "citation_rate": 0.98,
+  "avg_embed_search_ms": 150
+ },
+ "pass": {
+  "retrieval_hit_rate": true,
+  "status_accuracy": true,
+  "citation_rate": true,
+  "embed_search_latency": true
+ }
+}

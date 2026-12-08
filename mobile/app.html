@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#0F6E56">
+<link rel="manifest" href="/manifest.json">
+<link rel="apple-touch-icon" href="/icon.png">
+<title>医药问答 · 方案 B</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#f4f6f8;color:#1c2430;
+  font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  padding-bottom:env(safe-area-inset-bottom)}
+header{position:sticky;top:0;z-index:5;background:linear-gradient(135deg,#0F6E56,#1D9E75);
+  color:#fff;padding:calc(14px + env(safe-area-inset-top)) 16px 15px;border-radius:0 0 18px 18px}
+header h1{margin:0;font-size:17px;font-weight:650;letter-spacing:.2px}
+header p{margin:4px 0 0;font-size:11.5px;opacity:.88}
+.state{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap;font-size:11px}
+.state span{background:rgba(255,255,255,.18);border-radius:999px;padding:3px 9px}
+main{padding:13px 13px 92px}
+.card{background:#fff;border-radius:14px;padding:13px;margin-bottom:11px;
+  box-shadow:0 2px 10px rgba(16,24,40,.05)}
+.card h2{font-size:11.5px;color:#62707f;font-weight:650;margin:0 0 8px;letter-spacing:.6px}
+.ask{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #e4e9ef;
+  padding:9px 11px calc(9px + env(safe-area-inset-bottom));display:flex;gap:8px}
+input{flex:1;padding:12px 13px;border:1px solid #e4e9ef;border-radius:12px;font-size:15px;
+  outline:none;background:#f7f9fb;color:#1c2430;font-family:inherit}
+input:focus{border-color:#0F6E56;background:#fff}
+button{border:0;border-radius:12px;background:#0F6E56;color:#fff;font-size:14px;
+  padding:0 17px;font-weight:600;font-family:inherit}
+button:active{opacity:.85}
+button:disabled{opacity:.55}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.tag{font-size:11px;padding:2px 8px;border-radius:999px;background:#eef1f4;color:#62707f}
+.tag.ok{background:rgba(29,158,117,.13);color:#0F6E56}
+.tag.empty{background:rgba(199,119,0,.13);color:#9a6700}
+.tag.safety{background:rgba(180,35,24,.12);color:#b42318}
+.tag.clarify{background:#eef1f4;color:#3d4a5b}
+.tag.api_error{background:rgba(180,35,24,.12);color:#b42318}
+.ans{white-space:pre-wrap;font-size:14.5px;line-height:1.78;word-break:break-word}
+.ans sup{color:#0F6E56;font-weight:700;font-size:10.5px}
+.row{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;color:#62707f;
+  padding:5px 0;border-bottom:1px dashed #eef1f4}
+.row:last-child{border:0}
+.row b{color:#1c2430;font-weight:600;text-align:right;word-break:break-all}
+.chips{display:flex;gap:6px;overflow:auto;padding-bottom:2px;-webkit-overflow-scrolling:touch}
+.chip{white-space:nowrap;font-size:11.5px;padding:6px 10px;border-radius:999px;
+  background:#eef1f4;color:#485666}
+.chip:active{background:#e2e8ee}
+.ev{border-top:1px solid #f0f3f6;padding:8px 0;font-size:12.5px}
+.ev:first-child{border-top:0;padding-top:0}
+.ev .s{color:#0F6E56;font-weight:600}
+.ev .m{color:#8a95a1;font-size:11px;margin-left:6px}
+.ev .t{color:#5c6673;font-size:12px;margin-top:4px;line-height:1.7;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.bar{height:6px;background:#eef1f5;border-radius:4px;overflow:hidden;margin-top:5px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#4fc3a1,#0F6E56)}
+.hint{font-size:12px;color:#8a95a1}
+</style>
+</head>
+<body>
+<header>
+  <h1>医药问答 · 方案 B</h1>
+  <p>向量 RAG · 与网页端共用同一服务实例</p>
+  <div class="state" id="state">连接中…</div>
+</header>
+<main>
+  <div class="card">
+    <h2>快捷用例</h2>
+    <div class="chips" id="cases"><span class="hint">加载中…</span></div>
+  </div>
+  <div class="card">
+    <h2>答案</h2>
+    <div class="tags" id="tags"></div>
+    <div class="ans" id="answer">在下方输入问题，或点上面的快捷用例。</div>
+  </div>
+  <div class="card">
+    <h2>证据片段</h2>
+    <div id="ev"><div class="hint">—</div></div>
+  </div>
+  <div class="card">
+    <h2>耗时</h2>
+    <div id="tm"><div class="hint">—</div></div>
+  </div>
+</main>
+<div class="ask">
+  <input id="q" placeholder="例如：风热感冒吃什么药" autocomplete="off" enterkeyhint="send">
+  <button id="send" onclick="ask()">发送</button>
+</div>
+<script>
+const $ = s => document.querySelector(s);
+// 与网页同源；Flutter / 独立安装包改成 http://<本机局域网IP>:8010
+const API = location.origin;
+function sid(){ let v=localStorage.getItem('msid'); if(!v){ v='m'+Date.now(); localStorage.setItem('msid',v); } return v; }
+function esc(s){ return (s??'').toString().replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])); }
+
+async function boot(){
+  try{
+    const h = await (await fetch(API+'/health')).json();
+    const v = h.vector||{}, e = h.embedding||{}, l = h.llm_api||{};
+    $('#state').innerHTML =
+      `<span>向量库 ${v.ok ? v.count : '×'}</span>` +
+      `<span>嵌入 ${esc(e.backend||'-')}</span>` +
+      `<span>生成 ${esc(l.backend||'-')}</span>` +
+      `<span>备份 ${h.backup?.dry_run ? 'DRY_RUN' : 'ON'}</span>`;
+  }catch(err){ $('#state').textContent = '服务未就绪'; }
+  try{
+    const cs = await (await fetch(API+'/demo/cases')).json();
+    $('#cases').innerHTML = cs.map(c => `<span class="chip" onclick="use('${esc(c)}')">${esc(c)}</span>`).join('');
+  }catch(_){ $('#cases').innerHTML = '<span class="hint">用例加载失败</span>'; }
+}
+function use(q){ $('#q').value = q; ask(); }
+
+async function ask(){
+  const q = $('#q').value.trim(); if(!q) return;
+  const btn = $('#send'); btn.disabled = true;
+  $('#answer').textContent = '检索中…'; $('#tags').innerHTML = ''; $('#ev').innerHTML = ''; $('#tm').innerHTML = '';
+  try{
+    const r = await (await fetch(API+'/ask', {method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({question:q, session_id:sid()})})).json();
+    const st = r.status || 'ok';
+    $('#tags').innerHTML =
+      `<span class="tag ${esc(st)}">status=${esc(st)}</span>` +
+      `<span class="tag">${esc(r.retrieval_mode||'-')}</span>` +
+      `<span class="tag">${Number(r.timings?.total||0).toFixed(1)} ms</span>`;
+    $('#answer').innerHTML = esc(r.answer||'')
+      .replace(/\[(\d{1,3})\]/g, '<sup>[$1]</sup>');
+    const ev = r.evidence||[];
+    $('#ev').innerHTML = ev.length ? ev.slice(0,4).map((e,i) =>
+      `<div class="ev"><span class="s">[${i+1}] ${esc(e.source||e.doc_id||'-')}</span>
+       <span class="m">${esc(e.section||'正文')}${e.score == null ? '' : ' · ' + e.score.toFixed(3)}</span>
+       <div class="t">${esc((e.text||'').replace(/\n/g,' '))}</div></div>`).join('')
+      : '<div class="hint">本次无可用证据（按规则拒答，不编造）</div>';
+    const t = r.timings||{};
+    const names = {embed:'向量化', search:'检索', llm:'生成', verify:'校验'};
+    const max = Math.max(...Object.keys(names).map(k => t[k]||0), 1);
+    $('#tm').innerHTML = Object.keys(names).map(k =>
+      `<div class="row"><span>${names[k]}</span><b>${Number(t[k]||0).toFixed(1)} ms</b></div>
+       <div class="bar"><i style="width:${Math.max(2,(t[k]||0)/max*100)}%"></i></div>`).join('')
+      + `<div class="row"><span>合计</span><b>${Number(t.total||0).toFixed(1)} ms</b></div>`;
+  }catch(err){
+    $('#tags').innerHTML = '<span class="tag api_error">请求失败</span>';
+    $('#answer').textContent = String(err);
+  }finally{ btn.disabled = false; }
+}
+$('#q').addEventListener('keydown', e => { if(e.key === 'Enter') ask(); });
+boot();
+</script>
+</body>
+</html>

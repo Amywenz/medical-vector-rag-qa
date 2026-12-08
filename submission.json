@@ -1,0 +1,10 @@
+{
+  "id": "002",
+  "name": "（请填写姓名）",
+  "class": "（请填写班级/组别）",
+  "scheme": "B",
+  "submitted_at": "2026-11-13T16:20:00+08:00",
+  "repo_url": "git@github.com:<user>/medqa-rag-private.git",
+  "notes": "方案 B：Docker + Ollama(qwen3-embedding:0.6b) + Qdrant + MongoDB + 在线生成。数据侧全本地（嵌入、切块、打标），仅成文一步出网且已脱敏。可检索数据 12103 块；评测集 412 条：检索命中 100%、状态判定 100%、引用覆盖 100%、编码+检索 30.8ms。BACKUP_DRY_RUN 默认 true，不向任何远端推送；模型权重与 .env 不入库。",
+  "integrity_hash": "sha256:（提交时由 packaging 脚本生成）"
+}

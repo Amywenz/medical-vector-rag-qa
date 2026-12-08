@@ -1,0 +1,33 @@
+{
+ "at": "2026-11-19 15:31:37",
+ "base": "http://127.0.0.1:8000",
+ "total": 4,
+ "passed": 4,
+ "failed": 0,
+ "rows": [
+  {
+   "id": "VB7",
+   "name": "静态完整性",
+   "ok": true,
+   "detail": "缺失 无；compileall=OK；容器内跳过（compose config 由 verify.sh 执行）"
+  },
+  {
+   "id": "VB11",
+   "name": "脱敏与日志安全",
+   "ok": true,
+   "detail": "脱敏后「我手机号[手机号]，身份证[证件号]，风热感冒吃什么药…」残留 无；脱敏日志写入=True；日志原文命中 无；密钥泄漏 无"
+  },
+  {
+   "id": "V7",
+   "name": "演示资源可达（手机与局域网另验）",
+   "ok": true,
+   "detail": "页面 {'/': True, '/mobile': True, '/manifest.json': True, '/sw.js': True, '/icon.png': True, '/icon-192.png': True}；演示问句 8 条"
+  },
+  {
+   "id": "VD1",
+   "name": "网页六区块",
+   "ok": true,
+   "detail": "六区块缺失 无；PWA 注册 有"
+  }
+ ]
+}

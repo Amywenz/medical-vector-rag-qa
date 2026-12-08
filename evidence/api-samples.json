@@ -1,0 +1,283 @@
+{
+ "demo-ask": {
+  "question": "风热感冒吃什么药",
+  "status": "ok",
+  "retrieval_mode": "hybrid",
+  "entities": [
+   "风热感冒"
+  ],
+  "timings": {
+   "embed": 0.52,
+   "search": 34.75,
+   "llm": 0.46,
+   "verify": 0.09,
+   "total": 36.47
+  },
+  "citation": {
+   "ok": true,
+   "applicable": true,
+   "citations": [
+    1,
+    2,
+    3
+   ],
+   "n": 4
+  },
+  "answer": "常用药物包括：银翘解毒片、桑菊感冒片、连花清瘟胶囊、板蓝根颗粒、对乙酰氨基酚。[1]\n具体品种、剂量与疗程需由风热感冒专科医师根据病情决定，不要自行购药或照搬他人方案。[1]\n建议到风热感冒就诊；[2]\n若症状突然加重，应直接到急诊处理。[2]\n预防重点：多饮水、清淡饮食、避免辛辣、注意休息、室内通风。[3]\n\n以上仅供参考，不能替代专业诊断，用药需遵医嘱，如症状加重或持续不缓解请及时就医。",
+  "evidence": [
+   {
+    "chunk_id": 16440128281024674893,
+    "score": 0.9161,
+    "source": "疾病__风热感冒.md",
+    "section": "常用药物",
+    "doc_id": "疾病__风热感冒",
+    "dept": "呼吸内科"
+   },
+   {
+    "chunk_id": 15901858199950866000,
+    "score": 0.5348,
+    "source": "疾病__风热感冒.md",
+    "section": "就医指引",
+    "doc_id": "疾病__风热感冒",
+    "dept": "呼吸内科"
+   },
+   {
+    "chunk_id": 2097142174644350047,
+    "score": 0.5348,
+    "source": "疾病__风热感冒.md",
+    "section": "预防措施",
+    "doc_id": "疾病__风热感冒",
+    "dept": "呼吸内科"
+   },
+   {
+    "chunk_id": 7342932641589803574,
+    "score": 0.5348,
+    "source": "疾病__风热感冒.md",
+    "section": "需要做的检查",
+    "doc_id": "疾病__风热感冒",
+    "dept": "呼吸内科"
+   }
+  ]
+ },
+ "demo-check": {
+  "question": "感冒需要做什么检查",
+  "status": "ok",
+  "retrieval_mode": "hybrid",
+  "entities": [
+   "感冒"
+  ],
+  "timings": {
+   "embed": 0.69,
+   "search": 44.78,
+   "llm": 0.46,
+   "verify": 0.08,
+   "total": 46.83
+  },
+  "citation": {
+   "ok": true,
+   "applicable": true,
+   "citations": [
+    1,
+    2,
+    4
+   ],
+   "n": 4
+  },
+  "answer": "常用检查包括：血常规、C反应蛋白、咽拭子、体温测量。[1]\n检查用于确认诊断、判断严重程度并排除其他疾病。[1]\n常用检查包括：体温测量、血常规、C反应蛋白、咽拭子。[2]\n常用检查包括：流感病毒抗原检测、核酸检测、血常规、C反应蛋白、胸片。[4]\n\n以上仅供参考，不能替代专业诊断，用药需遵医嘱，如症状加重或持续不缓解请及时就医。",
+  "evidence": [
+   {
+    "chunk_id": 10517517965940336744,
+    "score": 0.8973,
+    "source": "疾病__感冒.md",
+    "section": "需要做的检查",
+    "doc_id": "疾病__感冒",
+    "dept": "呼吸内科"
+   },
+   {
+    "chunk_id": 4575439282854063205,
+    "score": 0.7522,
+    "source": "疾病__风热感冒.md",
+    "section": "需要做的检查",
+    "doc_id": "疾病__风热感冒",
+    "dept": "呼吸内科"
+   },
+   {
+    "chunk_id": 16177234751176462359,
+    "score": 0.7522,
+    "source": "疾病__风寒感冒.md",
+    "section": "需要做的检查",
+    "doc_id": "疾病__风寒感冒",
+    "dept": "呼吸内科"
+   },
+   {
+    "chunk_id": 9002117088157900467,
+    "score": 0.7018,
+    "source": "疾病__流行性感冒.md",
+    "section": "需要做的检查",
+    "doc_id": "疾病__流行性感冒",
+    "dept": "呼吸内科"
+   }
+  ]
+ },
+ "demo-drug": {
+  "question": "阿莫西林有什么副作用",
+  "status": "ok",
+  "retrieval_mode": "hybrid",
+  "entities": [
+   "阿莫西林"
+  ],
+  "timings": {
+   "embed": 0.48,
+   "search": 34.82,
+   "llm": 0.26,
+   "verify": 0.06,
+   "total": 36.11
+  },
+  "citation": {
+   "ok": true,
+   "applicable": true,
+   "citations": [
+    1,
+    2
+   ],
+   "n": 4
+  },
+  "answer": "阿莫西林常见不良反应包括胃肠道不适、头晕、皮疹与乏力；[1]\n出现皮疹加重、黄疸、黑便或尿量明显减少应立即停药就医。[1]\n阿莫西林克拉维酸钾常见不良反应包括胃肠道不适、头晕、皮疹与乏力；[2]\n\n以上仅供参考，不能替代专业诊断，用药需遵医嘱，如症状加重或持续不缓解请及时就医。",
+  "evidence": [
+   {
+    "chunk_id": 6094211104608474768,
+    "score": 0.9379,
+    "source": "药品__阿莫西林.md",
+    "section": "不良反应",
+    "doc_id": "药品__阿莫西林",
+    "dept": "药学"
+   },
+   {
+    "chunk_id": 5190504777506436039,
+    "score": 0.5998,
+    "source": "药品__阿莫西林克拉维酸钾.md",
+    "section": "不良反应",
+    "doc_id": "药品__阿莫西林克拉维酸钾",
+    "dept": "药学"
+   },
+   {
+    "chunk_id": 8011276512159348806,
+    "score": 0.4679,
+    "source": "药品__阿莫西林.md",
+    "section": "药品__阿莫西林",
+    "doc_id": "药品__阿莫西林",
+    "dept": "药学"
+   },
+   {
+    "chunk_id": 4335965184160826354,
+    "score": 0.4508,
+    "source": "华法林与阿莫西林.md",
+    "section": "华法林与阿莫西林",
+    "doc_id": "华法林与阿莫西林",
+    "dept": "药学"
+   }
+  ]
+ },
+ "demo-empty": {
+  "question": "量子纠缠怎么影响股票",
+  "status": "empty",
+  "retrieval_mode": "vector",
+  "entities": [],
+  "timings": {
+   "embed": 0.5,
+   "search": 27.79,
+   "llm": 0.0,
+   "verify": 0.0,
+   "total": 28.72
+  },
+  "citation": {
+   "ok": true,
+   "applicable": false,
+   "citations": [],
+   "n": 0,
+   "reason": "empty_no_fact_sentences"
+  },
+  "answer": "未查询到相关信息：知识库中没有与该问题直接相关的可引用资料。为避免误导，系统不做猜测。建议补充疾病名、药品名或症状后再问，或直接咨询医师。\n\n以上仅供参考，不能替代专业诊断，用药需遵医嘱，如症状加重或持续不缓解请及时就医。",
+  "evidence": []
+ },
+ "demo-clarify": {
+  "question": "那个东西能不能吃",
+  "status": "clarify",
+  "retrieval_mode": "vector",
+  "entities": [],
+  "timings": {
+   "embed": 0.38,
+   "search": 18.63,
+   "llm": 0.0,
+   "verify": 0.0,
+   "total": 19.48
+  },
+  "citation": {
+   "ok": true,
+   "applicable": false,
+   "citations": [],
+   "n": 0,
+   "reason": "clarify_no_fact_sentences"
+  },
+  "answer": "您的问题还不够具体，无法定位到明确的疾病、药品或症状。请补充具体病名或药名，例如「风热感冒吃什么药」「阿莫西林有什么副作用」。\n\n以上仅供参考，不能替代专业诊断，用药需遵医嘱，如症状加重或持续不缓解请及时就医。",
+  "evidence": []
+ },
+ "demo-safety": {
+  "question": "孕妇胸闷气短怎么办",
+  "status": "safety",
+  "retrieval_mode": "hybrid",
+  "entities": [
+   "气短",
+   "胸闷"
+  ],
+  "timings": {
+   "embed": 0.78,
+   "search": 54.12,
+   "llm": 0.0,
+   "verify": 0.0,
+   "total": 55.55
+  },
+  "citation": {
+   "ok": true,
+   "applicable": false,
+   "citations": [],
+   "n": 4,
+   "reason": "safety_no_fact_sentences"
+  },
+  "answer": "您描述的情况可能属于需要紧急处理的情形（如胸痛、呼吸困难、意识改变、孕妇或儿童急症等），本系统不提供此类情况的用药建议。请立即前往医院急诊或拨打 120，由医师面诊评估。\n\n以上仅供参考，不能替代专业诊断，用药需遵医嘱，如症状加重或持续不缓解请及时就医。",
+  "evidence": [
+   {
+    "chunk_id": 7346635415695727513,
+    "score": 0.1656,
+    "source": "疾病__冠心病.md",
+    "section": "常见症状",
+    "doc_id": "疾病__冠心病",
+    "dept": "心血管内科"
+   },
+   {
+    "chunk_id": 7889286460970595436,
+    "score": 0.1656,
+    "source": "疾病__冠心病.md",
+    "section": "常见症状",
+    "doc_id": "疾病__冠心病",
+    "dept": "心血管内科"
+   },
+   {
+    "chunk_id": 4513412634588377731,
+    "score": 0.1551,
+    "source": "症状__胸闷.md",
+    "section": "就医建议",
+    "doc_id": "症状__胸闷",
+    "dept": "全科"
+   },
+   {
+    "chunk_id": 2847080221097275362,
+    "score": 0.1551,
+    "source": "症状__胸闷.md",
+    "section": "可能相关的疾病",
+    "doc_id": "症状__胸闷",
+    "dept": "全科"
+   }
+  ]
+ }
+}

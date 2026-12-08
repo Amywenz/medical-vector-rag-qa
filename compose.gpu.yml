@@ -1,0 +1,13 @@
+# 支持 NVIDIA GPU 的验收机可将本文件与 docker-compose.yml 合并。
+services:
+  ollama:
+    image: ollama/ollama:${OLLAMA_CUDA_TAG:-0.9.6}
+    gpus: all
+    environment:
+      OLLAMA_NUM_PARALLEL: ${EMBED_WORKERS:-4}
+  ollama-pull:
+    image: ollama/ollama:${OLLAMA_CUDA_TAG:-0.9.6}
+  api:
+    environment:
+      EMBED_BATCH: ${EMBED_BATCH:-32}
+      EMBED_WORKERS: ${EMBED_WORKERS:-4}

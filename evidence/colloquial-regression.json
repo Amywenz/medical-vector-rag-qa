@@ -1,0 +1,93 @@
+[
+  {
+    "normalized": "头痛吃什么药",
+    "pass": true,
+    "question": "脑袋疼吃点啥药",
+    "expected": "ok",
+    "status": "ok"
+  },
+  {
+    "normalized": "偏头痛挂什么科?",
+    "pass": true,
+    "question": "医生您好，偏头痛挂啥科呀？",
+    "expected": "ok",
+    "status": "ok"
+  },
+  {
+    "normalized": "感冒要做什么检查",
+    "pass": true,
+    "question": "感冒要查啥",
+    "expected": "ok",
+    "status": "ok"
+  },
+  {
+    "normalized": "腹泻吃什么药",
+    "pass": true,
+    "question": "拉肚子吃啥药",
+    "expected": "ok",
+    "status": "ok"
+  },
+  {
+    "normalized": "最近反复失眠怎么办",
+    "pass": true,
+    "question": "最近老是睡不着咋办",
+    "expected": "ok",
+    "status": "ok"
+  },
+  {
+    "normalized": "肾亏吃什么药",
+    "pass": true,
+    "question": "肾亏吃啥药",
+    "expected": "ok",
+    "status": "ok"
+  },
+  {
+    "normalized": "硬不起来怎么办",
+    "pass": true,
+    "question": "硬不起来咋整",
+    "expected": "ok",
+    "status": "ok"
+  },
+  {
+    "normalized": "偏头痛挂什么科、吃什么药",
+    "pass": true,
+    "question": "偏头痛挂啥科、吃啥药",
+    "expected": "ok",
+    "status": "ok"
+  },
+  {
+    "normalized": "呼吸困难怎么办",
+    "pass": true,
+    "question": "喘不上气咋办",
+    "expected": "safety",
+    "status": "safety"
+  },
+  {
+    "normalized": "芬必得有什么作用",
+    "pass": true,
+    "question": "芬必得有啥用",
+    "expected": "ok",
+    "status": "ok"
+  },
+  {
+    "normalized": "蟑螂用什么药",
+    "pass": true,
+    "question": "蟑螂用啥药",
+    "expected": "empty",
+    "status": "empty"
+  },
+  {
+    "normalized": "猪骨可以入药吗",
+    "pass": true,
+    "question": "猪骨可以入药吗",
+    "expected": "empty",
+    "status": "empty"
+  },
+  {
+    "normalized": "阿莫西林胶囊的常规成人用法用量是多少?",
+    "pass": true,
+    "question": "阿莫西林胶囊的常规成人用法用量是多少？",
+    "expected": "ok",
+    "status": "ok"
+  }
+]

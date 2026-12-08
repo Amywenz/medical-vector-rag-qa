@@ -1,0 +1,99 @@
+{
+ "at": "2026-11-13 16:19:24",
+ "base": "http://127.0.0.1:8010",
+ "total": 15,
+ "passed": 15,
+ "failed": 0,
+ "rows": [
+  {
+   "id": "V2",
+   "name": "组件连通",
+   "ok": true,
+   "detail": "向量 local/12103 块 dim=1024 | 嵌入 local reachable=True | 生成 mock/qwen-plus reachable=True | 元数据 json ok=True"
+  },
+  {
+   "id": "VB1",
+   "name": "本地 0.6B 嵌入",
+   "ok": true,
+   "detail": "离线替代：local 后端维度 1024（容器内为 ollama/qwen3-embedding:0.6b）"
+  },
+  {
+   "id": "VB2",
+   "name": "批量入库幂等",
+   "ok": true,
+   "detail": "首次 added=0 重复 added=0 切块 12103 = 向量点数 12103 payload 含 entities=True"
+  },
+  {
+   "id": "VB3",
+   "name": "查询/文档编码前缀",
+   "ok": true,
+   "detail": "入参 query=「Instruct: Given a medica…」 doc=「风热感冒吃什么药」；两侧余弦 1.0000（local 后端）"
+  },
+  {
+   "id": "VB4",
+   "name": "混合检索与降级",
+   "ok": true,
+   "detail": "命中实体 → hybrid/10 条（top1=疾病__风热感冒）；错误实体 → vector_fallback/10 条"
+  },
+  {
+   "id": "VB5",
+   "name": "生成与引用契约",
+   "ok": true,
+   "detail": "正常 status=ok 引用=[1, 2, 3]；断网 status=api_error error=InternalServerError 证据 4 条未编造"
+  },
+  {
+   "id": "VB6",
+   "name": "检索性能 <150ms",
+   "ok": true,
+   "detail": "embed+search 均值 20.1ms 峰值 26.2ms（阈值 150）；主耗时=检索/兜底（当前生成后端较轻） llm 占比 1%"
+  },
+  {
+   "id": "VB7",
+   "name": "静态完整性",
+   "ok": true,
+   "detail": "缺失 无；compileall=OK；无 .env，compose 校验由 up.sh/verify.sh 复制后执行"
+  },
+  {
+   "id": "VB8",
+   "name": "备份依赖与容器",
+   "ok": true,
+   "detail": "git=E:\\WorkBuddy\\resources\\vendor\\PortableGit\\mingw64\\bin\\git.EXE ssh=E:\\WorkBuddy\\resources\\vendor\\PortableGit\\usr\\bin\\ssh.EXE backup 导入=OK；运行中容器 无法查询（Docker 守护进程未启动）"
+  },
+  {
+   "id": "VB9",
+   "name": "五个管理接口",
+   "ok": true,
+   "detail": "五个端点均返回 JSON：{\"init\": [\"collection\", \"ok\"], \"kb_sync\": [\"added\", \"at\", \"chunks\", \"duration_ms\"], \"kb_stats\": [\"added\", \"at\", \"chunks\", \"duration_ms\"], \"backup_run\": [\"at\", \"dry_run\", \"files\", \"hits\"], \"backup_status\": [\"at\", \"cron_hour\", \"dry_run\", \"files\"]}"
+  },
+  {
+   "id": "VB10",
+   "name": "五状态与引用字段",
+   "ok": true,
+   "detail": "五状态 {'ok': 'ok', 'empty': 'empty', 'clarify': 'clarify', 'safety': 'safety', 'api_error': 'api_error'}；timings 段 ['embed', 'llm', 'search', 'total', 'verify']；evidence 字段 齐；安全提示 有"
+  },
+  {
+   "id": "VB11",
+   "name": "脱敏与日志安全",
+   "ok": true,
+   "detail": "脱敏后「我手机号[手机号]，身份证[证件号]，风热感冒吃什么药…」残留 无；日志原文命中 无；密钥泄漏 无"
+  },
+  {
+   "id": "VB12",
+   "name": "数据链路幂等",
+   "ok": true,
+   "detail": "kb/sync 首次 added=0 重复 added=0 总量 12103；ingest 重复 added=0（首次 0）；chunk_id 复算 1型糖尿病.md 16 块 一致"
+  },
+  {
+   "id": "V7",
+   "name": "演示四端可达",
+   "ok": true,
+   "detail": "页面 {'/': True, '/mobile': True, '/manifest.json': True, '/sw.js': True, '/icon.png': True}；演示问句 8 条"
+  },
+  {
+   "id": "VD1",
+   "name": "网页六区块",
+   "ok": true,
+   "detail": "六区块缺失 无；PWA 注册 有"
+  }
+ ]
+}

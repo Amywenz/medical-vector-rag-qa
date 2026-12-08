@@ -1,0 +1,153 @@
+# 方案 B：Docker 全栈（Ollama 本地 0.6B 嵌入 + Qdrant 向量库 + MongoDB 元数据 + API + 备份）
+#
+# 约定
+# - 镜像全部锁 tag（可用 .env 的 QDRANT_TAG / OLLAMA_TAG 覆盖；拉不到时改成 latest 即可）
+# - 用健康检查等待数据库与 API；模型下载任务需成功退出
+# - 数据只落命名卷或宿主 ./data，镜像不含任何语料、模型权重、密钥
+# - API 默认通过 8000 提供演示；其余端口只绑定宿主回环地址
+
+name: medqa-b
+
+services:
+  ollama:
+    image: ollama/ollama:${OLLAMA_TAG:-0.32.13}
+    ports: ["127.0.0.1:${MEDQA_B_OLLAMA_PORT:-11434}:11434"]
+    environment:
+      OLLAMA_HOST: 0.0.0.0:11434
+      OLLAMA_KEEP_ALIVE: 10m
+      OLLAMA_NUM_PARALLEL: ${EMBED_WORKERS:-2}
+      OLLAMA_MAX_LOADED_MODELS: 1
+    volumes:
+      - ollama_models:/root/.ollama
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 5s
+      timeout: 5s
+      retries: 24
+      start_period: 10s
+    restart: unless-stopped
+
+  # 一次性任务：把 0.6B 嵌入模型拉进 ollama_models 卷。
+  # 单独成服务而不是塞进 up.sh，是为了让 `docker compose up -d --wait` 一条命令就绪。
+  ollama-pull:
+    image: ollama/ollama:${OLLAMA_TAG:-0.32.13}
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - >-
+        ollama list | awk 'NR > 1 { print $$1 }' | grep -Fxq '${EMBED_MODEL:-qwen3-embedding:0.6b}'
+        || ollama pull '${EMBED_MODEL:-qwen3-embedding:0.6b}'
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+    depends_on:
+      ollama: {condition: service_healthy}
+    restart: "no"
+
+  qdrant:
+    image: qdrant/qdrant:${QDRANT_TAG:-v1.12.4}
+    ports: ["127.0.0.1:${MEDQA_B_QDRANT_PORT:-6333}:6333", "127.0.0.1:${MEDQA_B_QDRANT_GRPC_PORT:-6334}:6334"]
+    volumes:
+      - qdrant_data:/qdrant/storage
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c ':> /dev/tcp/127.0.0.1/6333' || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 24
+      start_period: 5s
+    restart: unless-stopped
+
+  mongo:
+    image: mongo:7.0
+    ports: ["127.0.0.1:${MEDQA_B_MONGO_PORT:-27017}:27017"]
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_USER:-medical}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_PASSWORD:-medical_dev_pwd}
+      MONGO_INITDB_DATABASE: ${MONGO_DB:-medical}
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD-SHELL", "mongosh --quiet --eval 'db.adminCommand({ping:1}).ok' || exit 1"]
+      interval: 8s
+      timeout: 6s
+      retries: 20
+      start_period: 15s
+    restart: unless-stopped
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ${MEDQA_B_IMAGE:-medqa-b-api:1.0.0}
+    pull_policy: build
+    command: ["uvicorn", "GUI:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports: ["${MEDQA_B_API_PORT:-8000}:8000"]
+    env_file: .env
+    environment:
+      # 容器视角覆盖：宿主 .env 里的 localhost 在容器内指向自己，必须改成服务名
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_BACKEND: ${LLM_BACKEND:-}
+      EMBED_BATCH: ${EMBED_BATCH:-8}
+      EMBED_WORKERS: ${EMBED_WORKERS:-2}
+      EMBED_TIMEOUT: ${EMBED_TIMEOUT:-120}
+      OLLAMA_BASE_URL: http://ollama:11434/v1
+      QDRANT_URL: http://qdrant:6333
+      QDRANT_PREFER_GRPC: "true"
+      MONGO_URI: mongodb://${MONGO_USER:-medical}:${MONGO_PASSWORD:-medical_dev_pwd}@mongo:27017/${MONGO_DB:-medical}?authSource=admin
+      TZ: Asia/Shanghai
+    volumes:
+      - ./data:/app/data
+      - ./resource:/app/resource
+      - ./logs:/app/logs
+      - ./web:/app/web
+      - ./mobile:/app/mobile
+      - ./backups:/app/backups
+    depends_on:
+      ollama: {condition: service_healthy}
+      ollama-pull: {condition: service_completed_successfully}
+      qdrant: {condition: service_healthy}
+      mongo: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/ready', timeout=6).close()"]
+      interval: 10s
+      timeout: 8s
+      retries: 30
+      start_period: 20s
+    restart: unless-stopped
+
+  backup:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ${MEDQA_B_IMAGE:-medqa-b-api:1.0.0}
+    pull_policy: build
+    command: ["python", "-m", "backup.scheduler"]
+    healthcheck:
+      test: ["CMD", "test", "-f", "/tmp/medqa-backup-ready"]
+      interval: 5s
+      timeout: 3s
+      retries: 6
+    env_file: .env
+    environment:
+      QDRANT_URL: http://qdrant:6333
+      QDRANT_PREFER_GRPC: "true"
+      MONGO_URI: mongodb://${MONGO_USER:-medical}:${MONGO_PASSWORD:-medical_dev_pwd}@mongo:27017/${MONGO_DB:-medical}?authSource=admin
+      BACKUP_REPO_DIR: /app/backup_repo
+      BACKUP_SSH_KEY: ${BACKUP_SSH_KEY:-}
+      BACKUP_REPO: ${BACKUP_REPO:-}
+      BACKUP_DRY_RUN: ${BACKUP_DRY_RUN:-true}
+      TZ: Asia/Shanghai
+    volumes:
+      - ./data:/app/data
+      - ./resource:/app/resource
+      - ./logs:/app/logs
+      - ./backups:/app/backups
+      - backup_repo:/app/backup_repo
+    depends_on:
+      mongo: {condition: service_healthy}
+      qdrant: {condition: service_healthy}
+    restart: unless-stopped
+
+volumes:
+  ollama_models:
+  qdrant_data:
+  mongo_data:
+  backup_repo:

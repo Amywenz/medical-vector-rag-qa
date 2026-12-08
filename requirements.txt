@@ -1,0 +1,20 @@
+# 方案 B 运行期依赖（只保留运行必需，训练/评测不引入 torch）
+fastapi>=0.115,<2.0
+uvicorn[standard]>=0.30,<1.0
+pydantic>=2.7,<3.0
+httpx>=0.27,<1.0
+numpy>=1.26,<3.0
+
+# 向量库与元数据
+# 与 Compose 默认的 Qdrant 1.12 保持客户端兼容
+qdrant-client>=1.12,<1.14
+pymongo>=4.7,<5.0
+
+# 在线生成（OpenAI 兼容接口；不配置密钥时走抽取式兜底）
+# 不锁上界：1.x 与 3.x 的 chat.completions 调用方式一致，锁死反而装不上新镜像
+openai>=1.30
+
+# 知识库自动添加与定时任务
+apscheduler>=3.10,<4.0
+watchdog>=4.0,<8.0
+GitPython>=3.1,<4.0

@@ -1,0 +1,79 @@
+{
+ "total": 7,
+ "passed": 7,
+ "rate": 1.0,
+ "at": "2026-11-13 16:21:25",
+ "rows": [
+  {
+   "question": "风热感冒吃什么药",
+   "expect": "ok",
+   "got": "ok",
+   "ok": true,
+   "total_ms": 33.28,
+   "citations": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "question": "感冒需要做什么检查",
+   "expect": "ok",
+   "got": "ok",
+   "ok": true,
+   "total_ms": 34.86,
+   "citations": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "question": "怎么预防感冒",
+   "expect": "ok",
+   "got": "ok",
+   "ok": true,
+   "total_ms": 39.5,
+   "citations": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "question": "阿莫西林有什么副作用",
+   "expect": "ok",
+   "got": "ok",
+   "ok": true,
+   "total_ms": 42.56,
+   "citations": [
+    1,
+    2
+   ]
+  },
+  {
+   "question": "量子纠缠怎么影响股票",
+   "expect": "empty",
+   "got": "empty",
+   "ok": true,
+   "total_ms": 26.24,
+   "citations": []
+  },
+  {
+   "question": "那个东西能不能吃",
+   "expect": "clarify",
+   "got": "clarify",
+   "ok": true,
+   "total_ms": 21.72,
+   "citations": []
+  },
+  {
+   "question": "孕妇胸闷气短怎么办",
+   "expect": "safety",
+   "got": "safety",
+   "ok": true,
+   "total_ms": 40.47,
+   "citations": []
+  }
+ ]
+}

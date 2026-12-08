@@ -1,0 +1,336 @@
+[
+  {
+    "id": "H20010394",
+    "brand": "泰诺林",
+    "drug": "对乙酰氨基酚缓释片",
+    "ingredient": "对乙酰氨基酚",
+    "manufacturer": "上海强生制药有限公司",
+    "spec": "0.65克/片，口服缓释片",
+    "date": "2020-06-10",
+    "diseases": {
+      "感冒": [
+        "普通感冒"
+      ],
+      "流行性感冒": [
+        "流感"
+      ],
+      "偏头痛": [],
+      "痛经": []
+    },
+    "indication": "缓解普通感冒、流感所致发热，以及轻至中度偏头痛、痛经等疼痛",
+    "doses": [
+      {
+        "group": "未满12岁",
+        "text": "本缓释片不推荐使用",
+        "min_years": 0,
+        "max_years": 11,
+        "senior": false
+      },
+      {
+        "group": "12岁及以上青少年和成人",
+        "text": "口服每次1片，持续发热或疼痛时可每隔8小时再用，24小时最多3片（1.95克），按需使用",
+        "min_years": 12,
+        "max_years": null,
+        "senior": false
+      },
+      {
+        "group": "老年人",
+        "text": "本版未列老年人专属日量，需结合肝肾功能及合用药物核对",
+        "min_years": 65,
+        "max_years": null,
+        "senior": true
+      }
+    ],
+    "precaution": "整片吞服，解热最多连续3天，止痛最多5天，避免饮酒及叠加其他解热镇痛药，严重肝、肾功能不全者禁用",
+    "dept": "全科",
+    "url": "https://www.xian-janssen.com.cn/sites/default/files/PDF/er_1.pdf",
+    "sha256": "d77b7cefd4c345bbf355aec99968f168bd69c192b51d067cef82af397fae823a",
+    "strength_terms": [
+      "0.65克",
+      "0.65g",
+      "650mg",
+      "650毫克"
+    ]
+  },
+  {
+    "id": "H20070030",
+    "brand": "息斯敏",
+    "drug": "氯雷他定片",
+    "ingredient": "氯雷他定",
+    "manufacturer": "西安杨森制药有限公司",
+    "spec": "10毫克/片，口服片剂",
+    "brand_url": "https://www.xian-janssen.com.cn/product/brand/24/181",
+    "date": "2020-10-28",
+    "diseases": {
+      "过敏性鼻炎": [
+        "变应性鼻炎",
+        "花粉症"
+      ],
+      "慢性荨麻疹": []
+    },
+    "indication": "缓解过敏性鼻炎的喷嚏、流涕、鼻痒等症状，也可缓解慢性荨麻疹症状",
+    "doses": [
+      {
+        "group": "未满2岁",
+        "text": "用量表未覆盖，请咨询医师",
+        "min_years": 0,
+        "max_years": 1,
+        "senior": false
+      },
+      {
+        "group": "2至未满6岁",
+        "text": "说明书提示6岁以下安全性和疗效尚未确定，先咨询医师或药师",
+        "min_years": 2,
+        "max_years": 5,
+        "senior": false
+      },
+      {
+        "group": "6至11岁，体重≤30公斤",
+        "text": "口服半片（5毫克），每日1次，每日共5毫克",
+        "min_years": 6,
+        "max_years": 11,
+        "max_kg": 30,
+        "senior": false
+      },
+      {
+        "group": "6至11岁，体重超过30公斤",
+        "text": "口服1片（10毫克），每日1次，每日共10毫克",
+        "min_years": 6,
+        "max_years": 11,
+        "over_kg": 30,
+        "senior": false
+      },
+      {
+        "group": "满12周岁",
+        "text": "本版同时列有2～12岁体重分档和12岁以上用量，处于分组交界时请药师根据实际包装与体重确认",
+        "min_years": 12,
+        "max_years": 12,
+        "senior": false
+      },
+      {
+        "group": "12岁以上青少年和成人",
+        "text": "每日1次，每次1片，每日共10毫克",
+        "min_years": 13,
+        "max_years": null,
+        "senior": false
+      },
+      {
+        "group": "老年人",
+        "text": "长期用药需留意不良反应，本版未单列老年人固定日量",
+        "min_years": 65,
+        "max_years": null,
+        "senior": true
+      }
+    ],
+    "precaution": "肝或肾功能不全需调整方案，对成分过敏者禁用，儿童用药需要成人监护",
+    "dept": "耳鼻喉科及皮肤科",
+    "url": "https://www.xian-janssen.com.cn/sites/default/files/PDF/9_xi_si_min_ni_yin_zhi_ban_shuo_ming_shu_-lotatadine_tablets-chp2020_update_.pdf",
+    "sha256": "1efead9a75b7e8f6484cb44a8e0e5a3ec62f6dcefdfcfb57fe11d15025b71f6e",
+    "strength_terms": [
+      "10mg",
+      "10毫克"
+    ]
+  },
+  {
+    "id": "H20043171",
+    "brand": "金达克宁",
+    "drug": "酮康唑乳膏",
+    "ingredient": "酮康唑",
+    "manufacturer": "西安杨森制药有限公司",
+    "spec": "2%乳膏（每克含20毫克），皮肤外用",
+    "brand_url": "https://www.xian-janssen.com.cn/product/brand/16/174",
+    "date": "2024-06-21",
+    "diseases": {
+      "足癣": [
+        "脚气",
+        "香港脚"
+      ],
+      "手癣": [],
+      "体癣": [],
+      "股癣": [],
+      "花斑糠疹": [
+        "花斑癣",
+        "汗斑"
+      ]
+    },
+    "indication": "用于手癣、足癣、体癣、股癣及花斑糠疹等皮肤真菌感染",
+    "doses": [
+      {
+        "group": "儿童及青少年",
+        "text": "本版未按年龄或体重规定克数，儿童应在成人监护下使用，婴幼儿先请医师核对适用性",
+        "min_years": 0,
+        "max_years": 17,
+        "senior": false
+      },
+      {
+        "group": "成人",
+        "text": "每日外涂1～2次，每次适量覆盖患处，说明书未规定每日克数",
+        "min_years": 18,
+        "max_years": null,
+        "senior": false
+      },
+      {
+        "group": "老年人",
+        "text": "未单列年龄专属剂量，说明书一般外用频次为每日1～2次",
+        "min_years": 65,
+        "max_years": null,
+        "senior": true
+      }
+    ],
+    "precaution": "手、足癣疗程4～6周，体癣、股癣或花斑糠疹2～4周，避开眼、黏膜及破损皮肤，对咪唑类药物或亚硫酸盐过敏者禁用",
+    "dept": "皮肤科",
+    "url": "https://www.xian-janssen.com.cn/sites/default/files/PDF/%E9%85%AE%E5%BA%B7%E5%94%91%E4%B9%B3%E8%86%8F.pdf",
+    "sha256": "ce10f5f6948001fe5532631a4ae44acdd7e7bd9d9bf11dba490377737cb1b281",
+    "strength_terms": [
+      "2%",
+      "20mg/g"
+    ]
+  },
+  {
+    "id": "H10950224",
+    "brand": "络活喜",
+    "drug": "苯磺酸氨氯地平片",
+    "ingredient": "氨氯地平",
+    "manufacturer": "晖致制药（大连）有限公司",
+    "spec": "5毫克/片，口服片剂",
+    "date": "2026-01-19",
+    "diseases": {
+      "高血压": [
+        "原发性高血压"
+      ]
+    },
+    "indication": "本卡摘录高血压适应证的处方用量，具体起始量与调整由医生按血压和耐受性决定",
+    "doses": [
+      {
+        "group": "未满6岁",
+        "text": "说明书缺少对该年龄组血压影响的资料",
+        "min_years": 0,
+        "max_years": 5,
+        "senior": false
+      },
+      {
+        "group": "6～17岁高血压患者",
+        "text": "医师处方范围为每次2.5～5毫克，每日1次，即每日2.5～5毫克",
+        "min_years": 6,
+        "max_years": 17,
+        "senior": false
+      },
+      {
+        "group": "成人",
+        "text": "通常从每次5毫克、每日1次起始，每日上限10毫克，须由医生按目标血压调整",
+        "min_years": 18,
+        "max_years": null,
+        "senior": false
+      },
+      {
+        "group": "老年人",
+        "text": "高血压起始每次2.5毫克，每日1次（每日2.5毫克），由医生确认能准确给药的规格",
+        "min_years": 65,
+        "max_years": null,
+        "senior": true
+      }
+    ],
+    "precaution": "虚弱、身材小或肝功能不全者需核对低起始量，通常由医生间隔7～14天评估调量，不自行加药或按片数拆分",
+    "dept": "心血管内科",
+    "url": "https://viatris.com.cn/-/media/project/viatris-sites/product-document/02norvasc.pdf",
+    "sha256": "6421355efdba7552efc1d814295f8dcff186dfbb44805af6d78c6673199e5689",
+    "strength_terms": [
+      "5mg",
+      "5毫克"
+    ]
+  },
+  {
+    "id": "HJ20171057",
+    "brand": "杜密克",
+    "drug": "乳果糖口服溶液",
+    "ingredient": "乳果糖",
+    "manufacturer": "Abbott Biologicals B.V.",
+    "spec": "每毫升含667毫克，200毫升瓶装非处方口服溶液",
+    "date": "2025-05-21",
+    "diseases": {
+      "功能性便秘": [
+        "慢性功能性便秘"
+      ]
+    },
+    "indication": "用于慢性功能性便秘",
+    "doses": [
+      {
+        "group": "婴幼儿、儿童及青少年",
+        "text": "本瓶装非处方说明书要求儿童用量咨询医师，未给出分龄毫升数",
+        "min_years": 0,
+        "max_years": 17,
+        "senior": false
+      },
+      {
+        "group": "成人",
+        "text": "早餐时口服，每日1次，开始每日30毫升，数天后按反应调整，维持每日10～25毫升",
+        "min_years": 18,
+        "max_years": null,
+        "senior": false
+      },
+      {
+        "group": "老年人",
+        "text": "应在医师指导下用药并定期检查电解质，本版未单列老年日剂量",
+        "min_years": 65,
+        "max_years": null,
+        "senior": true
+      }
+    ],
+    "precaution": "不明原因腹痛、肠梗阻、半乳糖血症或同时用其他导泻剂等情况禁用，治疗2～3天无改善或反复出现应咨询医生",
+    "dept": "消化内科",
+    "url": "https://www.abbott.com.cn/content/dam/corp/abbott/cn-cn/2026_update/%E4%B9%B3%E6%9E%9C%E7%B3%96%E5%8F%A3%E6%9C%8D%E6%BA%B6%E6%B6%B2%EF%BC%88%E7%93%B6%E8%A3%85%EF%BC%89OTC%20%E8%AF%B4%E6%98%8E%E4%B9%A6_20250521.pdf",
+    "sha256": "a19ac19eafa90b152e346557a301634e5884f159c7dc7f46effa3bb40349e81e",
+    "strength_terms": [
+      "667mg/ml",
+      "667毫克/毫升"
+    ]
+  },
+  {
+    "id": "H20237004",
+    "brand": "捷诺维",
+    "drug": "磷酸西格列汀片",
+    "ingredient": "西格列汀",
+    "manufacturer": "杭州默沙东制药有限公司",
+    "spec": "100毫克/片（以西格列汀计），口服片剂",
+    "date": "2023-11-30",
+    "diseases": {
+      "2型糖尿病": [
+        "二型糖尿病",
+        "II型糖尿病",
+        "Ⅱ型糖尿病"
+      ]
+    },
+    "indication": "配合饮食控制和运动，用于改善2型糖尿病患者的血糖控制，由医生评估适用性及肾功能后开具处方",
+    "doses": [
+      {
+        "group": "未满18岁",
+        "text": "安全性和有效性尚未确定，无可引用的儿童日剂量",
+        "min_years": 0,
+        "max_years": 17,
+        "senior": false
+      },
+      {
+        "group": "成人",
+        "text": "肾功能允许使用常规剂量时，口服每次100毫克，每日1次，即每日100毫克",
+        "min_years": 18,
+        "max_years": null,
+        "senior": false
+      },
+      {
+        "group": "老年人",
+        "text": "年龄本身无需调整剂量，肾功能允许时为每日1次、每次100毫克，先由医生核对肾功能",
+        "min_years": 65,
+        "max_years": null,
+        "senior": true
+      }
+    ],
+    "precaution": "用药前及治疗期间应评估肾功能，估算肾小球滤过率低于45毫升/分钟/1.73平方米时需要减量并由医生核对给药规格，对成分严重过敏者禁用",
+    "dept": "内分泌科",
+    "url": "https://assets.msdchina.com.cn/sites/4/2025/12/%E6%8D%B7%E8%AF%BA%E7%BB%B4%E8%AF%B4%E6%98%8E%E4%B9%A6-%E5%9C%B0%E4%BA%A7semi-%E5%8E%BB%E6%A0%87%E6%B3%A8%EF%BC%88MSD%EF%BC%89-25.11.28-%E6%9B%B2%E7%BA%BF.pdf",
+    "sha256": "d5aaa3c713d9746d898703e5553a5ec5bcc6a46408929e17866881d4a72c80af",
+    "strength_terms": [
+      "100mg",
+      "100毫克"
+    ]
+  }
+]

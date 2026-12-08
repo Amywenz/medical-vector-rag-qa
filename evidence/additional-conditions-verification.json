@@ -1,0 +1,582 @@
+{
+  "verified_at": "2026-12-03T19:43:09+08:00",
+  "ready": {
+    "ready": true,
+    "checks": {
+      "qdrant": true,
+      "ollama": true,
+      "mongo": true
+    }
+  },
+  "baseline_count": 146,
+  "added_count": 100,
+  "total_count": 246,
+  "graph": {
+    "nodes": 1782,
+    "edges": 2820,
+    "covered_diseases": 14,
+    "product_labels": 6,
+    "issues": []
+  },
+  "checks": [
+    {
+      "name": "新型冠状病毒感染",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/covid-19/"
+    },
+    {
+      "name": "急性喉炎",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/laryngitis/"
+    },
+    {
+      "name": "非过敏性鼻炎",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/non-allergic-rhinitis/"
+    },
+    {
+      "name": "鼻息肉",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/nasal-polyps/"
+    },
+    {
+      "name": "外耳道炎",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/ear-infections/"
+    },
+    {
+      "name": "耳垢栓塞",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/earwax-build-up/"
+    },
+    {
+      "name": "晕动病",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/motion-sickness/"
+    },
+    {
+      "name": "过敏性结膜炎",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/conjunctivitis/"
+    },
+    {
+      "name": "睑缘炎",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/blepharitis/"
+    },
+    {
+      "name": "霰粒肿",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/symptoms/eyelid-problems/"
+    },
+    {
+      "name": "玻璃体飞蚊症",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/symptoms/floaters-and-flashes-in-the-eyes/"
+    },
+    {
+      "name": "远视",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/long-sightedness/"
+    },
+    {
+      "name": "散光",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/astigmatism/"
+    },
+    {
+      "name": "脓疱疮",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/impetigo/"
+    },
+    {
+      "name": "疖",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/boils/"
+    },
+    {
+      "name": "蜂窝织炎",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/cellulitis/"
+    },
+    {
+      "name": "玫瑰痤疮",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/rosacea/"
+    },
+    {
+      "name": "玫瑰糠疹",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/pityriasis-rosea/"
+    },
+    {
+      "name": "传染性软疣",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/molluscum-contagiosum/"
+    },
+    {
+      "name": "寻常疣",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/warts-and-verrucas/"
+    },
+    {
+      "name": "跖疣",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/warts-and-verrucas/"
+    },
+    {
+      "name": "鸡眼",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/corns-and-calluses/"
+    },
+    {
+      "name": "胼胝",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/corns-and-calluses/"
+    },
+    {
+      "name": "甲真菌病",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/fungal-nail-infection/"
+    },
+    {
+      "name": "嵌甲",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/ingrown-toenail/"
+    },
+    {
+      "name": "唇疱疹",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/cold-sores/"
+    },
+    {
+      "name": "多汗症",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/excessive-sweating-hyperhidrosis/"
+    },
+    {
+      "name": "痱子",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/heat-rash-prickly-heat/"
+    },
+    {
+      "name": "晒伤",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/sunburn/"
+    },
+    {
+      "name": "冻疮",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/chilblains/"
+    },
+    {
+      "name": "虫咬性皮炎",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/insect-bites-and-stings/"
+    },
+    {
+      "name": "皮赘",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/skin-tags/"
+    },
+    {
+      "name": "表皮囊肿",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/skin-cyst/"
+    },
+    {
+      "name": "腱鞘囊肿",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/ganglion-cyst/"
+    },
+    {
+      "name": "腕管综合征",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/"
+    },
+    {
+      "name": "足底筋膜炎",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/plantar-fasciitis/"
+    },
+    {
+      "name": "跟腱病",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/tendonitis/"
+    },
+    {
+      "name": "踝关节扭伤",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/sprains-and-strains/"
+    },
+    {
+      "name": "肌肉拉伤",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/sprains-and-strains/"
+    },
+    {
+      "name": "拇外翻",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/bunions/"
+    },
+    {
+      "name": "锤状指",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/mallet-finger/"
+    },
+    {
+      "name": "滑囊炎",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/bursitis/"
+    },
+    {
+      "name": "坐骨神经痛",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/sciatica/"
+    },
+    {
+      "name": "尾骨痛",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/tailbone-coccyx-pain/"
+    },
+    {
+      "name": "肋软骨炎",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/costochondritis/"
+    },
+    {
+      "name": "颞下颌关节紊乱",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/"
+    },
+    {
+      "name": "磨牙症",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/symptoms/teeth-grinding/"
+    },
+    {
+      "name": "牙龈炎",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/gum-disease/"
+    },
+    {
+      "name": "牙脓肿",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/dental-abscess/"
+    },
+    {
+      "name": "口腔念珠菌病",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/oral-thrush-mouth-thrush/"
+    },
+    {
+      "name": "舌苔异常",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/symptoms/sore-or-white-tongue/"
+    },
+    {
+      "name": "肛裂",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/anal-fissure/"
+    },
+    {
+      "name": "肛瘘",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/anal-fistula/"
+    },
+    {
+      "name": "肛周脓肿",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/anal-fistula/"
+    },
+    {
+      "name": "脐疝",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/umbilical-hernia/"
+    },
+    {
+      "name": "胆囊炎",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/acute-cholecystitis/"
+    },
+    {
+      "name": "阑尾炎",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/appendicitis/"
+    },
+    {
+      "name": "乳糖不耐受",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/lactose-intolerance/"
+    },
+    {
+      "name": "食物中毒",
+      "status": "safety",
+      "source_url": "https://www.nhs.uk/conditions/food-poisoning/"
+    },
+    {
+      "name": "诺如病毒胃肠炎",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/norovirus/"
+    },
+    {
+      "name": "克罗恩病",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/crohns-disease/"
+    },
+    {
+      "name": "憩室病",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/"
+    },
+    {
+      "name": "妊娠期糖尿病",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/gestational-diabetes/"
+    },
+    {
+      "name": "经前期综合征",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/pre-menstrual-syndrome/"
+    },
+    {
+      "name": "子宫内膜异位症",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/endometriosis/"
+    },
+    {
+      "name": "卵巢囊肿",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/ovarian-cyst/"
+    },
+    {
+      "name": "子宫腺肌病",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/adenomyosis/"
+    },
+    {
+      "name": "子宫脱垂",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/pelvic-organ-prolapse/"
+    },
+    {
+      "name": "压力性尿失禁",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/urinary-incontinence/"
+    },
+    {
+      "name": "间质性膀胱炎",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/bladder-pain-syndrome/"
+    },
+    {
+      "name": "包皮龟头炎",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/balanitis/"
+    },
+    {
+      "name": "包茎",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/phimosis/"
+    },
+    {
+      "name": "附睾炎",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/epididymitis/"
+    },
+    {
+      "name": "精索静脉曲张",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/symptoms/testicle-lumps-and-swellings/"
+    },
+    {
+      "name": "下肢静脉曲张",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/varicose-veins/"
+    },
+    {
+      "name": "雷诺现象",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/raynauds/"
+    },
+    {
+      "name": "低血压",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/low-blood-pressure-hypotension/"
+    },
+    {
+      "name": "低血糖症",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/"
+    },
+    {
+      "name": "维生素B12缺乏症",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/"
+    },
+    {
+      "name": "骨软化症",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/rickets-and-osteomalacia/"
+    },
+    {
+      "name": "不宁腿综合征",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/restless-legs-syndrome/"
+    },
+    {
+      "name": "药物过度使用性头痛",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/symptoms/headaches/"
+    },
+    {
+      "name": "惊恐障碍",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/mental-health/conditions/panic-disorder/"
+    },
+    {
+      "name": "社交焦虑障碍",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/mental-health/conditions/social-anxiety/"
+    },
+    {
+      "name": "创伤后应激障碍",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/mental-health/conditions/ptsd-post-traumatic-stress-disorder/"
+    },
+    {
+      "name": "季节性情感障碍",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/mental-health/conditions/seasonal-affective-disorder-sad/"
+    },
+    {
+      "name": "婴儿肠绞痛",
+      "status": "safety",
+      "source_url": "https://www.nhs.uk/conditions/colic/"
+    },
+    {
+      "name": "尿布皮炎",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/baby/caring-for-a-newborn/nappy-rash/"
+    },
+    {
+      "name": "婴儿脂溢性结痂",
+      "status": "safety",
+      "source_url": "https://www.nhs.uk/conditions/cradle-cap/"
+    },
+    {
+      "name": "蛲虫病",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/threadworms/"
+    },
+    {
+      "name": "头虱病",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/head-lice-and-nits/"
+    },
+    {
+      "name": "百日咳",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/whooping-cough/"
+    },
+    {
+      "name": "传染性单核细胞增多症",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/glandular-fever/"
+    },
+    {
+      "name": "手部汗疱疹",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/pompholyx/"
+    },
+    {
+      "name": "腘窝囊肿",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/bakers-cyst/"
+    },
+    {
+      "name": "颈部急性斜颈",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/symptoms/neck-pain-and-stiff-neck/"
+    },
+    {
+      "name": "打嗝不止",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/symptoms/hiccups/"
+    },
+    {
+      "name": "足部水疱",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/blisters/"
+    },
+    {
+      "name": "烫伤",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/conditions/burns-and-scalds/"
+    },
+    {
+      "name": "腋臭",
+      "status": "ok",
+      "source_url": "https://www.nhs.uk/symptoms/body-odour-bo/"
+    }
+  ],
+  "ok": 97,
+  "safety": 3,
+  "database": {
+    "before": 12121,
+    "first": [
+      {
+        "scanned": 100,
+        "chunks": 100,
+        "added": 100,
+        "skipped": 0,
+        "failed": 0,
+        "embed_ms": 108042.1,
+        "total_ms": 119447.5,
+        "embed_backend": "ollama",
+        "store": "qdrant",
+        "total_chunks": 12221,
+        "dim": 1024,
+        "distance": "Cosine",
+        "by_kind": {
+          "condition": 100
+        },
+        "avg_embed_ms_per_chunk": 1080.42
+      },
+      {
+        "scanned": 2,
+        "chunks": 12,
+        "added": 0,
+        "skipped": 12,
+        "failed": 0,
+        "embed_ms": 0.0,
+        "total_ms": 36.4,
+        "embed_backend": "ollama",
+        "store": "qdrant",
+        "total_chunks": 12221,
+        "dim": 1024,
+        "distance": "Cosine",
+        "by_kind": {},
+        "avg_embed_ms_per_chunk": 0.0
+      }
+    ],
+    "repeated": {
+      "scanned": 100,
+      "chunks": 100,
+      "added": 0,
+      "skipped": 100,
+      "failed": 0,
+      "embed_ms": 0.0,
+      "total_ms": 2649.1,
+      "embed_backend": "ollama",
+      "store": "qdrant",
+      "total_chunks": 12221,
+      "dim": 1024,
+      "distance": "Cosine",
+      "by_kind": {},
+      "avg_embed_ms_per_chunk": 0.0
+    },
+    "after": 12221,
+    "confirmed_distinct_documents": 100
+  }
+}

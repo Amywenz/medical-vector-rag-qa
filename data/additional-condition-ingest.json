@@ -1,0 +1,56 @@
+{
+  "before": 12121,
+  "first": [
+    {
+      "scanned": 100,
+      "chunks": 100,
+      "added": 100,
+      "skipped": 0,
+      "failed": 0,
+      "embed_ms": 108042.1,
+      "total_ms": 119447.5,
+      "embed_backend": "ollama",
+      "store": "qdrant",
+      "total_chunks": 12221,
+      "dim": 1024,
+      "distance": "Cosine",
+      "by_kind": {
+        "condition": 100
+      },
+      "avg_embed_ms_per_chunk": 1080.42
+    },
+    {
+      "scanned": 2,
+      "chunks": 12,
+      "added": 0,
+      "skipped": 12,
+      "failed": 0,
+      "embed_ms": 0.0,
+      "total_ms": 36.4,
+      "embed_backend": "ollama",
+      "store": "qdrant",
+      "total_chunks": 12221,
+      "dim": 1024,
+      "distance": "Cosine",
+      "by_kind": {},
+      "avg_embed_ms_per_chunk": 0.0
+    }
+  ],
+  "repeated": {
+    "scanned": 100,
+    "chunks": 100,
+    "added": 0,
+    "skipped": 100,
+    "failed": 0,
+    "embed_ms": 0.0,
+    "total_ms": 2649.1,
+    "embed_backend": "ollama",
+    "store": "qdrant",
+    "total_chunks": 12221,
+    "dim": 1024,
+    "distance": "Cosine",
+    "by_kind": {},
+    "avg_embed_ms_per_chunk": 0.0
+  },
+  "after": 12221
+}

@@ -1,0 +1,2531 @@
+[
+  {
+    "name": "高血压",
+    "aliases": [
+      "原发性高血压"
+    ],
+    "kind": "disease",
+    "department": "心血管内科",
+    "source": "disease/高血压.md",
+    "label_ids": [
+      "H10950224"
+    ]
+  },
+  {
+    "name": "冠心病",
+    "aliases": [
+      "冠状动脉粥样硬化性心脏病"
+    ],
+    "kind": "disease",
+    "department": "心血管内科",
+    "source": "disease/冠心病.md",
+    "label_ids": []
+  },
+  {
+    "name": "心力衰竭",
+    "aliases": [
+      "充血性心力衰竭"
+    ],
+    "kind": "disease",
+    "department": "心血管内科",
+    "source": "disease/心力衰竭.md",
+    "label_ids": []
+  },
+  {
+    "name": "心房颤动",
+    "aliases": [
+      "房颤"
+    ],
+    "kind": "disease",
+    "department": "心血管内科",
+    "source": "disease/心房颤动.md",
+    "label_ids": []
+  },
+  {
+    "name": "高脂血症",
+    "aliases": [
+      "血脂异常"
+    ],
+    "kind": "disease",
+    "department": "心血管内科",
+    "source": "disease/高脂血症.md",
+    "label_ids": []
+  },
+  {
+    "name": "动脉粥样硬化",
+    "aliases": [
+      "动脉硬化"
+    ],
+    "kind": "disease",
+    "department": "心血管内科",
+    "source": "disease/动脉粥样硬化.md",
+    "label_ids": []
+  },
+  {
+    "name": "心肌炎",
+    "aliases": [
+      "病毒性心肌炎"
+    ],
+    "kind": "disease",
+    "department": "心血管内科",
+    "source": "disease/心肌炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "风湿性心脏病",
+    "aliases": [
+      "风心病"
+    ],
+    "kind": "disease",
+    "department": "心血管内科",
+    "source": "disease/风湿性心脏病.md",
+    "label_ids": []
+  },
+  {
+    "name": "深静脉血栓",
+    "aliases": [
+      "下肢深静脉血栓形成"
+    ],
+    "kind": "disease",
+    "department": "血管外科",
+    "source": "disease/深静脉血栓.md",
+    "label_ids": []
+  },
+  {
+    "name": "肺栓塞",
+    "aliases": [
+      "肺动脉栓塞"
+    ],
+    "kind": "disease",
+    "department": "呼吸内科",
+    "source": "disease/肺栓塞.md",
+    "label_ids": []
+  },
+  {
+    "name": "室性早搏",
+    "aliases": [
+      "室早"
+    ],
+    "kind": "disease",
+    "department": "心血管内科",
+    "source": "disease/室性早搏.md",
+    "label_ids": []
+  },
+  {
+    "name": "感染性心内膜炎",
+    "aliases": [
+      "亚急性细菌性心内膜炎"
+    ],
+    "kind": "disease",
+    "department": "心血管内科",
+    "source": "disease/感染性心内膜炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "感冒",
+    "aliases": [
+      "普通感冒",
+      "急性上呼吸道感染"
+    ],
+    "kind": "disease",
+    "department": "呼吸内科",
+    "source": "disease/感冒.md",
+    "label_ids": [
+      "H20010394"
+    ]
+  },
+  {
+    "name": "流行性感冒",
+    "aliases": [
+      "流感",
+      "甲型流感"
+    ],
+    "kind": "disease",
+    "department": "呼吸内科",
+    "source": "disease/流行性感冒.md",
+    "label_ids": [
+      "H20010394"
+    ]
+  },
+  {
+    "name": "急性支气管炎",
+    "aliases": [
+      "支气管炎"
+    ],
+    "kind": "disease",
+    "department": "呼吸内科",
+    "source": "disease/急性支气管炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "慢性阻塞性肺疾病",
+    "aliases": [
+      "慢阻肺",
+      "COPD"
+    ],
+    "kind": "disease",
+    "department": "呼吸内科",
+    "source": "disease/慢性阻塞性肺疾病.md",
+    "label_ids": []
+  },
+  {
+    "name": "支气管哮喘",
+    "aliases": [
+      "哮喘"
+    ],
+    "kind": "disease",
+    "department": "呼吸内科",
+    "source": "disease/支气管哮喘.md",
+    "label_ids": []
+  },
+  {
+    "name": "社区获得性肺炎",
+    "aliases": [
+      "肺炎"
+    ],
+    "kind": "disease",
+    "department": "呼吸内科",
+    "source": "disease/社区获得性肺炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "肺结核",
+    "aliases": [
+      "肺结核病",
+      "肺痨"
+    ],
+    "kind": "disease",
+    "department": "感染科",
+    "source": "disease/肺结核.md",
+    "label_ids": []
+  },
+  {
+    "name": "支气管扩张",
+    "aliases": [
+      "支扩"
+    ],
+    "kind": "disease",
+    "department": "呼吸内科",
+    "source": "disease/支气管扩张.md",
+    "label_ids": []
+  },
+  {
+    "name": "过敏性鼻炎",
+    "aliases": [
+      "变应性鼻炎",
+      "花粉症"
+    ],
+    "kind": "disease",
+    "department": "耳鼻喉科",
+    "source": "disease/过敏性鼻炎.md",
+    "label_ids": [
+      "H20070030"
+    ]
+  },
+  {
+    "name": "急性咽炎",
+    "aliases": [
+      "咽炎"
+    ],
+    "kind": "disease",
+    "department": "耳鼻喉科",
+    "source": "disease/急性咽炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "扁桃体炎",
+    "aliases": [
+      "急性化脓性扁桃体炎"
+    ],
+    "kind": "disease",
+    "department": "耳鼻喉科",
+    "source": "disease/扁桃体炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "睡眠呼吸暂停",
+    "aliases": [
+      "阻塞性睡眠呼吸暂停低通气综合征",
+      "OSAHS"
+    ],
+    "kind": "disease",
+    "department": "呼吸内科",
+    "source": "disease/睡眠呼吸暂停.md",
+    "label_ids": []
+  },
+  {
+    "name": "急性胃肠炎",
+    "aliases": [
+      "肠胃炎"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "source": "disease/急性胃肠炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "胃食管反流病",
+    "aliases": [
+      "反流性食管炎",
+      "GERD"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "source": "disease/胃食管反流病.md",
+    "label_ids": []
+  },
+  {
+    "name": "慢性胃炎",
+    "aliases": [
+      "慢性浅表性胃炎"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "source": "disease/慢性胃炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "消化性溃疡",
+    "aliases": [
+      "胃溃疡",
+      "十二指肠溃疡"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "source": "disease/消化性溃疡.md",
+    "label_ids": []
+  },
+  {
+    "name": "幽门螺杆菌感染",
+    "aliases": [
+      "幽门螺旋杆菌感染",
+      "HP感染"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "source": "disease/幽门螺杆菌感染.md",
+    "label_ids": []
+  },
+  {
+    "name": "功能性消化不良",
+    "aliases": [
+      "消化不良"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "source": "disease/功能性消化不良.md",
+    "label_ids": []
+  },
+  {
+    "name": "肠易激综合征",
+    "aliases": [
+      "IBS"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "source": "disease/肠易激综合征.md",
+    "label_ids": []
+  },
+  {
+    "name": "溃疡性结肠炎",
+    "aliases": [
+      "炎症性肠病"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "source": "disease/溃疡性结肠炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "肝硬化",
+    "aliases": [
+      "肝纤维化失代偿期"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "source": "disease/肝硬化.md",
+    "label_ids": []
+  },
+  {
+    "name": "非酒精性脂肪肝",
+    "aliases": [
+      "脂肪肝"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "source": "disease/非酒精性脂肪肝.md",
+    "label_ids": []
+  },
+  {
+    "name": "胆结石",
+    "aliases": [
+      "胆囊结石"
+    ],
+    "kind": "disease",
+    "department": "肝胆外科",
+    "source": "disease/胆结石.md",
+    "label_ids": []
+  },
+  {
+    "name": "急性胰腺炎",
+    "aliases": [
+      "胰腺炎"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "source": "disease/急性胰腺炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "痔疮",
+    "aliases": [
+      "痔"
+    ],
+    "kind": "disease",
+    "department": "肛肠科",
+    "source": "disease/痔疮.md",
+    "label_ids": []
+  },
+  {
+    "name": "功能性便秘",
+    "aliases": [
+      "便秘"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "source": "disease/功能性便秘.md",
+    "label_ids": [
+      "HJ20171057"
+    ]
+  },
+  {
+    "name": "2型糖尿病",
+    "aliases": [
+      "二型糖尿病",
+      "Ⅱ型糖尿病"
+    ],
+    "kind": "disease",
+    "department": "内分泌科",
+    "source": "disease/2型糖尿病.md",
+    "label_ids": [
+      "H20237004"
+    ]
+  },
+  {
+    "name": "1型糖尿病",
+    "aliases": [
+      "胰岛素依赖型糖尿病"
+    ],
+    "kind": "disease",
+    "department": "内分泌科",
+    "source": "disease/1型糖尿病.md",
+    "label_ids": []
+  },
+  {
+    "name": "甲状腺功能亢进",
+    "aliases": [
+      "甲亢",
+      "格雷夫斯病"
+    ],
+    "kind": "disease",
+    "department": "内分泌科",
+    "source": "disease/甲状腺功能亢进.md",
+    "label_ids": []
+  },
+  {
+    "name": "甲状腺功能减退",
+    "aliases": [
+      "甲减"
+    ],
+    "kind": "disease",
+    "department": "内分泌科",
+    "source": "disease/甲状腺功能减退.md",
+    "label_ids": []
+  },
+  {
+    "name": "甲状腺结节",
+    "aliases": [
+      "甲状腺肿块"
+    ],
+    "kind": "disease",
+    "department": "内分泌科",
+    "source": "disease/甲状腺结节.md",
+    "label_ids": []
+  },
+  {
+    "name": "痛风",
+    "aliases": [
+      "高尿酸血症",
+      "痛风性关节炎"
+    ],
+    "kind": "disease",
+    "department": "风湿免疫科",
+    "source": "disease/痛风.md",
+    "label_ids": []
+  },
+  {
+    "name": "骨质疏松",
+    "aliases": [
+      "原发性骨质疏松症"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "source": "disease/骨质疏松.md",
+    "label_ids": []
+  },
+  {
+    "name": "肥胖症",
+    "aliases": [
+      "单纯性肥胖"
+    ],
+    "kind": "disease",
+    "department": "内分泌科",
+    "source": "disease/肥胖症.md",
+    "label_ids": []
+  },
+  {
+    "name": "糖尿病肾病",
+    "aliases": [
+      "糖尿病肾损害"
+    ],
+    "kind": "disease",
+    "department": "肾内科",
+    "source": "disease/糖尿病肾病.md",
+    "label_ids": []
+  },
+  {
+    "name": "代谢综合征",
+    "aliases": [
+      "胰岛素抵抗综合征"
+    ],
+    "kind": "disease",
+    "department": "内分泌科",
+    "source": "disease/代谢综合征.md",
+    "label_ids": []
+  },
+  {
+    "name": "偏头痛",
+    "aliases": [
+      "血管性头痛"
+    ],
+    "kind": "disease",
+    "department": "神经内科",
+    "source": "disease/偏头痛.md",
+    "label_ids": [
+      "H20010394"
+    ]
+  },
+  {
+    "name": "紧张性头痛",
+    "aliases": [
+      "肌紧张性头痛"
+    ],
+    "kind": "disease",
+    "department": "神经内科",
+    "source": "disease/紧张性头痛.md",
+    "label_ids": []
+  },
+  {
+    "name": "脑梗死",
+    "aliases": [
+      "缺血性脑卒中",
+      "脑梗"
+    ],
+    "kind": "disease",
+    "department": "神经内科",
+    "source": "disease/脑梗死.md",
+    "label_ids": []
+  },
+  {
+    "name": "短暂性脑缺血发作",
+    "aliases": [
+      "TIA",
+      "小中风"
+    ],
+    "kind": "disease",
+    "department": "神经内科",
+    "source": "disease/短暂性脑缺血发作.md",
+    "label_ids": []
+  },
+  {
+    "name": "癫痫",
+    "aliases": [
+      "癫痫发作"
+    ],
+    "kind": "disease",
+    "department": "神经内科",
+    "source": "disease/癫痫.md",
+    "label_ids": []
+  },
+  {
+    "name": "帕金森病",
+    "aliases": [
+      "震颤麻痹"
+    ],
+    "kind": "disease",
+    "department": "神经内科",
+    "source": "disease/帕金森病.md",
+    "label_ids": []
+  },
+  {
+    "name": "阿尔茨海默病",
+    "aliases": [
+      "老年性痴呆"
+    ],
+    "kind": "disease",
+    "department": "神经内科",
+    "source": "disease/阿尔茨海默病.md",
+    "label_ids": []
+  },
+  {
+    "name": "面神经炎",
+    "aliases": [
+      "面瘫",
+      "贝尔麻痹"
+    ],
+    "kind": "disease",
+    "department": "神经内科",
+    "source": "disease/面神经炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "三叉神经痛",
+    "aliases": [
+      "痛性抽搐"
+    ],
+    "kind": "disease",
+    "department": "神经内科",
+    "source": "disease/三叉神经痛.md",
+    "label_ids": []
+  },
+  {
+    "name": "良性阵发性位置性眩晕",
+    "aliases": [
+      "耳石症",
+      "BPPV"
+    ],
+    "kind": "disease",
+    "department": "神经内科",
+    "source": "disease/良性阵发性位置性眩晕.md",
+    "label_ids": []
+  },
+  {
+    "name": "失眠障碍",
+    "aliases": [
+      "失眠"
+    ],
+    "kind": "disease",
+    "department": "精神心理科",
+    "source": "disease/失眠障碍.md",
+    "label_ids": []
+  },
+  {
+    "name": "周围神经病",
+    "aliases": [
+      "多发性神经病"
+    ],
+    "kind": "disease",
+    "department": "神经内科",
+    "source": "disease/周围神经病.md",
+    "label_ids": []
+  },
+  {
+    "name": "抑郁症",
+    "aliases": [
+      "抑郁障碍"
+    ],
+    "kind": "disease",
+    "department": "精神心理科",
+    "source": "disease/抑郁症.md",
+    "label_ids": []
+  },
+  {
+    "name": "焦虑障碍",
+    "aliases": [
+      "广泛性焦虑"
+    ],
+    "kind": "disease",
+    "department": "精神心理科",
+    "source": "disease/焦虑障碍.md",
+    "label_ids": []
+  },
+  {
+    "name": "双相情感障碍",
+    "aliases": [
+      "躁郁症"
+    ],
+    "kind": "disease",
+    "department": "精神心理科",
+    "source": "disease/双相情感障碍.md",
+    "label_ids": []
+  },
+  {
+    "name": "强迫症",
+    "aliases": [
+      "强迫性障碍"
+    ],
+    "kind": "disease",
+    "department": "精神心理科",
+    "source": "disease/强迫症.md",
+    "label_ids": []
+  },
+  {
+    "name": "注意缺陷多动障碍",
+    "aliases": [
+      "多动症",
+      "ADHD"
+    ],
+    "kind": "disease",
+    "department": "精神心理科",
+    "source": "disease/注意缺陷多动障碍.md",
+    "label_ids": []
+  },
+  {
+    "name": "尿路感染",
+    "aliases": [
+      "泌尿系感染",
+      "膀胱炎"
+    ],
+    "kind": "disease",
+    "department": "泌尿外科",
+    "source": "disease/尿路感染.md",
+    "label_ids": []
+  },
+  {
+    "name": "急性肾小球肾炎",
+    "aliases": [
+      "急性肾炎"
+    ],
+    "kind": "disease",
+    "department": "肾内科",
+    "source": "disease/急性肾小球肾炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "慢性肾脏病",
+    "aliases": [
+      "慢性肾功能不全"
+    ],
+    "kind": "disease",
+    "department": "肾内科",
+    "source": "disease/慢性肾脏病.md",
+    "label_ids": []
+  },
+  {
+    "name": "肾结石",
+    "aliases": [
+      "尿路结石"
+    ],
+    "kind": "disease",
+    "department": "泌尿外科",
+    "source": "disease/肾结石.md",
+    "label_ids": []
+  },
+  {
+    "name": "良性前列腺增生",
+    "aliases": [
+      "前列腺增生"
+    ],
+    "kind": "disease",
+    "department": "泌尿外科",
+    "source": "disease/良性前列腺增生.md",
+    "label_ids": []
+  },
+  {
+    "name": "慢性前列腺炎",
+    "aliases": [
+      "前列腺炎"
+    ],
+    "kind": "disease",
+    "department": "泌尿外科",
+    "source": "disease/慢性前列腺炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "肾病综合征",
+    "aliases": [
+      "肾病综合症"
+    ],
+    "kind": "disease",
+    "department": "肾内科",
+    "source": "disease/肾病综合征.md",
+    "label_ids": []
+  },
+  {
+    "name": "痛经",
+    "aliases": [
+      "原发性痛经"
+    ],
+    "kind": "disease",
+    "department": "妇科",
+    "source": "disease/痛经.md",
+    "label_ids": [
+      "H20010394"
+    ]
+  },
+  {
+    "name": "多囊卵巢综合征",
+    "aliases": [
+      "PCOS"
+    ],
+    "kind": "disease",
+    "department": "妇科",
+    "source": "disease/多囊卵巢综合征.md",
+    "label_ids": []
+  },
+  {
+    "name": "细菌性阴道病",
+    "aliases": [
+      "细菌性阴道炎"
+    ],
+    "kind": "disease",
+    "department": "妇科",
+    "source": "disease/细菌性阴道病.md",
+    "label_ids": []
+  },
+  {
+    "name": "外阴阴道假丝酵母菌病",
+    "aliases": [
+      "霉菌性阴道炎"
+    ],
+    "kind": "disease",
+    "department": "妇科",
+    "source": "disease/外阴阴道假丝酵母菌病.md",
+    "label_ids": []
+  },
+  {
+    "name": "子宫肌瘤",
+    "aliases": [
+      "子宫平滑肌瘤"
+    ],
+    "kind": "disease",
+    "department": "妇科",
+    "source": "disease/子宫肌瘤.md",
+    "label_ids": []
+  },
+  {
+    "name": "围绝经期综合征",
+    "aliases": [
+      "更年期综合征"
+    ],
+    "kind": "disease",
+    "department": "妇科",
+    "source": "disease/围绝经期综合征.md",
+    "label_ids": []
+  },
+  {
+    "name": "乳腺增生",
+    "aliases": [
+      "乳腺囊性增生病"
+    ],
+    "kind": "disease",
+    "department": "乳腺外科",
+    "source": "disease/乳腺增生.md",
+    "label_ids": []
+  },
+  {
+    "name": "盆腔炎性疾病",
+    "aliases": [
+      "盆腔炎"
+    ],
+    "kind": "disease",
+    "department": "妇科",
+    "source": "disease/盆腔炎性疾病.md",
+    "label_ids": []
+  },
+  {
+    "name": "小儿手足口病",
+    "aliases": [
+      "手足口病"
+    ],
+    "kind": "disease",
+    "department": "儿科",
+    "source": "disease/小儿手足口病.md",
+    "label_ids": []
+  },
+  {
+    "name": "小儿肺炎",
+    "aliases": [
+      "支气管肺炎"
+    ],
+    "kind": "disease",
+    "department": "儿科",
+    "source": "disease/小儿肺炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "小儿腹泻",
+    "aliases": [
+      "婴幼儿腹泻",
+      "轮状病毒肠炎"
+    ],
+    "kind": "disease",
+    "department": "儿科",
+    "source": "disease/小儿腹泻.md",
+    "label_ids": []
+  },
+  {
+    "name": "小儿湿疹",
+    "aliases": [
+      "特应性皮炎",
+      "婴儿湿疹"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "disease/小儿湿疹.md",
+    "label_ids": []
+  },
+  {
+    "name": "过敏性紫癜",
+    "aliases": [
+      "紫癜"
+    ],
+    "kind": "disease",
+    "department": "儿科",
+    "source": "disease/过敏性紫癜.md",
+    "label_ids": []
+  },
+  {
+    "name": "小儿热性惊厥",
+    "aliases": [
+      "高热惊厥"
+    ],
+    "kind": "disease",
+    "department": "儿科",
+    "source": "disease/小儿热性惊厥.md",
+    "label_ids": []
+  },
+  {
+    "name": "疱疹性咽峡炎",
+    "aliases": [
+      "咽峡炎"
+    ],
+    "kind": "disease",
+    "department": "儿科",
+    "source": "disease/疱疹性咽峡炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "小儿缺铁性贫血",
+    "aliases": [
+      "营养性贫血"
+    ],
+    "kind": "disease",
+    "department": "儿科",
+    "source": "disease/小儿缺铁性贫血.md",
+    "label_ids": []
+  },
+  {
+    "name": "湿疹",
+    "aliases": [
+      "特应性皮炎"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "disease/湿疹.md",
+    "label_ids": []
+  },
+  {
+    "name": "荨麻疹",
+    "aliases": [
+      "风疹块"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "disease/荨麻疹.md",
+    "label_ids": []
+  },
+  {
+    "name": "痤疮",
+    "aliases": [
+      "青春痘",
+      "寻常痤疮"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "disease/痤疮.md",
+    "label_ids": []
+  },
+  {
+    "name": "银屑病",
+    "aliases": [
+      "牛皮癣"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "disease/银屑病.md",
+    "label_ids": []
+  },
+  {
+    "name": "带状疱疹",
+    "aliases": [
+      "缠腰龙",
+      "蛇串疮"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "disease/带状疱疹.md",
+    "label_ids": []
+  },
+  {
+    "name": "足癣",
+    "aliases": [
+      "脚气",
+      "香港脚"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "disease/足癣.md",
+    "label_ids": [
+      "H20043171"
+    ]
+  },
+  {
+    "name": "接触性皮炎",
+    "aliases": [
+      "皮炎"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "disease/接触性皮炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "脂溢性皮炎",
+    "aliases": [
+      "头皮屑"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "disease/脂溢性皮炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "白癜风",
+    "aliases": [
+      "白斑病"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "disease/白癜风.md",
+    "label_ids": []
+  },
+  {
+    "name": "疥疮",
+    "aliases": [
+      "疥癣"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "disease/疥疮.md",
+    "label_ids": []
+  },
+  {
+    "name": "干眼症",
+    "aliases": [
+      "干眼",
+      "角结膜干燥症"
+    ],
+    "kind": "disease",
+    "department": "眼科",
+    "source": "disease/干眼症.md",
+    "label_ids": []
+  },
+  {
+    "name": "急性结膜炎",
+    "aliases": [
+      "红眼病",
+      "结膜炎"
+    ],
+    "kind": "disease",
+    "department": "眼科",
+    "source": "disease/急性结膜炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "麦粒肿",
+    "aliases": [
+      "针眼",
+      "睑腺炎"
+    ],
+    "kind": "disease",
+    "department": "眼科",
+    "source": "disease/麦粒肿.md",
+    "label_ids": []
+  },
+  {
+    "name": "白内障",
+    "aliases": [
+      "老年性白内障"
+    ],
+    "kind": "disease",
+    "department": "眼科",
+    "source": "disease/白内障.md",
+    "label_ids": []
+  },
+  {
+    "name": "原发性青光眼",
+    "aliases": [
+      "青光眼"
+    ],
+    "kind": "disease",
+    "department": "眼科",
+    "source": "disease/原发性青光眼.md",
+    "label_ids": []
+  },
+  {
+    "name": "近视",
+    "aliases": [
+      "近视眼",
+      "屈光不正"
+    ],
+    "kind": "disease",
+    "department": "眼科",
+    "source": "disease/近视.md",
+    "label_ids": []
+  },
+  {
+    "name": "中耳炎",
+    "aliases": [
+      "分泌性中耳炎",
+      "化脓性中耳炎"
+    ],
+    "kind": "disease",
+    "department": "耳鼻喉科",
+    "source": "disease/中耳炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "突发性耳聋",
+    "aliases": [
+      "突发聋"
+    ],
+    "kind": "disease",
+    "department": "耳鼻喉科",
+    "source": "disease/突发性耳聋.md",
+    "label_ids": []
+  },
+  {
+    "name": "慢性鼻窦炎",
+    "aliases": [
+      "鼻窦炎"
+    ],
+    "kind": "disease",
+    "department": "耳鼻喉科",
+    "source": "disease/慢性鼻窦炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "声带息肉",
+    "aliases": [
+      "声带小结"
+    ],
+    "kind": "disease",
+    "department": "耳鼻喉科",
+    "source": "disease/声带息肉.md",
+    "label_ids": []
+  },
+  {
+    "name": "梅尼埃病",
+    "aliases": [
+      "美尼尔病"
+    ],
+    "kind": "disease",
+    "department": "耳鼻喉科",
+    "source": "disease/梅尼埃病.md",
+    "label_ids": []
+  },
+  {
+    "name": "颈椎病",
+    "aliases": [
+      "神经根型颈椎病"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "source": "disease/颈椎病.md",
+    "label_ids": []
+  },
+  {
+    "name": "腰椎间盘突出症",
+    "aliases": [
+      "腰突"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "source": "disease/腰椎间盘突出症.md",
+    "label_ids": []
+  },
+  {
+    "name": "肩周炎",
+    "aliases": [
+      "冻结肩",
+      "五十肩"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "source": "disease/肩周炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "膝骨关节炎",
+    "aliases": [
+      "骨关节炎",
+      "退行性关节炎"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "source": "disease/膝骨关节炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "类风湿关节炎",
+    "aliases": [
+      "类风湿"
+    ],
+    "kind": "disease",
+    "department": "风湿免疫科",
+    "source": "disease/类风湿关节炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "腱鞘炎",
+    "aliases": [
+      "狭窄性腱鞘炎",
+      "鼠标手"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "source": "disease/腱鞘炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "腰肌劳损",
+    "aliases": [
+      "腰背肌筋膜炎"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "source": "disease/腰肌劳损.md",
+    "label_ids": []
+  },
+  {
+    "name": "肱骨外上髁炎",
+    "aliases": [
+      "网球肘"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "source": "disease/肱骨外上髁炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "强直性脊柱炎",
+    "aliases": [
+      "强直"
+    ],
+    "kind": "disease",
+    "department": "风湿免疫科",
+    "source": "disease/强直性脊柱炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "龋齿",
+    "aliases": [
+      "蛀牙",
+      "龋病"
+    ],
+    "kind": "disease",
+    "department": "口腔科",
+    "source": "disease/龋齿.md",
+    "label_ids": []
+  },
+  {
+    "name": "牙周炎",
+    "aliases": [
+      "牙周病"
+    ],
+    "kind": "disease",
+    "department": "口腔科",
+    "source": "disease/牙周炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "智齿冠周炎",
+    "aliases": [
+      "智齿发炎"
+    ],
+    "kind": "disease",
+    "department": "口腔科",
+    "source": "disease/智齿冠周炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "复发性口腔溃疡",
+    "aliases": [
+      "口腔溃疡",
+      "阿弗他溃疡"
+    ],
+    "kind": "disease",
+    "department": "口腔科",
+    "source": "disease/复发性口腔溃疡.md",
+    "label_ids": []
+  },
+  {
+    "name": "牙髓炎",
+    "aliases": [
+      "急性牙髓炎"
+    ],
+    "kind": "disease",
+    "department": "口腔科",
+    "source": "disease/牙髓炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "水痘",
+    "aliases": [
+      "水痘带状疱疹病毒感染"
+    ],
+    "kind": "disease",
+    "department": "感染科",
+    "source": "disease/水痘.md",
+    "label_ids": []
+  },
+  {
+    "name": "流行性腮腺炎",
+    "aliases": [
+      "痄腮",
+      "腮腺炎"
+    ],
+    "kind": "disease",
+    "department": "感染科",
+    "source": "disease/流行性腮腺炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "细菌性痢疾",
+    "aliases": [
+      "菌痢"
+    ],
+    "kind": "disease",
+    "department": "感染科",
+    "source": "disease/细菌性痢疾.md",
+    "label_ids": []
+  },
+  {
+    "name": "伤寒",
+    "aliases": [
+      "肠热症"
+    ],
+    "kind": "disease",
+    "department": "感染科",
+    "source": "disease/伤寒.md",
+    "label_ids": []
+  },
+  {
+    "name": "猩红热",
+    "aliases": [
+      "烂喉痧"
+    ],
+    "kind": "disease",
+    "department": "感染科",
+    "source": "disease/猩红热.md",
+    "label_ids": []
+  },
+  {
+    "name": "慢性乙型病毒性肝炎",
+    "aliases": [
+      "乙肝"
+    ],
+    "kind": "disease",
+    "department": "感染科",
+    "source": "disease/慢性乙型病毒性肝炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "缺铁性贫血",
+    "aliases": [
+      "贫血"
+    ],
+    "kind": "disease",
+    "department": "血液科",
+    "source": "disease/缺铁性贫血.md",
+    "label_ids": []
+  },
+  {
+    "name": "巨幼细胞性贫血",
+    "aliases": [
+      "叶酸缺乏性贫血"
+    ],
+    "kind": "disease",
+    "department": "血液科",
+    "source": "disease/巨幼细胞性贫血.md",
+    "label_ids": []
+  },
+  {
+    "name": "免疫性血小板减少症",
+    "aliases": [
+      "血小板减少性紫癜",
+      "ITP"
+    ],
+    "kind": "disease",
+    "department": "血液科",
+    "source": "disease/免疫性血小板减少症.md",
+    "label_ids": []
+  },
+  {
+    "name": "乳腺纤维腺瘤",
+    "aliases": [
+      "乳房纤维瘤"
+    ],
+    "kind": "disease",
+    "department": "乳腺外科",
+    "source": "disease/乳腺纤维腺瘤.md",
+    "label_ids": []
+  },
+  {
+    "name": "结直肠息肉",
+    "aliases": [
+      "肠息肉"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "source": "disease/结直肠息肉.md",
+    "label_ids": []
+  },
+  {
+    "name": "脂肪瘤",
+    "aliases": [
+      "皮下脂肪瘤"
+    ],
+    "kind": "disease",
+    "department": "普外科",
+    "source": "disease/脂肪瘤.md",
+    "label_ids": []
+  },
+  {
+    "name": "子宫颈上皮内瘤变",
+    "aliases": [
+      "宫颈癌前病变",
+      "CIN"
+    ],
+    "kind": "disease",
+    "department": "妇科",
+    "source": "disease/子宫颈上皮内瘤变.md",
+    "label_ids": []
+  },
+  {
+    "name": "甲状腺癌术后随访",
+    "aliases": [
+      "甲状腺癌"
+    ],
+    "kind": "disease",
+    "department": "甲状腺外科",
+    "source": "disease/甲状腺癌术后随访.md",
+    "label_ids": []
+  },
+  {
+    "name": "风热感冒",
+    "aliases": [
+      "风热型感冒",
+      "温病"
+    ],
+    "kind": "disease",
+    "department": "呼吸内科",
+    "source": "disease/风热感冒.md",
+    "label_ids": []
+  },
+  {
+    "name": "风寒感冒",
+    "aliases": [
+      "风寒型感冒"
+    ],
+    "kind": "disease",
+    "department": "呼吸内科",
+    "source": "disease/风寒感冒.md",
+    "label_ids": []
+  },
+  {
+    "name": "慢性荨麻疹",
+    "aliases": [],
+    "kind": "disease",
+    "department": "耳鼻喉科及皮肤科",
+    "source": "product_label/H20070030.md",
+    "label_ids": [
+      "H20070030"
+    ]
+  },
+  {
+    "name": "手癣",
+    "aliases": [],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "product_label/H20043171.md",
+    "label_ids": [
+      "H20043171"
+    ]
+  },
+  {
+    "name": "体癣",
+    "aliases": [],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "product_label/H20043171.md",
+    "label_ids": [
+      "H20043171"
+    ]
+  },
+  {
+    "name": "股癣",
+    "aliases": [],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "product_label/H20043171.md",
+    "label_ids": [
+      "H20043171"
+    ]
+  },
+  {
+    "name": "花斑糠疹",
+    "aliases": [
+      "花斑癣",
+      "汗斑"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "product_label/H20043171.md",
+    "label_ids": [
+      "H20043171"
+    ]
+  },
+  {
+    "name": "腹泻",
+    "aliases": [
+      "拉肚子",
+      "拉稀"
+    ],
+    "kind": "symptom",
+    "department": "消化内科",
+    "source": "common_condition/腹泻.md",
+    "label_ids": [],
+    "related_diseases": [
+      "急性胃肠炎",
+      "肠易激综合征",
+      "小儿腹泻"
+    ]
+  },
+  {
+    "name": "小腿抽筋",
+    "aliases": [
+      "腿抽筋",
+      "小腿痉挛",
+      "夜间腿抽筋"
+    ],
+    "kind": "symptom",
+    "department": "全科",
+    "source": "common_condition/小腿抽筋.md",
+    "label_ids": [],
+    "related_diseases": [
+      "周围神经病"
+    ]
+  },
+  {
+    "name": "新型冠状病毒感染",
+    "aliases": [
+      "新冠",
+      "新冠感染"
+    ],
+    "kind": "disease",
+    "department": "呼吸内科",
+    "source": "additional_condition/新型冠状病毒感染.md",
+    "label_ids": []
+  },
+  {
+    "name": "急性喉炎",
+    "aliases": [
+      "喉炎"
+    ],
+    "kind": "disease",
+    "department": "耳鼻喉科",
+    "source": "additional_condition/急性喉炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "非过敏性鼻炎",
+    "aliases": [
+      "血管运动性鼻炎"
+    ],
+    "kind": "disease",
+    "department": "耳鼻喉科",
+    "source": "additional_condition/非过敏性鼻炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "鼻息肉",
+    "aliases": [
+      "鼻腔息肉"
+    ],
+    "kind": "disease",
+    "department": "耳鼻喉科",
+    "source": "additional_condition/鼻息肉.md",
+    "label_ids": []
+  },
+  {
+    "name": "外耳道炎",
+    "aliases": [
+      "游泳耳"
+    ],
+    "kind": "disease",
+    "department": "耳鼻喉科",
+    "source": "additional_condition/外耳道炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "耳垢栓塞",
+    "aliases": [
+      "耵聍栓塞"
+    ],
+    "kind": "disease",
+    "department": "耳鼻喉科",
+    "source": "additional_condition/耳垢栓塞.md",
+    "label_ids": []
+  },
+  {
+    "name": "晕动病",
+    "aliases": [
+      "晕船",
+      "晕车"
+    ],
+    "kind": "disease",
+    "department": "全科",
+    "source": "additional_condition/晕动病.md",
+    "label_ids": []
+  },
+  {
+    "name": "过敏性结膜炎",
+    "aliases": [
+      "眼部过敏"
+    ],
+    "kind": "disease",
+    "department": "眼科",
+    "source": "additional_condition/过敏性结膜炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "睑缘炎",
+    "aliases": [
+      "眼睑边缘炎"
+    ],
+    "kind": "disease",
+    "department": "眼科",
+    "source": "additional_condition/睑缘炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "霰粒肿",
+    "aliases": [
+      "睑板腺囊肿"
+    ],
+    "kind": "disease",
+    "department": "眼科",
+    "source": "additional_condition/霰粒肿.md",
+    "label_ids": []
+  },
+  {
+    "name": "玻璃体飞蚊症",
+    "aliases": [
+      "飞蚊症"
+    ],
+    "kind": "disease",
+    "department": "眼科",
+    "source": "additional_condition/玻璃体飞蚊症.md",
+    "label_ids": []
+  },
+  {
+    "name": "远视",
+    "aliases": [
+      "远视眼"
+    ],
+    "kind": "disease",
+    "department": "眼科",
+    "source": "additional_condition/远视.md",
+    "label_ids": []
+  },
+  {
+    "name": "散光",
+    "aliases": [
+      "散光眼"
+    ],
+    "kind": "disease",
+    "department": "眼科",
+    "source": "additional_condition/散光.md",
+    "label_ids": []
+  },
+  {
+    "name": "脓疱疮",
+    "aliases": [
+      "黄水疮"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/脓疱疮.md",
+    "label_ids": []
+  },
+  {
+    "name": "疖",
+    "aliases": [
+      "火疖子",
+      "疖肿"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/疖.md",
+    "label_ids": []
+  },
+  {
+    "name": "蜂窝织炎",
+    "aliases": [
+      "皮肤蜂窝织炎"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/蜂窝织炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "玫瑰痤疮",
+    "aliases": [
+      "酒渣鼻"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/玫瑰痤疮.md",
+    "label_ids": []
+  },
+  {
+    "name": "玫瑰糠疹",
+    "aliases": [],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/玫瑰糠疹.md",
+    "label_ids": []
+  },
+  {
+    "name": "传染性软疣",
+    "aliases": [
+      "水瘊子"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/传染性软疣.md",
+    "label_ids": []
+  },
+  {
+    "name": "寻常疣",
+    "aliases": [
+      "瘊子"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/寻常疣.md",
+    "label_ids": []
+  },
+  {
+    "name": "跖疣",
+    "aliases": [
+      "足底疣"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/跖疣.md",
+    "label_ids": []
+  },
+  {
+    "name": "鸡眼",
+    "aliases": [
+      "足部鸡眼"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/鸡眼.md",
+    "label_ids": []
+  },
+  {
+    "name": "胼胝",
+    "aliases": [
+      "老茧"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/胼胝.md",
+    "label_ids": []
+  },
+  {
+    "name": "甲真菌病",
+    "aliases": [
+      "灰指甲"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/甲真菌病.md",
+    "label_ids": []
+  },
+  {
+    "name": "嵌甲",
+    "aliases": [
+      "指甲嵌入肉里"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/嵌甲.md",
+    "label_ids": []
+  },
+  {
+    "name": "唇疱疹",
+    "aliases": [
+      "单纯疱疹性唇炎"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/唇疱疹.md",
+    "label_ids": []
+  },
+  {
+    "name": "多汗症",
+    "aliases": [
+      "出汗过多"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/多汗症.md",
+    "label_ids": []
+  },
+  {
+    "name": "痱子",
+    "aliases": [
+      "汗疹"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/痱子.md",
+    "label_ids": []
+  },
+  {
+    "name": "晒伤",
+    "aliases": [
+      "日光灼伤"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/晒伤.md",
+    "label_ids": []
+  },
+  {
+    "name": "冻疮",
+    "aliases": [
+      "手足冻疮"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/冻疮.md",
+    "label_ids": []
+  },
+  {
+    "name": "虫咬性皮炎",
+    "aliases": [
+      "蚊虫叮咬反应"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/虫咬性皮炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "皮赘",
+    "aliases": [
+      "软纤维瘤"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/皮赘.md",
+    "label_ids": []
+  },
+  {
+    "name": "表皮囊肿",
+    "aliases": [
+      "皮脂腺囊肿"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/表皮囊肿.md",
+    "label_ids": []
+  },
+  {
+    "name": "腱鞘囊肿",
+    "aliases": [
+      "腕部囊肿"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "source": "additional_condition/腱鞘囊肿.md",
+    "label_ids": []
+  },
+  {
+    "name": "腕管综合征",
+    "aliases": [
+      "腕管卡压"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "source": "additional_condition/腕管综合征.md",
+    "label_ids": []
+  },
+  {
+    "name": "足底筋膜炎",
+    "aliases": [
+      "足跟筋膜炎"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "source": "additional_condition/足底筋膜炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "跟腱病",
+    "aliases": [
+      "跟腱疼痛"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "source": "additional_condition/跟腱病.md",
+    "label_ids": []
+  },
+  {
+    "name": "踝关节扭伤",
+    "aliases": [
+      "崴脚"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "source": "additional_condition/踝关节扭伤.md",
+    "label_ids": []
+  },
+  {
+    "name": "肌肉拉伤",
+    "aliases": [
+      "运动拉伤"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "source": "additional_condition/肌肉拉伤.md",
+    "label_ids": []
+  },
+  {
+    "name": "拇外翻",
+    "aliases": [
+      "大脚骨"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "source": "additional_condition/拇外翻.md",
+    "label_ids": []
+  },
+  {
+    "name": "锤状指",
+    "aliases": [
+      "槌状指"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "source": "additional_condition/锤状指.md",
+    "label_ids": []
+  },
+  {
+    "name": "滑囊炎",
+    "aliases": [
+      "关节滑囊炎"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "source": "additional_condition/滑囊炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "坐骨神经痛",
+    "aliases": [
+      "坐骨神经疼痛"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "source": "additional_condition/坐骨神经痛.md",
+    "label_ids": []
+  },
+  {
+    "name": "尾骨痛",
+    "aliases": [
+      "尾椎痛"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "source": "additional_condition/尾骨痛.md",
+    "label_ids": []
+  },
+  {
+    "name": "肋软骨炎",
+    "aliases": [
+      "胸壁肋软骨疼痛"
+    ],
+    "kind": "disease",
+    "department": "全科",
+    "source": "additional_condition/肋软骨炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "颞下颌关节紊乱",
+    "aliases": [
+      "颞颌关节紊乱"
+    ],
+    "kind": "disease",
+    "department": "口腔科",
+    "source": "additional_condition/颞下颌关节紊乱.md",
+    "label_ids": []
+  },
+  {
+    "name": "磨牙症",
+    "aliases": [
+      "夜间磨牙"
+    ],
+    "kind": "disease",
+    "department": "口腔科",
+    "source": "additional_condition/磨牙症.md",
+    "label_ids": []
+  },
+  {
+    "name": "牙龈炎",
+    "aliases": [
+      "牙龈发炎"
+    ],
+    "kind": "disease",
+    "department": "口腔科",
+    "source": "additional_condition/牙龈炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "牙脓肿",
+    "aliases": [
+      "牙源性脓肿"
+    ],
+    "kind": "disease",
+    "department": "口腔科",
+    "source": "additional_condition/牙脓肿.md",
+    "label_ids": []
+  },
+  {
+    "name": "口腔念珠菌病",
+    "aliases": [
+      "鹅口疮"
+    ],
+    "kind": "disease",
+    "department": "口腔科",
+    "source": "additional_condition/口腔念珠菌病.md",
+    "label_ids": []
+  },
+  {
+    "name": "舌苔异常",
+    "aliases": [
+      "白舌"
+    ],
+    "kind": "symptom",
+    "department": "口腔科",
+    "source": "additional_condition/舌苔异常.md",
+    "label_ids": []
+  },
+  {
+    "name": "肛裂",
+    "aliases": [
+      "肛门裂口"
+    ],
+    "kind": "disease",
+    "department": "肛肠外科",
+    "source": "additional_condition/肛裂.md",
+    "label_ids": []
+  },
+  {
+    "name": "肛瘘",
+    "aliases": [
+      "肛门瘘管"
+    ],
+    "kind": "disease",
+    "department": "肛肠外科",
+    "source": "additional_condition/肛瘘.md",
+    "label_ids": []
+  },
+  {
+    "name": "肛周脓肿",
+    "aliases": [
+      "肛门周围脓肿"
+    ],
+    "kind": "disease",
+    "department": "肛肠外科",
+    "source": "additional_condition/肛周脓肿.md",
+    "label_ids": []
+  },
+  {
+    "name": "脐疝",
+    "aliases": [
+      "肚脐疝"
+    ],
+    "kind": "disease",
+    "department": "普外科",
+    "source": "additional_condition/脐疝.md",
+    "label_ids": []
+  },
+  {
+    "name": "胆囊炎",
+    "aliases": [
+      "胆囊发炎"
+    ],
+    "kind": "disease",
+    "department": "普外科",
+    "source": "additional_condition/胆囊炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "阑尾炎",
+    "aliases": [
+      "急性阑尾炎"
+    ],
+    "kind": "disease",
+    "department": "普外科",
+    "source": "additional_condition/阑尾炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "乳糖不耐受",
+    "aliases": [
+      "喝奶腹泻"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "source": "additional_condition/乳糖不耐受.md",
+    "label_ids": []
+  },
+  {
+    "name": "食物中毒",
+    "aliases": [
+      "食源性疾病"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "source": "additional_condition/食物中毒.md",
+    "label_ids": []
+  },
+  {
+    "name": "诺如病毒胃肠炎",
+    "aliases": [
+      "诺如病毒感染"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "source": "additional_condition/诺如病毒胃肠炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "克罗恩病",
+    "aliases": [
+      "克隆病"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "source": "additional_condition/克罗恩病.md",
+    "label_ids": []
+  },
+  {
+    "name": "憩室病",
+    "aliases": [
+      "结肠憩室病"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "source": "additional_condition/憩室病.md",
+    "label_ids": []
+  },
+  {
+    "name": "妊娠期糖尿病",
+    "aliases": [
+      "孕期血糖异常"
+    ],
+    "kind": "disease",
+    "department": "产科",
+    "source": "additional_condition/妊娠期糖尿病.md",
+    "label_ids": []
+  },
+  {
+    "name": "经前期综合征",
+    "aliases": [
+      "PMS",
+      "经前综合征"
+    ],
+    "kind": "disease",
+    "department": "妇科",
+    "source": "additional_condition/经前期综合征.md",
+    "label_ids": []
+  },
+  {
+    "name": "子宫内膜异位症",
+    "aliases": [
+      "内异症"
+    ],
+    "kind": "disease",
+    "department": "妇科",
+    "source": "additional_condition/子宫内膜异位症.md",
+    "label_ids": []
+  },
+  {
+    "name": "卵巢囊肿",
+    "aliases": [
+      "卵巢囊性肿物"
+    ],
+    "kind": "disease",
+    "department": "妇科",
+    "source": "additional_condition/卵巢囊肿.md",
+    "label_ids": []
+  },
+  {
+    "name": "子宫腺肌病",
+    "aliases": [
+      "腺肌症"
+    ],
+    "kind": "disease",
+    "department": "妇科",
+    "source": "additional_condition/子宫腺肌病.md",
+    "label_ids": []
+  },
+  {
+    "name": "子宫脱垂",
+    "aliases": [
+      "盆腔器官脱垂"
+    ],
+    "kind": "disease",
+    "department": "妇科",
+    "source": "additional_condition/子宫脱垂.md",
+    "label_ids": []
+  },
+  {
+    "name": "压力性尿失禁",
+    "aliases": [
+      "咳嗽漏尿"
+    ],
+    "kind": "disease",
+    "department": "泌尿外科",
+    "source": "additional_condition/压力性尿失禁.md",
+    "label_ids": []
+  },
+  {
+    "name": "间质性膀胱炎",
+    "aliases": [
+      "膀胱疼痛综合征"
+    ],
+    "kind": "disease",
+    "department": "泌尿外科",
+    "source": "additional_condition/间质性膀胱炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "包皮龟头炎",
+    "aliases": [
+      "龟头炎"
+    ],
+    "kind": "disease",
+    "department": "泌尿外科",
+    "source": "additional_condition/包皮龟头炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "包茎",
+    "aliases": [
+      "包皮口狭窄"
+    ],
+    "kind": "disease",
+    "department": "泌尿外科",
+    "source": "additional_condition/包茎.md",
+    "label_ids": []
+  },
+  {
+    "name": "附睾炎",
+    "aliases": [
+      "附睾感染"
+    ],
+    "kind": "disease",
+    "department": "泌尿外科",
+    "source": "additional_condition/附睾炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "精索静脉曲张",
+    "aliases": [
+      "精索静脉扩张"
+    ],
+    "kind": "disease",
+    "department": "泌尿外科",
+    "source": "additional_condition/精索静脉曲张.md",
+    "label_ids": []
+  },
+  {
+    "name": "下肢静脉曲张",
+    "aliases": [
+      "腿部静脉曲张"
+    ],
+    "kind": "disease",
+    "department": "血管外科",
+    "source": "additional_condition/下肢静脉曲张.md",
+    "label_ids": []
+  },
+  {
+    "name": "雷诺现象",
+    "aliases": [
+      "雷诺综合征"
+    ],
+    "kind": "disease",
+    "department": "风湿免疫科",
+    "source": "additional_condition/雷诺现象.md",
+    "label_ids": []
+  },
+  {
+    "name": "低血压",
+    "aliases": [
+      "血压偏低"
+    ],
+    "kind": "disease",
+    "department": "心血管内科",
+    "source": "additional_condition/低血压.md",
+    "label_ids": []
+  },
+  {
+    "name": "低血糖症",
+    "aliases": [
+      "血糖过低"
+    ],
+    "kind": "disease",
+    "department": "内分泌科",
+    "source": "additional_condition/低血糖症.md",
+    "label_ids": []
+  },
+  {
+    "name": "维生素B12缺乏症",
+    "aliases": [
+      "维生素B12缺乏"
+    ],
+    "kind": "disease",
+    "department": "内科",
+    "source": "additional_condition/维生素B12缺乏症.md",
+    "label_ids": []
+  },
+  {
+    "name": "骨软化症",
+    "aliases": [],
+    "kind": "disease",
+    "department": "内分泌科",
+    "source": "additional_condition/骨软化症.md",
+    "label_ids": []
+  },
+  {
+    "name": "不宁腿综合征",
+    "aliases": [
+      "不安腿"
+    ],
+    "kind": "disease",
+    "department": "神经内科",
+    "source": "additional_condition/不宁腿综合征.md",
+    "label_ids": []
+  },
+  {
+    "name": "药物过度使用性头痛",
+    "aliases": [
+      "止痛药相关头痛"
+    ],
+    "kind": "disease",
+    "department": "神经内科",
+    "source": "additional_condition/药物过度使用性头痛.md",
+    "label_ids": []
+  },
+  {
+    "name": "惊恐障碍",
+    "aliases": [
+      "惊恐症"
+    ],
+    "kind": "disease",
+    "department": "精神心理科",
+    "source": "additional_condition/惊恐障碍.md",
+    "label_ids": []
+  },
+  {
+    "name": "社交焦虑障碍",
+    "aliases": [
+      "社交恐惧症"
+    ],
+    "kind": "disease",
+    "department": "精神心理科",
+    "source": "additional_condition/社交焦虑障碍.md",
+    "label_ids": []
+  },
+  {
+    "name": "创伤后应激障碍",
+    "aliases": [
+      "PTSD"
+    ],
+    "kind": "disease",
+    "department": "精神心理科",
+    "source": "additional_condition/创伤后应激障碍.md",
+    "label_ids": []
+  },
+  {
+    "name": "季节性情感障碍",
+    "aliases": [
+      "季节性抑郁"
+    ],
+    "kind": "disease",
+    "department": "精神心理科",
+    "source": "additional_condition/季节性情感障碍.md",
+    "label_ids": []
+  },
+  {
+    "name": "婴儿肠绞痛",
+    "aliases": [
+      "婴幼儿肠绞痛"
+    ],
+    "kind": "disease",
+    "department": "儿科",
+    "source": "additional_condition/婴儿肠绞痛.md",
+    "label_ids": []
+  },
+  {
+    "name": "尿布皮炎",
+    "aliases": [
+      "尿布疹"
+    ],
+    "kind": "disease",
+    "department": "儿科",
+    "source": "additional_condition/尿布皮炎.md",
+    "label_ids": []
+  },
+  {
+    "name": "婴儿脂溢性结痂",
+    "aliases": [
+      "乳痂"
+    ],
+    "kind": "disease",
+    "department": "儿科",
+    "source": "additional_condition/婴儿脂溢性结痂.md",
+    "label_ids": []
+  },
+  {
+    "name": "蛲虫病",
+    "aliases": [
+      "蛲虫感染"
+    ],
+    "kind": "disease",
+    "department": "儿科",
+    "source": "additional_condition/蛲虫病.md",
+    "label_ids": []
+  },
+  {
+    "name": "头虱病",
+    "aliases": [
+      "头虱感染"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/头虱病.md",
+    "label_ids": []
+  },
+  {
+    "name": "百日咳",
+    "aliases": [
+      "百日咳感染"
+    ],
+    "kind": "disease",
+    "department": "呼吸内科",
+    "source": "additional_condition/百日咳.md",
+    "label_ids": []
+  },
+  {
+    "name": "传染性单核细胞增多症",
+    "aliases": [
+      "腺热"
+    ],
+    "kind": "disease",
+    "department": "感染科",
+    "source": "additional_condition/传染性单核细胞增多症.md",
+    "label_ids": []
+  },
+  {
+    "name": "手部汗疱疹",
+    "aliases": [
+      "汗疱疹"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/手部汗疱疹.md",
+    "label_ids": []
+  },
+  {
+    "name": "腘窝囊肿",
+    "aliases": [
+      "贝克囊肿"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "source": "additional_condition/腘窝囊肿.md",
+    "label_ids": []
+  },
+  {
+    "name": "颈部急性斜颈",
+    "aliases": [
+      "落枕"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "source": "additional_condition/颈部急性斜颈.md",
+    "label_ids": []
+  },
+  {
+    "name": "打嗝不止",
+    "aliases": [
+      "持续呃逆"
+    ],
+    "kind": "symptom",
+    "department": "消化内科",
+    "source": "additional_condition/打嗝不止.md",
+    "label_ids": []
+  },
+  {
+    "name": "足部水疱",
+    "aliases": [
+      "摩擦性水疱"
+    ],
+    "kind": "symptom",
+    "department": "皮肤科",
+    "source": "additional_condition/足部水疱.md",
+    "label_ids": []
+  },
+  {
+    "name": "烫伤",
+    "aliases": [
+      "热液烫伤"
+    ],
+    "kind": "disease",
+    "department": "烧伤科",
+    "source": "additional_condition/烫伤.md",
+    "label_ids": []
+  },
+  {
+    "name": "腋臭",
+    "aliases": [
+      "狐臭"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "source": "additional_condition/腋臭.md",
+    "label_ids": []
+  }
+]

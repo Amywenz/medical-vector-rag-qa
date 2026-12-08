@@ -1,0 +1,2181 @@
+[
+  {
+    "name": "新型冠状病毒感染",
+    "aliases": [
+      "新冠",
+      "新冠感染"
+    ],
+    "kind": "disease",
+    "department": "呼吸内科",
+    "description": "由新型冠状病毒引起的呼吸道感染，严重程度因人而异",
+    "symptoms": [
+      "发热",
+      "咳嗽",
+      "乏力"
+    ],
+    "guidance": "休息并补充水分，属于重症高风险人群或症状加重时尽早联系医生",
+    "source": "additional_condition/新型冠状病毒感染.md",
+    "source_url": "https://www.nhs.uk/conditions/covid-19/",
+    "source_title": "COVID-19",
+    "fetched_at": "2026-12-03T11:36:49.469505+00:00",
+    "source_sha256": "32118c15d8a63b1fcf3dbdd71894fbeeb51d7882eedb0c26d791a2b001af1ae7",
+    "archive": "condition_sources/新型冠状病毒感染.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "急性喉炎",
+    "aliases": [
+      "喉炎"
+    ],
+    "kind": "disease",
+    "department": "耳鼻喉科",
+    "description": "喉部炎症可导致声音改变，常在上呼吸道感染后出现",
+    "symptoms": [
+      "声音嘶哑",
+      "咽痛"
+    ],
+    "guidance": "减少用嗓，避免烟雾刺激，声音持续嘶哑应接受检查",
+    "source": "additional_condition/急性喉炎.md",
+    "source_url": "https://www.nhs.uk/conditions/laryngitis/",
+    "source_title": "Laryngitis",
+    "fetched_at": "2026-12-03T11:36:49.466978+00:00",
+    "source_sha256": "b7c531fa056bbc2c9c26cabd1361a4af81a3a1f7362fd84ba4efb1593be8bf98",
+    "archive": "condition_sources/急性喉炎.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "非过敏性鼻炎",
+    "aliases": [
+      "血管运动性鼻炎"
+    ],
+    "kind": "disease",
+    "department": "耳鼻喉科",
+    "description": "鼻黏膜受到非过敏因素刺激后出现的鼻部不适",
+    "symptoms": [
+      "鼻塞",
+      "流涕"
+    ],
+    "guidance": "观察与温度和刺激物的关系，持续不适时请医生或药师评估",
+    "source": "additional_condition/非过敏性鼻炎.md",
+    "source_url": "https://www.nhs.uk/conditions/non-allergic-rhinitis/",
+    "source_title": "Non-allergic rhinitis",
+    "fetched_at": "2026-12-03T11:36:49.469654+00:00",
+    "source_sha256": "1dada17d95dc7b731c2d065697e0ff2ded88521246170a2eb97df3eb1ce1f45f",
+    "archive": "condition_sources/非过敏性鼻炎.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "鼻息肉",
+    "aliases": [
+      "鼻腔息肉"
+    ],
+    "kind": "disease",
+    "department": "耳鼻喉科",
+    "description": "鼻腔或鼻窦出现柔软的黏膜增生，可妨碍通气和嗅觉",
+    "symptoms": [
+      "鼻塞",
+      "嗅觉减退"
+    ],
+    "guidance": "持续鼻塞或嗅觉下降时到耳鼻喉科检查，治疗需按检查结果决定",
+    "source": "additional_condition/鼻息肉.md",
+    "source_url": "https://www.nhs.uk/conditions/nasal-polyps/",
+    "source_title": "Nasal polyps",
+    "fetched_at": "2026-12-03T11:36:49.469795+00:00",
+    "source_sha256": "bfe3f6b48fa09d66eb29d7cd0ef9c7932d1cef01951f0243e3ab2b3f29697d06",
+    "archive": "condition_sources/鼻息肉.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "外耳道炎",
+    "aliases": [
+      "游泳耳"
+    ],
+    "kind": "disease",
+    "department": "耳鼻喉科",
+    "description": "外耳道皮肤发炎，可与进水或局部损伤有关",
+    "symptoms": [
+      "耳痛",
+      "耳痒"
+    ],
+    "guidance": "避免挖耳并保持外耳道干燥，滴耳药需先核对鼓膜状况",
+    "source": "additional_condition/外耳道炎.md",
+    "source_url": "https://www.nhs.uk/conditions/ear-infections/",
+    "source_title": "Ear infections",
+    "fetched_at": "2026-12-03T11:36:50.380630+00:00",
+    "source_sha256": "494a22515b2aaf419058b4d42ab82e70b02f34289bf2df966b5691e876a28984",
+    "archive": "condition_sources/外耳道炎.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "耳垢栓塞",
+    "aliases": [
+      "耵聍栓塞"
+    ],
+    "kind": "disease",
+    "department": "耳鼻喉科",
+    "description": "耳垢堆积堵塞耳道可影响听力",
+    "symptoms": [
+      "耳闷",
+      "听力下降"
+    ],
+    "guidance": "避免用棉签深入耳道，疼痛或突然听力下降时应就医",
+    "source": "additional_condition/耳垢栓塞.md",
+    "source_url": "https://www.nhs.uk/conditions/earwax-build-up/",
+    "source_title": "Earwax build-up",
+    "fetched_at": "2026-12-03T11:36:49.469921+00:00",
+    "source_sha256": "4b2368052269625ef71de6fee469dcc9e426aa888138110732e2a217aae3da53",
+    "archive": "condition_sources/耳垢栓塞.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "晕动病",
+    "aliases": [
+      "晕船",
+      "晕车"
+    ],
+    "kind": "disease",
+    "department": "全科",
+    "description": "乘车或乘船等运动刺激可引起恶心等不适",
+    "symptoms": [
+      "恶心",
+      "呕吐"
+    ],
+    "guidance": "选择较平稳的位置并看远处，出行用药需核对年龄和嗜睡风险",
+    "source": "additional_condition/晕动病.md",
+    "source_url": "https://www.nhs.uk/conditions/motion-sickness/",
+    "source_title": "Motion sickness",
+    "fetched_at": "2026-12-03T11:36:50.836081+00:00",
+    "source_sha256": "969383bd59a95d8ac401387951453965834c086320d3b391658bf5d07ac2b7af",
+    "archive": "condition_sources/晕动病.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "过敏性结膜炎",
+    "aliases": [
+      "眼部过敏"
+    ],
+    "kind": "disease",
+    "department": "眼科",
+    "description": "过敏刺激可引起结膜炎症，需要与感染性结膜炎鉴别",
+    "symptoms": [
+      "眼痒",
+      "流泪"
+    ],
+    "guidance": "避免揉眼和接触诱因，眼痛或视力下降时及时到眼科检查",
+    "source": "additional_condition/过敏性结膜炎.md",
+    "source_url": "https://www.nhs.uk/conditions/conjunctivitis/",
+    "source_title": "Conjunctivitis",
+    "fetched_at": "2026-12-03T11:36:50.898124+00:00",
+    "source_sha256": "3dc70aa169a6780d410b44bf1edb887ff5e0da41aa7c09d650505265b7d35285",
+    "archive": "condition_sources/过敏性结膜炎.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "睑缘炎",
+    "aliases": [
+      "眼睑边缘炎"
+    ],
+    "kind": "disease",
+    "department": "眼科",
+    "description": "眼睑边缘反复出现炎症，可伴结痂和刺激感",
+    "symptoms": [
+      "眼痒",
+      "眼睑结痂"
+    ],
+    "guidance": "按指导进行眼睑清洁和温敷，持续症状需要眼科评估",
+    "source": "additional_condition/睑缘炎.md",
+    "source_url": "https://www.nhs.uk/conditions/blepharitis/",
+    "source_title": "Blepharitis",
+    "fetched_at": "2026-12-03T11:36:50.788807+00:00",
+    "source_sha256": "fb16ef735684299c4a2a1dc45ecfc581ebb70791e86d25fc545d080bcc3fea62",
+    "archive": "condition_sources/睑缘炎.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "霰粒肿",
+    "aliases": [
+      "睑板腺囊肿"
+    ],
+    "kind": "disease",
+    "department": "眼科",
+    "description": "眼睑肿块可能来自睑板腺阻塞，需要与其他眼睑病变鉴别",
+    "symptoms": [
+      "眼睑肿块"
+    ],
+    "guidance": "避免挤压，反复或长期存在的肿块应到眼科检查",
+    "source": "additional_condition/霰粒肿.md",
+    "source_url": "https://www.nhs.uk/symptoms/eyelid-problems/",
+    "source_title": "Eyelid problems",
+    "fetched_at": "2026-12-03T11:36:51.681540+00:00",
+    "source_sha256": "834697943f0d51adc16c7b6a35d856f514d644bcad1806152be4100e5ce1b012",
+    "archive": "condition_sources/霰粒肿.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "玻璃体飞蚊症",
+    "aliases": [
+      "飞蚊症"
+    ],
+    "kind": "disease",
+    "department": "眼科",
+    "description": "眼前出现漂浮的点状或线状影像，突然增多时需要排查视网膜问题",
+    "symptoms": [
+      "眼前漂浮物",
+      "闪光感"
+    ],
+    "guidance": "首次或突然增多、伴闪光或视野遮挡时尽快到眼科就诊",
+    "source": "additional_condition/玻璃体飞蚊症.md",
+    "source_url": "https://www.nhs.uk/symptoms/floaters-and-flashes-in-the-eyes/",
+    "source_title": "Floaters and flashes in the eyes",
+    "fetched_at": "2026-12-03T11:36:52.453595+00:00",
+    "source_sha256": "0222d5cc8ad598c5b57d00b0ff65ff9bebde7651f55bf49fdf2a453231a75833",
+    "archive": "condition_sources/玻璃体飞蚊症.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "远视",
+    "aliases": [
+      "远视眼"
+    ],
+    "kind": "disease",
+    "department": "眼科",
+    "description": "屈光状态异常可造成近距离视物困难或眼疲劳",
+    "symptoms": [
+      "近处视物模糊",
+      "眼疲劳"
+    ],
+    "guidance": "通过验光明确情况，按需进行屈光矫正",
+    "source": "additional_condition/远视.md",
+    "source_url": "https://www.nhs.uk/conditions/long-sightedness/",
+    "source_title": "Long-sightedness",
+    "fetched_at": "2026-12-03T11:36:51.976297+00:00",
+    "source_sha256": "0cd52d62ea258f2ffa9de89364105c1d2e1c8b5e0ee5d2833bd5b8015baf29f5",
+    "archive": "condition_sources/远视.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "散光",
+    "aliases": [
+      "散光眼"
+    ],
+    "kind": "disease",
+    "department": "眼科",
+    "description": "角膜或晶状体曲率不规则可使视物模糊",
+    "symptoms": [
+      "视物模糊",
+      "眼疲劳"
+    ],
+    "guidance": "到眼科或正规验光机构检查，按需矫正",
+    "source": "additional_condition/散光.md",
+    "source_url": "https://www.nhs.uk/conditions/astigmatism/",
+    "source_title": "Astigmatism",
+    "fetched_at": "2026-12-03T11:36:52.075167+00:00",
+    "source_sha256": "20e152cac7a0c2bcb7500d91c5e922db017d4cf1404b524dbcadf4eb8ca52ebf",
+    "archive": "condition_sources/散光.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "脓疱疮",
+    "aliases": [
+      "黄水疮"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "具有传染性的浅表皮肤感染，常出现破溃和结痂",
+    "symptoms": [
+      "水疱",
+      "黄色结痂"
+    ],
+    "guidance": "注意洗手和独立使用毛巾，由医生评估局部或口服治疗",
+    "source": "additional_condition/脓疱疮.md",
+    "source_url": "https://www.nhs.uk/conditions/impetigo/",
+    "source_title": "Impetigo",
+    "fetched_at": "2026-12-03T11:36:53.004485+00:00",
+    "source_sha256": "d0d8ba1d6753b09d99b58036ef7231997d385d00d2425a06c24a632b10e6c3c9",
+    "archive": "condition_sources/脓疱疮.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "疖",
+    "aliases": [
+      "火疖子",
+      "疖肿"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "毛囊深部感染形成疼痛性结节",
+    "symptoms": [
+      "局部红肿",
+      "局部疼痛"
+    ],
+    "guidance": "可用清洁温敷，避免自行刺破，面部或反复发作时就医",
+    "source": "additional_condition/疖.md",
+    "source_url": "https://www.nhs.uk/conditions/boils/",
+    "source_title": "Boils",
+    "fetched_at": "2026-12-03T11:36:53.154449+00:00",
+    "source_sha256": "430ad2440db0519073d703dd9d7426aa56ab303497313c03a848f0f9b0f15a40",
+    "archive": "condition_sources/疖.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "蜂窝织炎",
+    "aliases": [
+      "皮肤蜂窝织炎"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "累及较深皮肤组织的感染可迅速扩展",
+    "symptoms": [
+      "皮肤红肿热痛"
+    ],
+    "guidance": "应及时就医评估抗感染治疗，伴全身不适或扩展迅速时尽快处理",
+    "source": "additional_condition/蜂窝织炎.md",
+    "source_url": "https://www.nhs.uk/conditions/cellulitis/",
+    "source_title": "Cellulitis",
+    "fetched_at": "2026-12-03T11:36:53.294390+00:00",
+    "source_sha256": "db212c3d1183688779e9c60c04f2a91f61c64458d5e5c5641540ee03fa7c85eb",
+    "archive": "condition_sources/蜂窝织炎.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "玫瑰痤疮",
+    "aliases": [
+      "酒渣鼻"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "面部反复泛红并可伴丘疹，需要长期管理诱因",
+    "symptoms": [
+      "面部泛红",
+      "面部丘疹"
+    ],
+    "guidance": "记录诱因并注意温和护肤和防晒，治疗由皮肤科制定",
+    "source": "additional_condition/玫瑰痤疮.md",
+    "source_url": "https://www.nhs.uk/conditions/rosacea/",
+    "source_title": "Rosacea",
+    "fetched_at": "2026-12-03T11:36:53.321043+00:00",
+    "source_sha256": "20f941d43998965024c7ea22f8f893386428313dccc6dd8c616be8a1334efdcd",
+    "archive": "condition_sources/玫瑰痤疮.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "玫瑰糠疹",
+    "aliases": [],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "可出现椭圆形鳞屑性皮疹，通常会逐渐缓解",
+    "symptoms": [
+      "躯干鳞屑性皮疹",
+      "瘙痒"
+    ],
+    "guidance": "皮疹性质不明或瘙痒明显时请皮肤科评估",
+    "source": "additional_condition/玫瑰糠疹.md",
+    "source_url": "https://www.nhs.uk/conditions/pityriasis-rosea/",
+    "source_title": "Pityriasis rosea",
+    "fetched_at": "2026-12-03T11:36:53.669793+00:00",
+    "source_sha256": "bd2c4429ab0713b377d06a3ba35450657f89aaf9b2645467178af3e4a35ba701",
+    "archive": "condition_sources/花斑样玫瑰糠疹.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "传染性软疣",
+    "aliases": [
+      "水瘊子"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "病毒引起的皮肤小丘疹可通过接触传播",
+    "symptoms": [
+      "中央凹陷丘疹"
+    ],
+    "guidance": "避免搔抓和共用毛巾，眼周或生殖器附近皮损需就医",
+    "source": "additional_condition/传染性软疣.md",
+    "source_url": "https://www.nhs.uk/conditions/molluscum-contagiosum/",
+    "source_title": "Molluscum contagiosum",
+    "fetched_at": "2026-12-03T11:36:54.213730+00:00",
+    "source_sha256": "8bbcafeccfb79b3b79c768698b68b2db48f1c7bb706ff53177321ccbabc0096f",
+    "archive": "condition_sources/传染性软疣.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "寻常疣",
+    "aliases": [
+      "瘊子"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "病毒引起的皮肤增生可出现粗糙疣体",
+    "symptoms": [
+      "粗糙皮肤赘生物"
+    ],
+    "guidance": "避免抓挠或共用修甲用品，治疗需核对部位和皮损性质",
+    "source": "additional_condition/寻常疣.md",
+    "source_url": "https://www.nhs.uk/conditions/warts-and-verrucas/",
+    "source_title": "Warts and verrucas",
+    "fetched_at": "2026-12-03T11:36:54.317068+00:00",
+    "source_sha256": "853d924a164ae8adf030d2ecdac8b76ae2e3675058c1dbdc71deeac77e247545",
+    "archive": "condition_sources/寻常疣.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "跖疣",
+    "aliases": [
+      "足底疣"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "足底病毒性疣可在受压时疼痛",
+    "symptoms": [
+      "足底硬性皮损",
+      "行走疼痛"
+    ],
+    "guidance": "与鸡眼鉴别后再治疗，糖尿病或循环不良者先请医生检查",
+    "source": "additional_condition/跖疣.md",
+    "source_url": "https://www.nhs.uk/conditions/warts-and-verrucas/",
+    "source_title": "Warts and verrucas",
+    "fetched_at": "2026-12-03T11:36:54.384409+00:00",
+    "source_sha256": "853d924a164ae8adf030d2ecdac8b76ae2e3675058c1dbdc71deeac77e247545",
+    "archive": "condition_sources/跖疣.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "鸡眼",
+    "aliases": [
+      "足部鸡眼"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "反复摩擦和受压造成局限性角质增厚",
+    "symptoms": [
+      "受压部位硬结",
+      "行走疼痛"
+    ],
+    "guidance": "调整鞋袜和受压因素，糖尿病或血流不良者避免自行切削",
+    "source": "additional_condition/鸡眼.md",
+    "source_url": "https://www.nhs.uk/conditions/corns-and-calluses/",
+    "source_title": "Corns and calluses",
+    "fetched_at": "2026-12-03T11:36:54.475272+00:00",
+    "source_sha256": "015a6eda4d3f0fb2334ca7a677fab8163a77afe09ba0f804f480b6b1a2e69e86",
+    "archive": "condition_sources/鸡眼.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "胼胝",
+    "aliases": [
+      "老茧"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "反复摩擦可使皮肤角质增厚形成老茧",
+    "symptoms": [
+      "皮肤角质增厚"
+    ],
+    "guidance": "减少摩擦和压力，破溃或感染时就医",
+    "source": "additional_condition/胼胝.md",
+    "source_url": "https://www.nhs.uk/conditions/corns-and-calluses/",
+    "source_title": "Corns and calluses",
+    "fetched_at": "2026-12-03T11:36:54.559652+00:00",
+    "source_sha256": "015a6eda4d3f0fb2334ca7a677fab8163a77afe09ba0f804f480b6b1a2e69e86",
+    "archive": "condition_sources/胼胝.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "甲真菌病",
+    "aliases": [
+      "灰指甲"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "真菌感染可引起指甲变色、增厚或易碎",
+    "symptoms": [
+      "指甲增厚",
+      "指甲变色"
+    ],
+    "guidance": "先确认病原与范围，口服抗真菌治疗需核对肝功能和合用药",
+    "source": "additional_condition/甲真菌病.md",
+    "source_url": "https://www.nhs.uk/conditions/fungal-nail-infection/",
+    "source_title": "Fungal nail infection",
+    "fetched_at": "2026-12-03T11:36:54.853726+00:00",
+    "source_sha256": "52978dbf9a01e3564a5517938c0137c66118037f9d6a5aa8b85a6361c8097001",
+    "archive": "condition_sources/甲真菌病.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "嵌甲",
+    "aliases": [
+      "指甲嵌入肉里"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "趾甲边缘嵌入周围皮肤可导致疼痛和感染",
+    "symptoms": [
+      "甲沟疼痛",
+      "甲周红肿"
+    ],
+    "guidance": "避免深挖甲角，化脓、疼痛加重或糖尿病患者应就医",
+    "source": "additional_condition/嵌甲.md",
+    "source_url": "https://www.nhs.uk/conditions/ingrown-toenail/",
+    "source_title": "Ingrown toenail",
+    "fetched_at": "2026-12-03T11:36:55.439506+00:00",
+    "source_sha256": "d419757f6651f14c943c0483f0200432a7f459b8bb7cfa02061a10a4693556c2",
+    "archive": "condition_sources/嵌甲.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "唇疱疹",
+    "aliases": [
+      "单纯疱疹性唇炎"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "唇周病毒感染可反复出现水疱并具有传染性",
+    "symptoms": [
+      "唇周刺痛",
+      "唇周水疱"
+    ],
+    "guidance": "避免接触疱液和共用唇部用品，靠近眼部或免疫功能低下者应就医",
+    "source": "additional_condition/唇疱疹.md",
+    "source_url": "https://www.nhs.uk/conditions/cold-sores/",
+    "source_title": "Cold sores",
+    "fetched_at": "2026-12-03T11:36:55.638381+00:00",
+    "source_sha256": "2d2e93df94f40467a11d4ee0344275be95d0e3f60bb2207beed872b60cbaac11",
+    "archive": "condition_sources/唇疱疹.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "多汗症",
+    "aliases": [
+      "出汗过多"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "出汗明显增多可影响日常活动，需要区别继发病因",
+    "symptoms": [
+      "手足多汗",
+      "腋下多汗"
+    ],
+    "guidance": "穿透气衣物并记录诱因，新出现或伴其他症状时就医",
+    "source": "additional_condition/多汗症.md",
+    "source_url": "https://www.nhs.uk/conditions/excessive-sweating-hyperhidrosis/",
+    "source_title": "Excessive sweating (hyperhidrosis)",
+    "fetched_at": "2026-12-03T11:36:55.700745+00:00",
+    "source_sha256": "eb4df4e8a09fdd3d305a7287976286e4f02644e344481f01c1318886601c0f21",
+    "archive": "condition_sources/多汗症.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "痱子",
+    "aliases": [
+      "汗疹"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "高温出汗环境可引起小丘疹和刺痒",
+    "symptoms": [
+      "细小丘疹",
+      "刺痒"
+    ],
+    "guidance": "保持凉爽和皮肤干燥，避免厚重衣物，发热或感染征象时就医",
+    "source": "additional_condition/痱子.md",
+    "source_url": "https://www.nhs.uk/conditions/heat-rash-prickly-heat/",
+    "source_title": "Heat rash (prickly heat)",
+    "fetched_at": "2026-12-03T11:36:55.770037+00:00",
+    "source_sha256": "a767aa39bb3afec728b9f084371d7a83a344b68c784c24217af5fe2b21f828b4",
+    "archive": "condition_sources/痱子.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "晒伤",
+    "aliases": [
+      "日光灼伤"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "紫外线照射过强可造成皮肤红痛甚至水疱",
+    "symptoms": [
+      "日晒后皮肤红痛",
+      "皮肤水疱"
+    ],
+    "guidance": "避开日晒并温和降温补水，严重起疱或全身不适应就医",
+    "source": "additional_condition/晒伤.md",
+    "source_url": "https://www.nhs.uk/conditions/sunburn/",
+    "source_title": "Sunburn",
+    "fetched_at": "2026-12-03T11:36:56.098429+00:00",
+    "source_sha256": "74f9a92b925e046f0003b5bdbe062d16c86f80bf5791c60684989de6011119c6",
+    "archive": "condition_sources/晒伤.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "冻疮",
+    "aliases": [
+      "手足冻疮"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "寒冷后出现的末端皮肤炎症可伴瘙痒疼痛",
+    "symptoms": [
+      "手足红紫肿块",
+      "瘙痒"
+    ],
+    "guidance": "逐渐保暖并避免直接高温加热，破溃或反复发作应就诊",
+    "source": "additional_condition/冻疮.md",
+    "source_url": "https://www.nhs.uk/conditions/chilblains/",
+    "source_title": "Chilblains",
+    "fetched_at": "2026-12-03T11:36:56.844275+00:00",
+    "source_sha256": "bfbcff11fa961e9f98cf3b4b86b7835125ae0303237e92df1192c3bbde7a2a3f",
+    "archive": "condition_sources/冻疮.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "虫咬性皮炎",
+    "aliases": [
+      "蚊虫叮咬反应"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "昆虫叮咬可引起局部皮肤炎症和瘙痒",
+    "symptoms": [
+      "叮咬部位红肿",
+      "瘙痒"
+    ],
+    "guidance": "清洁局部并避免搔抓，呼吸异常或全身过敏反应需要紧急处理",
+    "source": "additional_condition/虫咬性皮炎.md",
+    "source_url": "https://www.nhs.uk/conditions/insect-bites-and-stings/",
+    "source_title": "Insect bites and stings",
+    "fetched_at": "2026-12-03T11:36:57.081387+00:00",
+    "source_sha256": "046884ccc5e618a08183b8201fcceac13240b47f9462270bc5a93e9e5db7d0cb",
+    "archive": "condition_sources/虫咬性皮炎.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "皮赘",
+    "aliases": [
+      "软纤维瘤"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "常见柔软皮肤赘生物可出现在皮肤褶皱处",
+    "symptoms": [
+      "柔软带蒂皮肤赘生物"
+    ],
+    "guidance": "性质不明、出血或变化明显时先由皮肤科确认",
+    "source": "additional_condition/皮赘.md",
+    "source_url": "https://www.nhs.uk/conditions/skin-tags/",
+    "source_title": "Skin tags",
+    "fetched_at": "2026-12-03T11:36:57.098366+00:00",
+    "source_sha256": "1b4a656d1866a66e676e5783323cab51036411bfdb863db33a7c196c2f21fc88",
+    "archive": "condition_sources/皮赘.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "表皮囊肿",
+    "aliases": [
+      "皮脂腺囊肿"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "皮下囊性肿物可在感染时出现红肿疼痛",
+    "symptoms": [
+      "皮下圆形肿块"
+    ],
+    "guidance": "避免挤压，红肿或反复发炎时到外科或皮肤科评估",
+    "source": "additional_condition/表皮囊肿.md",
+    "source_url": "https://www.nhs.uk/conditions/skin-cyst/",
+    "source_title": "Skin cyst",
+    "fetched_at": "2026-12-03T11:36:57.161415+00:00",
+    "source_sha256": "75e39871769b2dc29c1232e1fe58875631cf311d09eb16a90009fa4eb2bc0607",
+    "archive": "condition_sources/表皮囊肿.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "腱鞘囊肿",
+    "aliases": [
+      "腕部囊肿"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "description": "关节或腱鞘附近形成的囊性肿块可影响活动",
+    "symptoms": [
+      "腕部肿块",
+      "关节不适"
+    ],
+    "guidance": "不自行敲打或穿刺，疼痛或影响功能时检查",
+    "source": "additional_condition/腱鞘囊肿.md",
+    "source_url": "https://www.nhs.uk/conditions/ganglion-cyst/",
+    "source_title": "Ganglion cyst",
+    "fetched_at": "2026-12-03T11:36:58.285658+00:00",
+    "source_sha256": "57f8b341af3c8b61cbf7c510d099e374cbe46d3b26c12ac755086fa7869a2e2a",
+    "archive": "condition_sources/腱鞘囊肿.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "腕管综合征",
+    "aliases": [
+      "腕管卡压"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "description": "正中神经在手腕处受压可引起手部麻木疼痛",
+    "symptoms": [
+      "拇指侧手麻",
+      "夜间手痛"
+    ],
+    "guidance": "减少加重症状的活动并评估腕部支具，持续无力时就医",
+    "source": "additional_condition/腕管综合征.md",
+    "source_url": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/",
+    "source_title": "Carpal tunnel syndrome",
+    "fetched_at": "2026-12-03T11:36:58.047406+00:00",
+    "source_sha256": "acbc6069a55cc86154ab780af1f8cd77b9c717452dc28fbb502459025754c903",
+    "archive": "condition_sources/腕管综合征.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "足底筋膜炎",
+    "aliases": [
+      "足跟筋膜炎"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "description": "足底筋膜受刺激可造成足跟或足底疼痛",
+    "symptoms": [
+      "晨起足跟疼痛",
+      "起步痛"
+    ],
+    "guidance": "减少过度负荷，选择支撑良好的鞋并按指导伸展",
+    "source": "additional_condition/足底筋膜炎.md",
+    "source_url": "https://www.nhs.uk/conditions/plantar-fasciitis/",
+    "source_title": "Plantar fasciitis",
+    "fetched_at": "2026-12-03T11:36:58.268674+00:00",
+    "source_sha256": "b5e12fcf5db1813d6bf5683913505c5696ad433b0389cc8113886ce7c0d82e81",
+    "archive": "condition_sources/足底筋膜炎.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "跟腱病",
+    "aliases": [
+      "跟腱疼痛"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "description": "肌腱反复受力可出现疼痛和活动受限",
+    "symptoms": [
+      "跟腱部疼痛",
+      "活动痛"
+    ],
+    "guidance": "减少诱发负荷并逐步康复，突然剧痛或不能蹬地需就诊",
+    "source": "additional_condition/跟腱病.md",
+    "source_url": "https://www.nhs.uk/conditions/tendonitis/",
+    "source_title": "Tendonitis",
+    "fetched_at": "2026-12-03T11:36:58.280169+00:00",
+    "source_sha256": "a6c9ff4fec355caacbd124a24198e1978871cc9c682d01e3f6eb952e342e45cf",
+    "archive": "condition_sources/跟腱病.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "踝关节扭伤",
+    "aliases": [
+      "崴脚"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "description": "踝部韧带受到牵拉或损伤可出现肿痛",
+    "symptoms": [
+      "踝部肿胀",
+      "负重疼痛"
+    ],
+    "guidance": "早期保护患处并减少负重，无法行走或畸形时检查骨折可能",
+    "source": "additional_condition/踝关节扭伤.md",
+    "source_url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+    "source_title": "Sprains and strains",
+    "fetched_at": "2026-12-03T11:36:58.402753+00:00",
+    "source_sha256": "d5890c137fe49dc55dbb76c7ca457f8a63c7abc97a32552c33353a2fd4b1bf02",
+    "archive": "condition_sources/踝关节扭伤.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "肌肉拉伤",
+    "aliases": [
+      "运动拉伤"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "description": "肌肉过度牵拉可造成疼痛及活动受限",
+    "symptoms": [
+      "运动后局部疼痛",
+      "局部肿胀"
+    ],
+    "guidance": "暂停诱发活动，按恢复情况逐渐增加负荷，明显功能障碍应就医",
+    "source": "additional_condition/肌肉拉伤.md",
+    "source_url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+    "source_title": "Sprains and strains",
+    "fetched_at": "2026-12-03T11:36:58.386696+00:00",
+    "source_sha256": "d5890c137fe49dc55dbb76c7ca457f8a63c7abc97a32552c33353a2fd4b1bf02",
+    "archive": "condition_sources/肌肉拉伤.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "拇外翻",
+    "aliases": [
+      "大脚骨"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "description": "拇趾向外偏斜可造成第一跖趾关节突出和疼痛",
+    "symptoms": [
+      "大脚趾根部突出",
+      "鞋压疼痛"
+    ],
+    "guidance": "穿宽松合脚鞋，持续疼痛或行走困难时评估治疗",
+    "source": "additional_condition/拇外翻.md",
+    "source_url": "https://www.nhs.uk/conditions/bunions/",
+    "source_title": "Bunions",
+    "fetched_at": "2026-12-03T11:36:59.479675+00:00",
+    "source_sha256": "a7f12a2247516dd8f6e178327b561b458c35f56984bdae92c73cb43bdd2ab0b6",
+    "archive": "condition_sources/拇外翻.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "锤状指",
+    "aliases": [
+      "槌状指"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "description": "手指末节伸肌腱损伤可导致指尖无法主动伸直",
+    "symptoms": [
+      "指尖下垂",
+      "手指末端肿痛"
+    ],
+    "guidance": "尽早就医并按要求固定，避免反复屈曲受伤指尖",
+    "source": "additional_condition/锤状指.md",
+    "source_url": "https://www.nhs.uk/conditions/mallet-finger/",
+    "source_title": "Mallet finger",
+    "fetched_at": "2026-12-03T11:36:59.464097+00:00",
+    "source_sha256": "3b27388826063dd086b69f6f934f281bce1e2d9f08c5ca04b174288b51d9da6c",
+    "archive": "condition_sources/锤状指.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "滑囊炎",
+    "aliases": [
+      "关节滑囊炎"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "description": "关节附近滑囊发炎可导致局部疼痛与肿胀",
+    "symptoms": [
+      "关节附近压痛",
+      "局部肿胀"
+    ],
+    "guidance": "减少反复摩擦和负重，红热或发热时排查感染",
+    "source": "additional_condition/滑囊炎.md",
+    "source_url": "https://www.nhs.uk/conditions/bursitis/",
+    "source_title": "Bursitis",
+    "fetched_at": "2026-12-03T11:36:59.446377+00:00",
+    "source_sha256": "bd55a9985ef6060f73672a8a92c28b4f8221a091ad2824d24d900f1126ead66b",
+    "archive": "condition_sources/滑囊炎.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "坐骨神经痛",
+    "aliases": [
+      "坐骨神经疼痛"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "description": "坐骨神经受刺激可引起臀部向腿部放射的疼痛",
+    "symptoms": [
+      "臀腿放射痛",
+      "腿部麻木"
+    ],
+    "guidance": "在耐受范围内活动，出现会阴麻木或大小便异常需紧急就诊",
+    "source": "additional_condition/坐骨神经痛.md",
+    "source_url": "https://www.nhs.uk/conditions/sciatica/",
+    "source_title": "Sciatica",
+    "fetched_at": "2026-12-03T11:36:59.578214+00:00",
+    "source_sha256": "3f2b40764f806e7cde9fbfeaf593e19eb8096f2f8896c1b24b9bc18b082c3a84",
+    "archive": "condition_sources/坐骨神经痛.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "尾骨痛",
+    "aliases": [
+      "尾椎痛"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "description": "尾骨附近疼痛可与久坐、跌倒或分娩相关",
+    "symptoms": [
+      "坐位尾骨疼痛"
+    ],
+    "guidance": "减少持续受压并调整坐姿，长期不缓解时检查",
+    "source": "additional_condition/尾骨痛.md",
+    "source_url": "https://www.nhs.uk/conditions/tailbone-coccyx-pain/",
+    "source_title": "Tailbone (coccyx) pain",
+    "fetched_at": "2026-12-03T11:37:00.366742+00:00",
+    "source_sha256": "c0019508950333aa1cae113cdc92b17ee39c56e13af03fdd339ba48b089b4c18",
+    "archive": "condition_sources/尾骨痛.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "肋软骨炎",
+    "aliases": [
+      "胸壁肋软骨疼痛"
+    ],
+    "kind": "disease",
+    "department": "全科",
+    "description": "胸壁肋软骨区域炎症可出现随按压或活动变化的疼痛",
+    "symptoms": [
+      "胸壁压痛"
+    ],
+    "guidance": "首次胸部疼痛应先排除心肺急症，确诊后再进行对症处理",
+    "source": "additional_condition/肋软骨炎.md",
+    "source_url": "https://www.nhs.uk/conditions/costochondritis/",
+    "source_title": "Costochondritis",
+    "fetched_at": "2026-12-03T11:37:00.565220+00:00",
+    "source_sha256": "44bf548794a478a917a2fe3716f1c110a8cdf7d18a2524e0c09bfbff814cdb8b",
+    "archive": "condition_sources/肋软骨炎.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "颞下颌关节紊乱",
+    "aliases": [
+      "颞颌关节紊乱"
+    ],
+    "kind": "disease",
+    "department": "口腔科",
+    "description": "颌关节或咀嚼肌功能异常可影响张口咀嚼",
+    "symptoms": [
+      "下颌疼痛",
+      "张口弹响"
+    ],
+    "guidance": "减少咀嚼硬物和紧咬牙，持续疼痛或张口受限时到口腔科检查",
+    "source": "additional_condition/颞下颌关节紊乱.md",
+    "source_url": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/",
+    "source_title": "Temporomandibular disorder (TMD)",
+    "fetched_at": "2026-12-03T11:37:00.620624+00:00",
+    "source_sha256": "d76edf8db404130e72ca640972e681e9d19f44fd9c466d10d8b01b36acbff44e",
+    "archive": "condition_sources/颞下颌关节紊乱.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "磨牙症",
+    "aliases": [
+      "夜间磨牙"
+    ],
+    "kind": "disease",
+    "department": "口腔科",
+    "description": "睡眠或清醒时磨牙、紧咬牙可损伤牙齿",
+    "symptoms": [
+      "牙齿磨耗",
+      "晨起颌部疼痛"
+    ],
+    "guidance": "由牙科评估咬合及护牙装置，同时关注压力和睡眠",
+    "source": "additional_condition/磨牙症.md",
+    "source_url": "https://www.nhs.uk/symptoms/teeth-grinding/",
+    "source_title": "Teeth grinding (bruxism)",
+    "fetched_at": "2026-12-03T11:37:01.468457+00:00",
+    "source_sha256": "97423a179c383410d72d23452552285baf51e929b54e0d31dbfb2dd4fb19aedb",
+    "archive": "condition_sources/磨牙症.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "牙龈炎",
+    "aliases": [
+      "牙龈发炎"
+    ],
+    "kind": "disease",
+    "department": "口腔科",
+    "description": "牙龈炎症可表现为刷牙出血和肿胀",
+    "symptoms": [
+      "牙龈出血",
+      "牙龈红肿"
+    ],
+    "guidance": "规范刷牙和清洁牙缝，到口腔科检查并进行洁治",
+    "source": "additional_condition/牙龈炎.md",
+    "source_url": "https://www.nhs.uk/conditions/gum-disease/",
+    "source_title": "Gum disease",
+    "fetched_at": "2026-12-03T11:37:00.740456+00:00",
+    "source_sha256": "e0c298cdeb54cada6627b3acf9809f398fd6ad6d05890d1bf3f824244eaa6269",
+    "archive": "condition_sources/牙龈炎.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "牙脓肿",
+    "aliases": [
+      "牙源性脓肿"
+    ],
+    "kind": "disease",
+    "department": "口腔科",
+    "description": "牙齿或牙龈感染形成脓肿，需要牙科处理感染源",
+    "symptoms": [
+      "持续牙痛",
+      "牙龈肿包"
+    ],
+    "guidance": "尽快就诊，面部肿胀或吞咽呼吸异常时立即急诊",
+    "source": "additional_condition/牙脓肿.md",
+    "source_url": "https://www.nhs.uk/conditions/dental-abscess/",
+    "source_title": "Dental abscess",
+    "fetched_at": "2026-12-03T11:37:01.511356+00:00",
+    "source_sha256": "a33bb2faf1b44750cef87ab4879ab33b079e2540bee0711f50b3971acf2d9142",
+    "archive": "condition_sources/牙脓肿.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "口腔念珠菌病",
+    "aliases": [
+      "鹅口疮"
+    ],
+    "kind": "disease",
+    "department": "口腔科",
+    "description": "口腔真菌感染可出现白色斑块及不适",
+    "symptoms": [
+      "口腔白斑",
+      "口腔疼痛"
+    ],
+    "guidance": "需要确认诊断并检查诱因，口腔抗真菌药需按年龄和产品核对",
+    "source": "additional_condition/口腔念珠菌病.md",
+    "source_url": "https://www.nhs.uk/conditions/oral-thrush-mouth-thrush/",
+    "source_title": "Oral thrush (mouth thrush)",
+    "fetched_at": "2026-12-03T11:37:01.523189+00:00",
+    "source_sha256": "e10f826f4e70c277811a91d31bcd70b31a63bc82e06b4159798948688581148c",
+    "archive": "condition_sources/口腔念珠菌病.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "舌苔异常",
+    "aliases": [
+      "白舌"
+    ],
+    "kind": "symptom",
+    "department": "口腔科",
+    "description": "舌面变白或疼痛有多种原因，持续病变需检查",
+    "symptoms": [
+      "舌面白色改变",
+      "舌部不适"
+    ],
+    "guidance": "保持口腔卫生，持续白斑或疼痛应由牙科检查",
+    "source": "additional_condition/舌苔异常.md",
+    "source_url": "https://www.nhs.uk/symptoms/sore-or-white-tongue/",
+    "source_title": "Sore or white tongue",
+    "fetched_at": "2026-12-03T11:37:02.734483+00:00",
+    "source_sha256": "76234369f2d00678e06f5966f93909c01639c6cfb90e5be55548c746917ceb0e",
+    "archive": "condition_sources/舌苔异常.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "肛裂",
+    "aliases": [
+      "肛门裂口"
+    ],
+    "kind": "disease",
+    "department": "肛肠外科",
+    "description": "肛管皮肤裂口常造成排便疼痛和少量鲜血",
+    "symptoms": [
+      "排便时肛门锐痛",
+      "便后鲜血"
+    ],
+    "guidance": "改善大便性状并避免用力排便，反复出血或疼痛需检查",
+    "source": "additional_condition/肛裂.md",
+    "source_url": "https://www.nhs.uk/conditions/anal-fissure/",
+    "source_title": "Anal fissure",
+    "fetched_at": "2026-12-03T11:37:01.762013+00:00",
+    "source_sha256": "1c82688597bf135fc4dd0d09147b17529014ebe119bb437078c4abc404e366c2",
+    "archive": "condition_sources/肛裂.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "肛瘘",
+    "aliases": [
+      "肛门瘘管"
+    ],
+    "kind": "disease",
+    "department": "肛肠外科",
+    "description": "肛门附近异常通道可出现持续渗液或反复感染",
+    "symptoms": [
+      "肛周渗液",
+      "肛周疼痛"
+    ],
+    "guidance": "到肛肠外科评估，反复脓肿通常需要针对病灶治疗",
+    "source": "additional_condition/肛瘘.md",
+    "source_url": "https://www.nhs.uk/conditions/anal-fistula/",
+    "source_title": "Overview - Anal fistula",
+    "fetched_at": "2026-12-03T11:37:01.860834+00:00",
+    "source_sha256": "3c62414fd1a906e73e1a0f6c0c975e009c27cde9389b1f8fcc3db0cfa8d4b025",
+    "archive": "condition_sources/肛瘘.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "肛周脓肿",
+    "aliases": [
+      "肛门周围脓肿"
+    ],
+    "kind": "disease",
+    "department": "肛肠外科",
+    "description": "肛门附近感染积脓可出现明显疼痛和肿块",
+    "symptoms": [
+      "肛周疼痛",
+      "肛周肿块"
+    ],
+    "guidance": "尽快到外科检查，伴发热或疼痛加重时及时处理",
+    "source": "additional_condition/肛周脓肿.md",
+    "source_url": "https://www.nhs.uk/conditions/anal-fistula/",
+    "source_title": "Overview - Anal fistula",
+    "fetched_at": "2026-12-03T11:37:02.675681+00:00",
+    "source_sha256": "3c62414fd1a906e73e1a0f6c0c975e009c27cde9389b1f8fcc3db0cfa8d4b025",
+    "archive": "condition_sources/肛周脓肿.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "脐疝",
+    "aliases": [
+      "肚脐疝"
+    ],
+    "kind": "disease",
+    "department": "普外科",
+    "description": "脐部薄弱处组织突出可形成局部包块",
+    "symptoms": [
+      "脐部包块"
+    ],
+    "guidance": "由医生判断观察或手术的适用性，疼痛和不能回纳时急诊",
+    "source": "additional_condition/脐疝.md",
+    "source_url": "https://www.nhs.uk/conditions/umbilical-hernia/",
+    "source_title": "Umbilical hernia",
+    "fetched_at": "2026-12-03T11:37:02.779660+00:00",
+    "source_sha256": "eccfe6a980bd03c9696dd987278579538d54d2e9d5e3f3145b5157373fb6476a",
+    "archive": "condition_sources/脐疝.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "胆囊炎",
+    "aliases": [
+      "胆囊发炎"
+    ],
+    "kind": "disease",
+    "department": "普外科",
+    "description": "胆囊急性炎症可引起持续右上腹疼痛",
+    "symptoms": [
+      "持续右上腹痛",
+      "发热"
+    ],
+    "guidance": "需要及时到医院检查并制定治疗方案",
+    "source": "additional_condition/胆囊炎.md",
+    "source_url": "https://www.nhs.uk/conditions/acute-cholecystitis/",
+    "source_title": "Acute cholecystitis",
+    "fetched_at": "2026-12-03T11:37:03.013675+00:00",
+    "source_sha256": "c6920b7c0688d990d79a65099e1d0f63bd6030bc43fb8b8cdb8a7d3661f168da",
+    "archive": "condition_sources/胆囊炎.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "阑尾炎",
+    "aliases": [
+      "急性阑尾炎"
+    ],
+    "kind": "disease",
+    "department": "普外科",
+    "description": "阑尾急性炎症可表现为逐渐加重的腹痛",
+    "symptoms": [
+      "右下腹疼痛",
+      "恶心"
+    ],
+    "guidance": "疑似阑尾炎应尽快就医，由检查决定治疗",
+    "source": "additional_condition/阑尾炎.md",
+    "source_url": "https://www.nhs.uk/conditions/appendicitis/",
+    "source_title": "Appendicitis",
+    "fetched_at": "2026-12-03T11:37:03.243011+00:00",
+    "source_sha256": "901ad6a0c8353156e663ddee43d93120f747ab8ec34beb7d3fa6f4cd20dfce04",
+    "archive": "condition_sources/阑尾炎.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "乳糖不耐受",
+    "aliases": [
+      "喝奶腹泻"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "description": "乳糖消化能力不足可在摄入乳制品后引起肠道不适",
+    "symptoms": [
+      "喝奶后腹胀",
+      "喝奶后腹泻"
+    ],
+    "guidance": "记录饮食与症状并调整乳糖摄入，确认诊断时注意营养补充",
+    "source": "additional_condition/乳糖不耐受.md",
+    "source_url": "https://www.nhs.uk/conditions/lactose-intolerance/",
+    "source_title": "Lactose intolerance",
+    "fetched_at": "2026-12-03T11:37:03.844623+00:00",
+    "source_sha256": "e2282c54da72cc9423495ebfd5d6bb15a7b77c0090b584cb70e1cd24f3c06132",
+    "archive": "condition_sources/乳糖不耐受.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "食物中毒",
+    "aliases": [
+      "食源性疾病"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "description": "食用受污染食物可能引起急性胃肠道症状",
+    "symptoms": [
+      "呕吐",
+      "腹泻"
+    ],
+    "guidance": "注意补液，血便、严重腹痛或持续不能进水时就医",
+    "source": "additional_condition/食物中毒.md",
+    "source_url": "https://www.nhs.uk/conditions/food-poisoning/",
+    "source_title": "Food poisoning",
+    "fetched_at": "2026-12-03T11:37:03.940581+00:00",
+    "source_sha256": "a190332cf32bccd79477ea7d378f7606841296fb6aee067b9c0f9ad1d73cacbf",
+    "archive": "condition_sources/食物中毒.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "诺如病毒胃肠炎",
+    "aliases": [
+      "诺如病毒感染"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "description": "传染性胃肠道病毒感染可引起突然呕吐腹泻",
+    "symptoms": [
+      "呕吐",
+      "水样便"
+    ],
+    "guidance": "补液并注意洗手和环境清洁，无法补水或明显脱水时就医",
+    "source": "additional_condition/诺如病毒胃肠炎.md",
+    "source_url": "https://www.nhs.uk/conditions/norovirus/",
+    "source_title": "Norovirus (vomiting bug)",
+    "fetched_at": "2026-12-03T11:37:03.989418+00:00",
+    "source_sha256": "d423d81635bb4ca8690fa33e895b1d1799c3c54435be6a2dedc232f8979f6eca",
+    "archive": "condition_sources/诺如病毒胃肠炎.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "克罗恩病",
+    "aliases": [
+      "克隆病"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "description": "慢性炎症性肠病可影响消化道并反复发作",
+    "symptoms": [
+      "持续腹泻",
+      "腹痛"
+    ],
+    "guidance": "需要消化科长期管理，治疗方案随病变范围和严重程度调整",
+    "source": "additional_condition/克罗恩病.md",
+    "source_url": "https://www.nhs.uk/conditions/crohns-disease/",
+    "source_title": "Crohn's disease",
+    "fetched_at": "2026-12-03T11:37:04.311133+00:00",
+    "source_sha256": "293bb2d8a31093d90a5946a2a4384683d4dd9b4f1a02abb5a81669118589a241",
+    "archive": "condition_sources/克罗恩病.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "憩室病",
+    "aliases": [
+      "结肠憩室病"
+    ],
+    "kind": "disease",
+    "department": "消化内科",
+    "description": "结肠壁形成小囊袋可引起腹痛或炎症",
+    "symptoms": [
+      "下腹痛",
+      "排便改变"
+    ],
+    "guidance": "持续腹痛或发热需就医，由检查判断有无憩室炎",
+    "source": "additional_condition/憩室病.md",
+    "source_url": "https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/",
+    "source_title": "Diverticular disease and diverticulitis",
+    "fetched_at": "2026-12-03T11:37:04.509198+00:00",
+    "source_sha256": "c7b3c4592a679615dce2a07cde90bc51dd5c10031185e8c96cac88fddc17ecb9",
+    "archive": "condition_sources/憩室病.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "妊娠期糖尿病",
+    "aliases": [
+      "孕期血糖异常"
+    ],
+    "kind": "disease",
+    "department": "产科",
+    "description": "妊娠期发现的血糖异常需要产科与内分泌科管理",
+    "symptoms": [
+      "血糖升高"
+    ],
+    "guidance": "按产检安排筛查并监测血糖，由医生制定饮食运动和必要用药方案",
+    "source": "additional_condition/妊娠期糖尿病.md",
+    "source_url": "https://www.nhs.uk/conditions/gestational-diabetes/",
+    "source_title": "Overview - Gestational diabetes",
+    "fetched_at": "2026-12-03T11:37:05.114684+00:00",
+    "source_sha256": "f6cb2fcd56deac15cd4d541e70a0fdcb78cd91f0da9011aac4540500e8ddd8b2",
+    "archive": "condition_sources/妊娠期糖尿病.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "经前期综合征",
+    "aliases": [
+      "PMS",
+      "经前综合征"
+    ],
+    "kind": "disease",
+    "department": "妇科",
+    "description": "月经前周期性出现的身体和情绪变化可影响生活",
+    "symptoms": [
+      "经前情绪波动",
+      "经前腹胀"
+    ],
+    "guidance": "记录月经与症状，影响生活时请妇科评估",
+    "source": "additional_condition/经前期综合征.md",
+    "source_url": "https://www.nhs.uk/conditions/pre-menstrual-syndrome/",
+    "source_title": "PMS (premenstrual syndrome)",
+    "fetched_at": "2026-12-03T11:37:05.228471+00:00",
+    "source_sha256": "148d1c4a4f42070d66c975b1ceee9b1d9d8010af1bded6c6fda361a6768e5c9a",
+    "archive": "condition_sources/经前期综合征.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "子宫内膜异位症",
+    "aliases": [
+      "内异症"
+    ],
+    "kind": "disease",
+    "department": "妇科",
+    "description": "子宫内膜样组织在子宫外生长可造成盆腔疼痛",
+    "symptoms": [
+      "经期疼痛",
+      "盆腔痛"
+    ],
+    "guidance": "持续疼痛或影响生育时到妇科检查并选择治疗",
+    "source": "additional_condition/子宫内膜异位症.md",
+    "source_url": "https://www.nhs.uk/conditions/endometriosis/",
+    "source_title": "Endometriosis",
+    "fetched_at": "2026-12-03T11:37:05.680820+00:00",
+    "source_sha256": "636ad294446cee475b4baf189c70cfbdd10c807b10e01063c577a677d02c5f1b",
+    "archive": "condition_sources/子宫内膜异位症.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "卵巢囊肿",
+    "aliases": [
+      "卵巢囊性肿物"
+    ],
+    "kind": "disease",
+    "department": "妇科",
+    "description": "卵巢囊性肿物需根据形态、大小和症状判断处理",
+    "symptoms": [
+      "盆腔不适",
+      "下腹胀痛"
+    ],
+    "guidance": "按妇科建议复查，突然剧痛或呕吐时及时急诊",
+    "source": "additional_condition/卵巢囊肿.md",
+    "source_url": "https://www.nhs.uk/conditions/ovarian-cyst/",
+    "source_title": "Overview - Ovarian cyst",
+    "fetched_at": "2026-12-03T11:37:05.663030+00:00",
+    "source_sha256": "ad599d5055f83fbdad4ffd35cdf586e18a00c11d911fbfc06e773ef2a50fddc3",
+    "archive": "condition_sources/卵巢囊肿.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "子宫腺肌病",
+    "aliases": [
+      "腺肌症"
+    ],
+    "kind": "disease",
+    "department": "妇科",
+    "description": "子宫内膜样组织进入子宫肌层可引起经痛与经量改变",
+    "symptoms": [
+      "经痛",
+      "经量增多"
+    ],
+    "guidance": "由妇科检查并根据症状及生育计划制定治疗",
+    "source": "additional_condition/子宫腺肌病.md",
+    "source_url": "https://www.nhs.uk/conditions/adenomyosis/",
+    "source_title": "Adenomyosis",
+    "fetched_at": "2026-12-03T11:37:06.094334+00:00",
+    "source_sha256": "15c27ea2a670b31b4993a9fa31b19199b96f017757a7c0d2d31f257ea18d232c",
+    "archive": "condition_sources/子宫腺肌病.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "子宫脱垂",
+    "aliases": [
+      "盆腔器官脱垂"
+    ],
+    "kind": "disease",
+    "department": "妇科",
+    "description": "盆底支持结构减弱可使盆腔器官下移",
+    "symptoms": [
+      "阴道坠胀",
+      "阴道膨出感"
+    ],
+    "guidance": "盆底康复与其他治疗需经妇科评估后选择",
+    "source": "additional_condition/子宫脱垂.md",
+    "source_url": "https://www.nhs.uk/conditions/pelvic-organ-prolapse/",
+    "source_title": "Pelvic organ prolapse",
+    "fetched_at": "2026-12-03T11:37:06.285145+00:00",
+    "source_sha256": "684d2a596c310793fadf7f97e371aec8634d2ec1ddf90719e1f8bce970d4d889",
+    "archive": "condition_sources/子宫脱垂.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "压力性尿失禁",
+    "aliases": [
+      "咳嗽漏尿"
+    ],
+    "kind": "disease",
+    "department": "泌尿外科",
+    "description": "咳嗽或运动增加腹压时发生漏尿可影响生活",
+    "symptoms": [
+      "咳嗽时漏尿",
+      "运动漏尿"
+    ],
+    "guidance": "由医生评估盆底功能并指导盆底训练",
+    "source": "additional_condition/压力性尿失禁.md",
+    "source_url": "https://www.nhs.uk/conditions/urinary-incontinence/",
+    "source_title": "Overview - Urinary incontinence",
+    "fetched_at": "2026-12-03T11:37:06.824599+00:00",
+    "source_sha256": "2fa5a1e1737680b407c0aaac06da844b9a1b14422a6f4af7f4be8bddb4588455",
+    "archive": "condition_sources/压力性尿失禁.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "间质性膀胱炎",
+    "aliases": [
+      "膀胱疼痛综合征"
+    ],
+    "kind": "disease",
+    "department": "泌尿外科",
+    "description": "长期膀胱区域疼痛伴尿频需要排除其他原因",
+    "symptoms": [
+      "膀胱区疼痛",
+      "尿频"
+    ],
+    "guidance": "记录饮食和排尿诱因，至泌尿外科评估长期管理",
+    "source": "additional_condition/间质性膀胱炎.md",
+    "source_url": "https://www.nhs.uk/conditions/bladder-pain-syndrome/",
+    "source_title": "Bladder pain syndrome (BPS)",
+    "fetched_at": "2026-12-03T11:37:07.718347+00:00",
+    "source_sha256": "3b71455e290180636cdc88d72dea83fe7458195b0ae3c1d0626dc6c91902a873",
+    "archive": "condition_sources/间质性膀胱炎.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "包皮龟头炎",
+    "aliases": [
+      "龟头炎"
+    ],
+    "kind": "disease",
+    "department": "泌尿外科",
+    "description": "龟头或包皮炎症可与刺激、感染或基础疾病相关",
+    "symptoms": [
+      "龟头红肿",
+      "局部瘙痒"
+    ],
+    "guidance": "温和清洁并避免刺激，按病因选择治疗",
+    "source": "additional_condition/包皮龟头炎.md",
+    "source_url": "https://www.nhs.uk/conditions/balanitis/",
+    "source_title": "Balanitis",
+    "fetched_at": "2026-12-03T11:37:07.260604+00:00",
+    "source_sha256": "6f1a1a894661881987a118795f105a9a4130990cd66af0f464348682b4ee3309",
+    "archive": "condition_sources/包皮龟头炎.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "包茎",
+    "aliases": [
+      "包皮口狭窄"
+    ],
+    "kind": "disease",
+    "department": "泌尿外科",
+    "description": "包皮不能顺利后退需结合年龄与症状判断",
+    "symptoms": [
+      "包皮后退困难"
+    ],
+    "guidance": "避免强行翻开，排尿受阻或包皮嵌顿时立即就医",
+    "source": "additional_condition/包茎.md",
+    "source_url": "https://www.nhs.uk/conditions/phimosis/",
+    "source_title": "Tight foreskin (phimosis)",
+    "fetched_at": "2026-12-03T11:37:07.400653+00:00",
+    "source_sha256": "b7be414b6955588e26cb69e197229532ea7611c8fb8316a6d2ef8071cc06f388",
+    "archive": "condition_sources/包茎.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "附睾炎",
+    "aliases": [
+      "附睾感染"
+    ],
+    "kind": "disease",
+    "department": "泌尿外科",
+    "description": "附睾炎症可引起阴囊疼痛和肿胀，需要检查病因",
+    "symptoms": [
+      "阴囊肿痛"
+    ],
+    "guidance": "尽快检查，突发剧烈睾丸疼痛需要急诊排除扭转",
+    "source": "additional_condition/附睾炎.md",
+    "source_url": "https://www.nhs.uk/conditions/epididymitis/",
+    "source_title": "Epididymitis",
+    "fetched_at": "2026-12-03T11:37:07.433040+00:00",
+    "source_sha256": "2e3872e408e885e4329a83208b81228650d1a1f256ef7c875d45282934990623",
+    "archive": "condition_sources/附睾炎.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "精索静脉曲张",
+    "aliases": [
+      "精索静脉扩张"
+    ],
+    "kind": "disease",
+    "department": "泌尿外科",
+    "description": "阴囊内静脉扩张可引起坠胀或影响生育评估",
+    "symptoms": [
+      "阴囊坠胀",
+      "阴囊静脉团"
+    ],
+    "guidance": "到泌尿外科检查，是否治疗根据症状与生育情况决定",
+    "source": "additional_condition/精索静脉曲张.md",
+    "source_url": "https://www.nhs.uk/symptoms/testicle-lumps-and-swellings/",
+    "source_title": "Testicle lumps and swellings",
+    "fetched_at": "2026-12-03T11:37:08.818036+00:00",
+    "source_sha256": "aa0d9e47defca45d0111a48f2e8496321dea4ac7a83273ebcc35ef1948a44596",
+    "archive": "condition_sources/精索静脉曲张.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "下肢静脉曲张",
+    "aliases": [
+      "腿部静脉曲张"
+    ],
+    "kind": "disease",
+    "department": "血管外科",
+    "description": "浅静脉扩张迂曲可伴沉重感和局部不适",
+    "symptoms": [
+      "腿部静脉隆起",
+      "腿部沉重"
+    ],
+    "guidance": "避免长时间站立，压迫治疗需由专业人员评估",
+    "source": "additional_condition/下肢静脉曲张.md",
+    "source_url": "https://www.nhs.uk/conditions/varicose-veins/",
+    "source_title": "Varicose veins",
+    "fetched_at": "2026-12-03T11:37:08.524571+00:00",
+    "source_sha256": "85dac6761092343afd757a3a6f9254fc949683903c6d376088027358c213ebc2",
+    "archive": "condition_sources/下肢静脉曲张.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "雷诺现象",
+    "aliases": [
+      "雷诺综合征"
+    ],
+    "kind": "disease",
+    "department": "风湿免疫科",
+    "description": "寒冷或情绪刺激可引起末端血流短暂变化",
+    "symptoms": [
+      "手指遇冷变白",
+      "指端麻木"
+    ],
+    "guidance": "注意保暖，单侧严重疼痛、溃疡或新近发作应检查",
+    "source": "additional_condition/雷诺现象.md",
+    "source_url": "https://www.nhs.uk/conditions/raynauds/",
+    "source_title": "Raynaud's",
+    "fetched_at": "2026-12-03T11:37:08.544078+00:00",
+    "source_sha256": "4bca783b1bd98be8abd49e483e2a87573519b149460a549942bcb6840ca65bf9",
+    "archive": "condition_sources/雷诺现象.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "低血压",
+    "aliases": [
+      "血压偏低"
+    ],
+    "kind": "disease",
+    "department": "心血管内科",
+    "description": "血压偏低伴头晕等症状时需要评估病因",
+    "symptoms": [
+      "起立头晕",
+      "乏力"
+    ],
+    "guidance": "缓慢改变体位并核对用药，反复晕厥或明显不适应就医",
+    "source": "additional_condition/低血压.md",
+    "source_url": "https://www.nhs.uk/conditions/low-blood-pressure-hypotension/",
+    "source_title": "Low blood pressure (hypotension)",
+    "fetched_at": "2026-12-03T11:37:08.555439+00:00",
+    "source_sha256": "aa0eaa26dd805515e1f6c29ff039ce92dc9e4544b748aadd2191a27f0e1252b5",
+    "archive": "condition_sources/低血压.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "低血糖症",
+    "aliases": [
+      "血糖过低"
+    ],
+    "kind": "disease",
+    "department": "内分泌科",
+    "description": "低血糖可引起出汗、发抖或意识改变，使用降糖药者需警惕",
+    "symptoms": [
+      "出汗",
+      "手抖"
+    ],
+    "guidance": "有测量条件时及时测血糖，意识不清或不能吞咽时立即急救",
+    "source": "additional_condition/低血糖症.md",
+    "source_url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+    "source_title": "Low blood sugar (hypoglycaemia)",
+    "fetched_at": "2026-12-03T11:37:09.691385+00:00",
+    "source_sha256": "2ca171fa401fc0a75da6d86666f6b3796e52a1d272f6aa983d20005752a70f8b",
+    "archive": "condition_sources/低血糖症.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "维生素B12缺乏症",
+    "aliases": [
+      "维生素B12缺乏"
+    ],
+    "kind": "disease",
+    "department": "内科",
+    "description": "维生素B12不足可能影响造血和神经功能",
+    "symptoms": [
+      "乏力",
+      "手足麻木"
+    ],
+    "guidance": "通过检查明确原因，补充途径与时长由医生决定",
+    "source": "additional_condition/维生素B12缺乏症.md",
+    "source_url": "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/",
+    "source_title": "Overview - Vitamin B12 or folate deficiency anaemia",
+    "fetched_at": "2026-12-03T11:37:09.710032+00:00",
+    "source_sha256": "4b56e504dbd2569d85e3324e2ee7a21c34b51d4e96978cfce6cad84941c16eec",
+    "archive": "condition_sources/维生素B12缺乏症.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "骨软化症",
+    "aliases": [],
+    "kind": "disease",
+    "department": "内分泌科",
+    "description": "骨矿化异常可与维生素D等因素相关",
+    "symptoms": [
+      "骨痛",
+      "肌无力"
+    ],
+    "guidance": "通过检查明确营养和代谢情况，再制定补充方案",
+    "source": "additional_condition/骨软化症.md",
+    "source_url": "https://www.nhs.uk/conditions/rickets-and-osteomalacia/",
+    "source_title": "Rickets and osteomalacia",
+    "fetched_at": "2026-12-03T11:37:09.730067+00:00",
+    "source_sha256": "cf6eb0975f61af13e4f07f64bdafe733c1747e833aaa2a4bab5af92a28169e15",
+    "archive": "condition_sources/维生素D缺乏相关骨软化症.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "不宁腿综合征",
+    "aliases": [
+      "不安腿"
+    ],
+    "kind": "disease",
+    "department": "神经内科",
+    "description": "休息时腿部不适伴活动冲动常影响睡眠",
+    "symptoms": [
+      "静息腿部不适",
+      "移动腿部冲动"
+    ],
+    "guidance": "记录症状与睡眠关系，反复发作时评估铁状态及药物影响",
+    "source": "additional_condition/不宁腿综合征.md",
+    "source_url": "https://www.nhs.uk/conditions/restless-legs-syndrome/",
+    "source_title": "Restless legs syndrome",
+    "fetched_at": "2026-12-03T11:37:09.724187+00:00",
+    "source_sha256": "5d911bebb196c249592ba3972c110bfef5d77c0db49b97a2fa76d229d5355f65",
+    "archive": "condition_sources/不宁腿综合征.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "药物过度使用性头痛",
+    "aliases": [
+      "止痛药相关头痛"
+    ],
+    "kind": "disease",
+    "department": "神经内科",
+    "description": "频繁使用止痛药可能与持续或反复头痛相关",
+    "symptoms": [
+      "频繁头痛"
+    ],
+    "guidance": "记录头痛及服药天数，由医生指导调整治疗",
+    "source": "additional_condition/药物过度使用性头痛.md",
+    "source_url": "https://www.nhs.uk/symptoms/headaches/",
+    "source_title": "Headaches",
+    "fetched_at": "2026-12-03T11:37:11.245139+00:00",
+    "source_sha256": "7234d20a0919739605bc75319edb16ea75458b491cf005648d4ac726047fda06",
+    "archive": "condition_sources/药物过度使用性头痛.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "惊恐障碍",
+    "aliases": [
+      "惊恐症"
+    ],
+    "kind": "disease",
+    "department": "精神心理科",
+    "description": "反复惊恐发作可伴心悸和强烈恐惧，需要排除躯体原因",
+    "symptoms": [
+      "突发恐惧",
+      "心悸"
+    ],
+    "guidance": "反复发作时接受评估，心理治疗和药物治疗可由专业人员选择",
+    "source": "additional_condition/惊恐障碍.md",
+    "source_url": "https://www.nhs.uk/mental-health/conditions/panic-disorder/",
+    "source_title": "Panic disorder",
+    "fetched_at": "2026-12-03T11:37:11.824068+00:00",
+    "source_sha256": "1656e5f85f9393aa34bd3f8ab93f3a15aad0efebb8b0658fb824754fceaa06c9",
+    "archive": "condition_sources/惊恐障碍.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "社交焦虑障碍",
+    "aliases": [
+      "社交恐惧症"
+    ],
+    "kind": "disease",
+    "department": "精神心理科",
+    "description": "对社交情境的强烈焦虑可影响学习工作",
+    "symptoms": [
+      "社交回避",
+      "社交焦虑"
+    ],
+    "guidance": "影响生活时寻求心理或精神科评估，认知行为治疗可作为选择",
+    "source": "additional_condition/社交焦虑障碍.md",
+    "source_url": "https://www.nhs.uk/mental-health/conditions/social-anxiety/",
+    "source_title": "Social anxiety (social phobia)",
+    "fetched_at": "2026-12-03T11:37:11.753488+00:00",
+    "source_sha256": "4bce4148ded706242547066e29b8f4985df86f9d93b08e18bf27a4fc6836f9c7",
+    "archive": "condition_sources/社交焦虑障碍.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "创伤后应激障碍",
+    "aliases": [
+      "PTSD"
+    ],
+    "kind": "disease",
+    "department": "精神心理科",
+    "description": "创伤经历后持续出现的侵入性回忆等症状需要评估",
+    "symptoms": [
+      "创伤闪回",
+      "回避"
+    ],
+    "guidance": "可寻求专业心理治疗，症状严重时结合精神科评估",
+    "source": "additional_condition/创伤后应激障碍.md",
+    "source_url": "https://www.nhs.uk/mental-health/conditions/ptsd-post-traumatic-stress-disorder/",
+    "source_title": "PTSD (post-traumatic stress disorder)",
+    "fetched_at": "2026-12-03T11:37:11.858167+00:00",
+    "source_sha256": "cb324db8a95ccbcfe5ddb17f6bcb69a37a338639419ed006c1787debd1ed6dba",
+    "archive": "condition_sources/创伤后应激障碍.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "季节性情感障碍",
+    "aliases": [
+      "季节性抑郁"
+    ],
+    "kind": "disease",
+    "department": "精神心理科",
+    "description": "情绪变化随季节反复出现可影响生活功能",
+    "symptoms": [
+      "季节性情绪低落",
+      "睡眠变化"
+    ],
+    "guidance": "记录季节与症状关系，至精神心理科评估治疗",
+    "source": "additional_condition/季节性情感障碍.md",
+    "source_url": "https://www.nhs.uk/mental-health/conditions/seasonal-affective-disorder-sad/",
+    "source_title": "Seasonal affective disorder (SAD)",
+    "fetched_at": "2026-12-03T11:37:11.868194+00:00",
+    "source_sha256": "e7989064f9122755b801d86ac8bca8ee25e743c63dd0e187d0464c303976f280",
+    "archive": "condition_sources/季节性情感障碍.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "婴儿肠绞痛",
+    "aliases": [
+      "婴幼儿肠绞痛"
+    ],
+    "kind": "disease",
+    "department": "儿科",
+    "description": "婴儿反复长时间哭闹需先排除疾病和喂养问题",
+    "symptoms": [
+      "难以安抚的哭闹"
+    ],
+    "guidance": "核对喂养与生长情况，精神差、发热或进食明显减少时及时就医",
+    "source": "additional_condition/婴儿肠绞痛.md",
+    "source_url": "https://www.nhs.uk/conditions/colic/",
+    "source_title": "Colic",
+    "fetched_at": "2026-12-03T11:37:11.659265+00:00",
+    "source_sha256": "d1ef0e802f3235819cb63b84a31bd82657e8c3b0d7f37ee1bfcd42cf64125ae5",
+    "archive": "condition_sources/婴儿肠绞痛.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "尿布皮炎",
+    "aliases": [
+      "尿布疹"
+    ],
+    "kind": "disease",
+    "department": "儿科",
+    "description": "尿布覆盖处皮肤受潮湿和刺激可出现炎症",
+    "symptoms": [
+      "尿布区红斑"
+    ],
+    "guidance": "勤换尿布并保持清洁干燥，破损、扩散或持续不缓解应就诊",
+    "source": "additional_condition/尿布皮炎.md",
+    "source_url": "https://www.nhs.uk/baby/caring-for-a-newborn/nappy-rash/",
+    "source_title": "Nappy rash",
+    "fetched_at": "2026-12-03T11:37:13.285512+00:00",
+    "source_sha256": "125bdb9f7e369e87cd6f2541ccc34cc025c23bffe8613d811f73c8d2e5491099",
+    "archive": "condition_sources/尿布皮炎.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "婴儿脂溢性结痂",
+    "aliases": [
+      "乳痂"
+    ],
+    "kind": "disease",
+    "department": "儿科",
+    "description": "婴儿头皮可出现油腻鳞屑和结痂",
+    "symptoms": [
+      "婴儿头皮鳞屑"
+    ],
+    "guidance": "温和清洁并避免强行剥除，红肿或渗液时请医生检查",
+    "source": "additional_condition/婴儿脂溢性结痂.md",
+    "source_url": "https://www.nhs.uk/conditions/cradle-cap/",
+    "source_title": "Cradle cap",
+    "fetched_at": "2026-12-03T11:37:12.842854+00:00",
+    "source_sha256": "d253fd5e9bdc5551d73986d6f9fc8314536442bc7386b270f048349f776408fc",
+    "archive": "condition_sources/婴儿脂溢性结痂.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "蛲虫病",
+    "aliases": [
+      "蛲虫感染"
+    ],
+    "kind": "disease",
+    "department": "儿科",
+    "description": "肠道寄生虫感染可造成夜间肛周瘙痒并在家庭内传播",
+    "symptoms": [
+      "夜间肛门瘙痒"
+    ],
+    "guidance": "注意手卫生和衣物清洁，用药需核对年龄及家庭接触者处理",
+    "source": "additional_condition/蛲虫病.md",
+    "source_url": "https://www.nhs.uk/conditions/threadworms/",
+    "source_title": "Threadworms",
+    "fetched_at": "2026-12-03T11:37:12.894424+00:00",
+    "source_sha256": "2b0246282693103f7e819018edb5aa067b4789e08c82eaa197c6b369d53dffe0",
+    "archive": "condition_sources/蛲虫病.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "头虱病",
+    "aliases": [
+      "头虱感染"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "头虱寄生可引起头皮瘙痒并通过密切接触传播",
+    "symptoms": [
+      "头皮瘙痒",
+      "发根虱卵"
+    ],
+    "guidance": "检查密切接触者，按专业指导进行湿梳或选择适用产品",
+    "source": "additional_condition/头虱病.md",
+    "source_url": "https://www.nhs.uk/conditions/head-lice-and-nits/",
+    "source_title": "Head lice and nits",
+    "fetched_at": "2026-12-03T11:37:12.940315+00:00",
+    "source_sha256": "060ba163b9514e43be16d0bdbaebebd9bb46d9009aa3e1bd621c5c6c88e8f858",
+    "archive": "condition_sources/头虱病.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "百日咳",
+    "aliases": [
+      "百日咳感染"
+    ],
+    "kind": "disease",
+    "department": "呼吸内科",
+    "description": "呼吸道细菌感染可出现阵发性剧烈咳嗽",
+    "symptoms": [
+      "阵发性咳嗽",
+      "咳后呕吐"
+    ],
+    "guidance": "尽早就医，婴儿或出现呼吸异常时紧急评估",
+    "source": "additional_condition/百日咳.md",
+    "source_url": "https://www.nhs.uk/conditions/whooping-cough/",
+    "source_title": "Whooping cough",
+    "fetched_at": "2026-12-03T11:37:13.001834+00:00",
+    "source_sha256": "8b7f00944bef9213d15c3bd8ba4e82c0b3999583346ed9103fe662f1c9fa77d2",
+    "archive": "condition_sources/百日咳.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "传染性单核细胞增多症",
+    "aliases": [
+      "腺热"
+    ],
+    "kind": "disease",
+    "department": "感染科",
+    "description": "病毒感染可引起咽痛、淋巴结肿大和明显疲劳",
+    "symptoms": [
+      "咽痛",
+      "颈部淋巴结肿大"
+    ],
+    "guidance": "休息并按医生指导恢复活动，腹部疼痛或吞咽困难时就医",
+    "source": "additional_condition/传染性单核细胞增多症.md",
+    "source_url": "https://www.nhs.uk/conditions/glandular-fever/",
+    "source_title": "Glandular fever",
+    "fetched_at": "2026-12-03T11:37:13.069841+00:00",
+    "source_sha256": "43de001a10bd7294715914040772cc8eee81c7595339474a56575d066c0618ed",
+    "archive": "condition_sources/传染性单核细胞增多症.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "手部汗疱疹",
+    "aliases": [
+      "汗疱疹"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "手掌或足底反复小水疱可伴明显瘙痒",
+    "symptoms": [
+      "手足小水疱",
+      "瘙痒"
+    ],
+    "guidance": "减少刺激和接触诱因，反复发作时到皮肤科评估",
+    "source": "additional_condition/手部汗疱疹.md",
+    "source_url": "https://www.nhs.uk/conditions/pompholyx/",
+    "source_title": "Pompholyx (dyshidrotic eczema)",
+    "fetched_at": "2026-12-03T11:37:14.114481+00:00",
+    "source_sha256": "91d361c2f6b3dd61ee2d37a61bc64d42614f1a87b07c9acfae5d4666849f8f77",
+    "archive": "condition_sources/手部汗疱疹.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "腘窝囊肿",
+    "aliases": [
+      "贝克囊肿"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "description": "膝后方液性囊肿可引起肿胀和紧绷感",
+    "symptoms": [
+      "膝后肿块",
+      "膝部紧绷"
+    ],
+    "guidance": "由骨科检查并处理相关关节问题，突然小腿肿痛需排除血栓",
+    "source": "additional_condition/腘窝囊肿.md",
+    "source_url": "https://www.nhs.uk/conditions/bakers-cyst/",
+    "source_title": "Baker's cyst",
+    "fetched_at": "2026-12-03T11:37:14.207455+00:00",
+    "source_sha256": "1eaa2e95fdff881a7d22963bfd1a5a2c6058596c7016e76567886a855f4d68ef",
+    "archive": "condition_sources/腘窝囊肿.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "颈部急性斜颈",
+    "aliases": [
+      "落枕"
+    ],
+    "kind": "disease",
+    "department": "骨科",
+    "description": "颈部疼痛和活动受限可在睡眠姿势或肌肉劳损后出现",
+    "symptoms": [
+      "颈部转动疼痛"
+    ],
+    "guidance": "温和活动并调整姿势，伴发热、神经症状或外伤时及时就医",
+    "source": "additional_condition/颈部急性斜颈.md",
+    "source_url": "https://www.nhs.uk/symptoms/neck-pain-and-stiff-neck/",
+    "source_title": "Neck pain",
+    "fetched_at": "2026-12-03T11:37:15.111776+00:00",
+    "source_sha256": "b7216df3852e4ffc7f43cc7727837e5701b7a1aff3e1243a47e2d24a1df22dca",
+    "archive": "condition_sources/颈部急性斜颈.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "打嗝不止",
+    "aliases": [
+      "持续呃逆"
+    ],
+    "kind": "symptom",
+    "department": "消化内科",
+    "description": "呃逆短时发作常可自行停止，持续发作需要评估",
+    "symptoms": [
+      "反复打嗝"
+    ],
+    "guidance": "持续超过48小时或影响进食睡眠时就医，核对病因与用药",
+    "source": "additional_condition/打嗝不止.md",
+    "source_url": "https://www.nhs.uk/symptoms/hiccups/",
+    "source_title": "Hiccups",
+    "fetched_at": "2026-12-03T11:37:15.308464+00:00",
+    "source_sha256": "8abc95378f62d264ef428aee322211f790c3e398a129062bdcc2a9ab327bd1f5",
+    "archive": "condition_sources/打嗝不止.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "足部水疱",
+    "aliases": [
+      "摩擦性水疱"
+    ],
+    "kind": "symptom",
+    "department": "皮肤科",
+    "description": "反复摩擦或刺激可在足部形成水疱",
+    "symptoms": [
+      "足部透明水疱"
+    ],
+    "guidance": "减少摩擦并保护皮肤，感染征象或糖尿病患者应就医",
+    "source": "additional_condition/足部水疱.md",
+    "source_url": "https://www.nhs.uk/conditions/blisters/",
+    "source_title": "Blisters",
+    "fetched_at": "2026-12-03T11:37:15.308308+00:00",
+    "source_sha256": "f48d1cc61a4a3eb74e85bf6cdd5ac95688706ee9952bcbad294af23e1553513b",
+    "archive": "condition_sources/足部水疱.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "烫伤",
+    "aliases": [
+      "热液烫伤"
+    ],
+    "kind": "disease",
+    "department": "烧伤科",
+    "description": "热液或高温接触可造成皮肤损伤",
+    "symptoms": [
+      "皮肤灼痛",
+      "烫伤水疱"
+    ],
+    "guidance": "尽快用流动凉水降温，较深、大面积或特殊部位损伤及时就医",
+    "source": "additional_condition/烫伤.md",
+    "source_url": "https://www.nhs.uk/conditions/burns-and-scalds/",
+    "source_title": "Burns and scalds",
+    "fetched_at": "2026-12-03T11:37:15.289308+00:00",
+    "source_sha256": "a1b569c14e4ac323bb61b6a016c43ed2172a9ff4fccf66f629f57349b29ed14b",
+    "archive": "condition_sources/烫伤.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  },
+  {
+    "name": "腋臭",
+    "aliases": [
+      "狐臭"
+    ],
+    "kind": "disease",
+    "department": "皮肤科",
+    "description": "腋下气味明显可与出汗和皮肤细菌作用相关",
+    "symptoms": [
+      "腋下异味"
+    ],
+    "guidance": "注意清洁和透气衣物，突然改变或持续困扰时请医生评估",
+    "source": "additional_condition/腋臭.md",
+    "source_url": "https://www.nhs.uk/symptoms/body-odour-bo/",
+    "source_title": "Body odour (BO)",
+    "fetched_at": "2026-12-03T11:37:16.310064+00:00",
+    "source_sha256": "4aea3c24e44a1c0ed680d4b48189084a3a4314b256e2666085a2c811d5bab5e2",
+    "archive": "condition_sources/腋臭.json",
+    "label_ids": [],
+    "medication_status": "pending_product_label_verification"
+  }
+]

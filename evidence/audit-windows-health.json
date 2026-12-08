@@ -1,0 +1,54 @@
+{
+  "scheme": "B",
+  "time": "2026-11-19 15:24:04",
+  "vector": {
+    "backend": "qdrant",
+    "collection": "medqa_chunks",
+    "dim": 1024,
+    "distance": "Cosine",
+    "count": 2142,
+    "ok": true
+  },
+  "embedding": {
+    "backend": "ollama",
+    "model": "qwen3-embedding:0.6b",
+    "dim": 1024,
+    "ok": true,
+    "reachable": true,
+    "models": [
+      "qwen3-embedding:0.6b"
+    ],
+    "reason": ""
+  },
+  "llm_api": {
+    "backend": "mock",
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "model": "qwen-plus",
+    "configured": false,
+    "reachable": true,
+    "reason": "抽取式兜底后端（未配置密钥时默认）"
+  },
+  "mongo": {
+    "backend": "mongo",
+    "ok": true,
+    "qa_logs": 5,
+    "error": ""
+  },
+  "kb": {
+    "require_review": false,
+    "interval_min": 10,
+    "inbox": "/app/data/inbox"
+  },
+  "backup": {
+    "dry_run": true,
+    "cron_hour": 2,
+    "repo": "git@github.com:example/medqa-rag-backup.git"
+  },
+  "config": {
+    "top_k": 10,
+    "top_n": 4,
+    "min_score": 0.18,
+    "chunk_size": 512,
+    "overlap": 64
+  }
+}

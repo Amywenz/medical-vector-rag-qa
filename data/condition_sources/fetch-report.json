@@ -1,0 +1,716 @@
+[
+  {
+    "name": "新型冠状病毒感染",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/covid-19/",
+    "title": "COVID-19"
+  },
+  {
+    "name": "急性喉炎",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/laryngitis/",
+    "title": "Laryngitis"
+  },
+  {
+    "name": "非过敏性鼻炎",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/non-allergic-rhinitis/",
+    "title": "Non-allergic rhinitis"
+  },
+  {
+    "name": "鼻息肉",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/nasal-polyps/",
+    "title": "Nasal polyps"
+  },
+  {
+    "name": "外耳道炎",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/ear-infections/",
+    "title": "Ear infections"
+  },
+  {
+    "name": "耳垢栓塞",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/earwax-build-up/",
+    "title": "Earwax build-up"
+  },
+  {
+    "name": "咽鼓管功能障碍",
+    "ok": true,
+    "url": "https://www.nhs.uk/symptoms/earache/",
+    "title": "Earache"
+  },
+  {
+    "name": "晕动病",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/motion-sickness/",
+    "title": "Motion sickness"
+  },
+  {
+    "name": "过敏性结膜炎",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/conjunctivitis/",
+    "title": "Conjunctivitis"
+  },
+  {
+    "name": "睑缘炎",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/blepharitis/",
+    "title": "Blepharitis"
+  },
+  {
+    "name": "霰粒肿",
+    "ok": true,
+    "url": "https://www.nhs.uk/symptoms/eyelid-problems/",
+    "title": "Eyelid problems"
+  },
+  {
+    "name": "玻璃体飞蚊症",
+    "ok": true,
+    "url": "https://www.nhs.uk/symptoms/floaters-and-flashes-in-the-eyes/",
+    "title": "Floaters and flashes in the eyes"
+  },
+  {
+    "name": "远视",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/long-sightedness/",
+    "title": "Long-sightedness"
+  },
+  {
+    "name": "散光",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/astigmatism/",
+    "title": "Astigmatism"
+  },
+  {
+    "name": "老视",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/long-sightedness/",
+    "title": "Long-sightedness"
+  },
+  {
+    "name": "脓疱疮",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/impetigo/",
+    "title": "Impetigo"
+  },
+  {
+    "name": "毛囊炎",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/boils/",
+    "title": "Boils"
+  },
+  {
+    "name": "疖",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/boils/",
+    "title": "Boils"
+  },
+  {
+    "name": "蜂窝织炎",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/cellulitis/",
+    "title": "Cellulitis"
+  },
+  {
+    "name": "玫瑰痤疮",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/rosacea/",
+    "title": "Rosacea"
+  },
+  {
+    "name": "花斑样玫瑰糠疹",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/pityriasis-rosea/",
+    "title": "Pityriasis rosea"
+  },
+  {
+    "name": "传染性软疣",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/molluscum-contagiosum/",
+    "title": "Molluscum contagiosum"
+  },
+  {
+    "name": "寻常疣",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/warts-and-verrucas/",
+    "title": "Warts and verrucas"
+  },
+  {
+    "name": "跖疣",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/warts-and-verrucas/",
+    "title": "Warts and verrucas"
+  },
+  {
+    "name": "鸡眼",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/corns-and-calluses/",
+    "title": "Corns and calluses"
+  },
+  {
+    "name": "胼胝",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/corns-and-calluses/",
+    "title": "Corns and calluses"
+  },
+  {
+    "name": "甲真菌病",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/fungal-nail-infection/",
+    "title": "Fungal nail infection"
+  },
+  {
+    "name": "嵌甲",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/ingrown-toenail/",
+    "title": "Ingrown toenail"
+  },
+  {
+    "name": "甲沟炎",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/ingrown-toenail/",
+    "title": "Ingrown toenail"
+  },
+  {
+    "name": "唇疱疹",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/cold-sores/",
+    "title": "Cold sores"
+  },
+  {
+    "name": "多汗症",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/excessive-sweating-hyperhidrosis/",
+    "title": "Excessive sweating (hyperhidrosis)"
+  },
+  {
+    "name": "痱子",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/heat-rash-prickly-heat/",
+    "title": "Heat rash (prickly heat)"
+  },
+  {
+    "name": "晒伤",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/sunburn/",
+    "title": "Sunburn"
+  },
+  {
+    "name": "冻疮",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/chilblains/",
+    "title": "Chilblains"
+  },
+  {
+    "name": "虫咬性皮炎",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/insect-bites-and-stings/",
+    "title": "Insect bites and stings"
+  },
+  {
+    "name": "荨麻疹性血管性水肿",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/angioedema/",
+    "title": "Angioedema"
+  },
+  {
+    "name": "皮赘",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/skin-tags/",
+    "title": "Skin tags"
+  },
+  {
+    "name": "表皮囊肿",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/skin-cyst/",
+    "title": "Skin cyst"
+  },
+  {
+    "name": "腱鞘囊肿",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/ganglion-cyst/",
+    "title": "Ganglion cyst"
+  },
+  {
+    "name": "腕管综合征",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/",
+    "title": "Carpal tunnel syndrome"
+  },
+  {
+    "name": "足底筋膜炎",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/plantar-fasciitis/",
+    "title": "Plantar fasciitis"
+  },
+  {
+    "name": "跟腱病",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/tendonitis/",
+    "title": "Tendonitis"
+  },
+  {
+    "name": "踝关节扭伤",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+    "title": "Sprains and strains"
+  },
+  {
+    "name": "肌肉拉伤",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+    "title": "Sprains and strains"
+  },
+  {
+    "name": "跟腱断裂",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/tendonitis/",
+    "title": "Tendonitis"
+  },
+  {
+    "name": "拇外翻",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/bunions/",
+    "title": "Bunions"
+  },
+  {
+    "name": "锤状指",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/mallet-finger/",
+    "title": "Mallet finger"
+  },
+  {
+    "name": "滑囊炎",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/bursitis/",
+    "title": "Bursitis"
+  },
+  {
+    "name": "髌股疼痛综合征",
+    "ok": true,
+    "url": "https://www.nhs.uk/symptoms/knee-pain/",
+    "title": "Knee pain"
+  },
+  {
+    "name": "坐骨神经痛",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/sciatica/",
+    "title": "Sciatica"
+  },
+  {
+    "name": "尾骨痛",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/tailbone-coccyx-pain/",
+    "title": "Tailbone (coccyx) pain"
+  },
+  {
+    "name": "肋软骨炎",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/costochondritis/",
+    "title": "Costochondritis"
+  },
+  {
+    "name": "颞下颌关节紊乱",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/",
+    "title": "Temporomandibular disorder (TMD)"
+  },
+  {
+    "name": "磨牙症",
+    "ok": true,
+    "url": "https://www.nhs.uk/symptoms/teeth-grinding/",
+    "title": "Teeth grinding (bruxism)"
+  },
+  {
+    "name": "牙龈炎",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/gum-disease/",
+    "title": "Gum disease"
+  },
+  {
+    "name": "牙脓肿",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/dental-abscess/",
+    "title": "Dental abscess"
+  },
+  {
+    "name": "口腔念珠菌病",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/oral-thrush-mouth-thrush/",
+    "title": "Oral thrush (mouth thrush)"
+  },
+  {
+    "name": "舌苔异常",
+    "ok": true,
+    "url": "https://www.nhs.uk/symptoms/sore-or-white-tongue/",
+    "title": "Sore or white tongue"
+  },
+  {
+    "name": "肛裂",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/anal-fissure/",
+    "title": "Anal fissure"
+  },
+  {
+    "name": "肛瘘",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/anal-fistula/",
+    "title": "Overview - Anal fistula"
+  },
+  {
+    "name": "肛周脓肿",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/anal-fistula/",
+    "title": "Overview - Anal fistula"
+  },
+  {
+    "name": "腹股沟疝",
+    "ok": false,
+    "url": "https://www.nhs.uk/conditions/inguinal-hernia/",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "脐疝",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/umbilical-hernia/",
+    "title": "Umbilical hernia"
+  },
+  {
+    "name": "胆囊炎",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/acute-cholecystitis/",
+    "title": "Acute cholecystitis"
+  },
+  {
+    "name": "阑尾炎",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/appendicitis/",
+    "title": "Appendicitis"
+  },
+  {
+    "name": "乳糖不耐受",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/lactose-intolerance/",
+    "title": "Lactose intolerance"
+  },
+  {
+    "name": "食物中毒",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/food-poisoning/",
+    "title": "Food poisoning"
+  },
+  {
+    "name": "诺如病毒胃肠炎",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/norovirus/",
+    "title": "Norovirus (vomiting bug)"
+  },
+  {
+    "name": "乳糜泻",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/coeliac-disease/",
+    "title": "Overview - Coeliac disease"
+  },
+  {
+    "name": "克罗恩病",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/crohns-disease/",
+    "title": "Crohn's disease"
+  },
+  {
+    "name": "憩室病",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/",
+    "title": "Diverticular disease and diverticulitis"
+  },
+  {
+    "name": "胃轻瘫",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/gastroparesis/",
+    "title": "Gastroparesis"
+  },
+  {
+    "name": "吞气症",
+    "ok": false,
+    "url": "https://www.nhs.uk/conditions/farting-flatulence/",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "妊娠期糖尿病",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/gestational-diabetes/",
+    "title": "Overview - Gestational diabetes"
+  },
+  {
+    "name": "经前期综合征",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/pre-menstrual-syndrome/",
+    "title": "PMS (premenstrual syndrome)"
+  },
+  {
+    "name": "子宫内膜异位症",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/endometriosis/",
+    "title": "Endometriosis"
+  },
+  {
+    "name": "卵巢囊肿",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/ovarian-cyst/",
+    "title": "Overview - Ovarian cyst"
+  },
+  {
+    "name": "子宫腺肌病",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/adenomyosis/",
+    "title": "Adenomyosis"
+  },
+  {
+    "name": "子宫脱垂",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/pelvic-organ-prolapse/",
+    "title": "Pelvic organ prolapse"
+  },
+  {
+    "name": "外阴痛",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/vulvodynia/",
+    "title": "Vulvodynia (vulval pain)"
+  },
+  {
+    "name": "膀胱过度活动症",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/urinary-incontinence/",
+    "title": "Overview - Urinary incontinence"
+  },
+  {
+    "name": "压力性尿失禁",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/urinary-incontinence/",
+    "title": "Overview - Urinary incontinence"
+  },
+  {
+    "name": "间质性膀胱炎",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/bladder-pain-syndrome/",
+    "title": "Bladder pain syndrome (BPS)"
+  },
+  {
+    "name": "包皮龟头炎",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/balanitis/",
+    "title": "Balanitis"
+  },
+  {
+    "name": "包茎",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/phimosis/",
+    "title": "Tight foreskin (phimosis)"
+  },
+  {
+    "name": "附睾炎",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/epididymitis/",
+    "title": "Epididymitis"
+  },
+  {
+    "name": "鞘膜积液",
+    "ok": true,
+    "url": "https://www.nhs.uk/symptoms/testicle-lumps-and-swellings/",
+    "title": "Testicle lumps and swellings"
+  },
+  {
+    "name": "精索静脉曲张",
+    "ok": true,
+    "url": "https://www.nhs.uk/symptoms/testicle-lumps-and-swellings/",
+    "title": "Testicle lumps and swellings"
+  },
+  {
+    "name": "下肢静脉曲张",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/varicose-veins/",
+    "title": "Varicose veins"
+  },
+  {
+    "name": "雷诺现象",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/raynauds/",
+    "title": "Raynaud's"
+  },
+  {
+    "name": "低血压",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/low-blood-pressure-hypotension/",
+    "title": "Low blood pressure (hypotension)"
+  },
+  {
+    "name": "体位性心动过速综合征",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/postural-tachycardia-syndrome/",
+    "title": "Postural tachycardia syndrome (PoTS)"
+  },
+  {
+    "name": "低血糖症",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+    "title": "Low blood sugar (hypoglycaemia)"
+  },
+  {
+    "name": "维生素B12缺乏症",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/",
+    "title": "Overview - Vitamin B12 or folate deficiency anaemia"
+  },
+  {
+    "name": "维生素D缺乏相关骨软化症",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/rickets-and-osteomalacia/",
+    "title": "Rickets and osteomalacia"
+  },
+  {
+    "name": "不宁腿综合征",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/restless-legs-syndrome/",
+    "title": "Restless legs syndrome"
+  },
+  {
+    "name": "丛集性头痛",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/cluster-headaches/",
+    "title": "Cluster headaches"
+  },
+  {
+    "name": "药物过度使用性头痛",
+    "ok": true,
+    "url": "https://www.nhs.uk/symptoms/headaches/",
+    "title": "Headaches"
+  },
+  {
+    "name": "惊恐障碍",
+    "ok": true,
+    "url": "https://www.nhs.uk/mental-health/conditions/panic-disorder/",
+    "title": "Panic disorder"
+  },
+  {
+    "name": "社交焦虑障碍",
+    "ok": true,
+    "url": "https://www.nhs.uk/mental-health/conditions/social-anxiety/",
+    "title": "Social anxiety (social phobia)"
+  },
+  {
+    "name": "创伤后应激障碍",
+    "ok": true,
+    "url": "https://www.nhs.uk/mental-health/conditions/ptsd-post-traumatic-stress-disorder/",
+    "title": "PTSD (post-traumatic stress disorder)"
+  },
+  {
+    "name": "季节性情感障碍",
+    "ok": true,
+    "url": "https://www.nhs.uk/mental-health/conditions/seasonal-affective-disorder-sad/",
+    "title": "Seasonal affective disorder (SAD)"
+  },
+  {
+    "name": "婴儿肠绞痛",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/colic/",
+    "title": "Colic"
+  },
+  {
+    "name": "尿布皮炎",
+    "ok": true,
+    "url": "https://www.nhs.uk/baby/caring-for-a-newborn/nappy-rash/",
+    "title": "Nappy rash"
+  },
+  {
+    "name": "婴儿脂溢性结痂",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/cradle-cap/",
+    "title": "Cradle cap"
+  },
+  {
+    "name": "蛲虫病",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/threadworms/",
+    "title": "Threadworms"
+  },
+  {
+    "name": "头虱病",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/head-lice-and-nits/",
+    "title": "Head lice and nits"
+  },
+  {
+    "name": "百日咳",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/whooping-cough/",
+    "title": "Whooping cough"
+  },
+  {
+    "name": "传染性单核细胞增多症",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/glandular-fever/",
+    "title": "Glandular fever"
+  },
+  {
+    "name": "手部汗疱疹",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/pompholyx/",
+    "title": "Pompholyx (dyshidrotic eczema)"
+  },
+  {
+    "name": "结节性红斑",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/erythema-nodosum/",
+    "title": "Erythema nodosum"
+  },
+  {
+    "name": "黏液囊肿",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/mouth-ulcers/",
+    "title": "Mouth ulcers"
+  },
+  {
+    "name": "腘窝囊肿",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/bakers-cyst/",
+    "title": "Baker's cyst"
+  },
+  {
+    "name": "颈部急性斜颈",
+    "ok": true,
+    "url": "https://www.nhs.uk/symptoms/neck-pain-and-stiff-neck/",
+    "title": "Neck pain"
+  },
+  {
+    "name": "打嗝不止",
+    "ok": true,
+    "url": "https://www.nhs.uk/symptoms/hiccups/",
+    "title": "Hiccups"
+  },
+  {
+    "name": "足部水疱",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/blisters/",
+    "title": "Blisters"
+  },
+  {
+    "name": "烫伤",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/burns-and-scalds/",
+    "title": "Burns and scalds"
+  },
+  {
+    "name": "轻度脱水",
+    "ok": true,
+    "url": "https://www.nhs.uk/conditions/dehydration/",
+    "title": "Dehydration"
+  },
+  {
+    "name": "腋臭",
+    "ok": true,
+    "url": "https://www.nhs.uk/symptoms/body-odour-bo/",
+    "title": "Body odour (BO)"
+  }
+]

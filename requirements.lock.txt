@@ -1,0 +1,18 @@
+# 依赖快照（在本机 Windows + Python 3.13 上实测通过的版本）
+# 用途：出问题时可比对「当时到底装了什么」；requirements.txt 仍是安装入口。
+fastapi==0.162.5
+starlette==1.10.0
+uvicorn==0.54.0
+httptools==0.9.0
+pydantic==2.14.3
+anyio==4.16.0
+h11==0.16.0
+httpcore==1.0.9
+httpx==0.28.1
+numpy==2.5.4
+qdrant-client==1.20.0
+pymongo==4.20.0
+openai==3.50.0
+APScheduler==3.11.3
+watchdog==7.1.0
+python-dotenv==1.2.4

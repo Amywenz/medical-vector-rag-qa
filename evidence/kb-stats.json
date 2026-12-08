@@ -1,0 +1,78 @@
+{
+ "collection": {
+  "backend": "local",
+  "name": "medqa_chunks",
+  "dim": 1024,
+  "distance": "Cosine",
+  "count": 12103,
+  "status": "green"
+ },
+ "corpus": {
+  "corpus_files": 2218,
+  "chunks": 12103,
+  "by_kind": {
+   "doc": 7329,
+   "faq": 4774
+  },
+  "indexed": 12103,
+  "store": {
+   "backend": "local",
+   "name": "medqa_chunks",
+   "dim": 1024,
+   "distance": "Cosine",
+   "count": 12103,
+   "status": "green"
+  }
+ },
+ "by_kind": {
+  "doc": 7329,
+  "faq": 4774
+ },
+ "by_dept": {
+  "全科": 3405,
+  "内分泌科": 349,
+  "神经内科": 580,
+  "耳鼻喉科": 371,
+  "乳腺外科": 91,
+  "感染科": 306,
+  "血液科": 149,
+  "心血管内科": 557,
+  "消化内科": 672,
+  "眼科": 344,
+  "精神心理科": 335,
+  "妇科": 444,
+  "口腔科": 243,
+  "儿科": 315,
+  "皮肤科": 574,
+  "泌尿外科": 223,
+  "风湿免疫科": 174,
+  "呼吸内科": 596,
+  "肾内科": 196,
+  "血管外科": 49,
+  "甲状腺外科": 36,
+  "肛肠科": 56,
+  "骨科": 342,
+  "肝胆外科": 48,
+  "普外科": 34,
+  "药学": 1614
+ },
+ "generated": {
+  "corpus_files": 2218,
+  "diseases": 139,
+  "drugs": 319,
+  "symptoms": 498,
+  "checks": 280,
+  "interactions": 26,
+  "faq_cards": 4774,
+  "faq_files": 956,
+  "entities": 1411,
+  "eval_rows": 412
+ },
+ "total_data": 12103,
+ "sources": {
+  "documents": 2218,
+  "chunks": 12103,
+  "faq_cards": 4774,
+  "eval_cases": 412
+ }
+}

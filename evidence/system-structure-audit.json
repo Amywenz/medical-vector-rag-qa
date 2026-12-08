@@ -1,0 +1,43 @@
+{
+  "architecture": "B uses vector RAG. relations.py is an auxiliary in-memory graph, not the main answer engine.",
+  "diseases": 139,
+  "typed_nodes": 1537,
+  "unique_edges": 2514,
+  "duplicate_disease_names": {},
+  "isolated_graph_nodes": [],
+  "wrong_typed_edge_directions": [],
+  "missing_required_seed_fields": [],
+  "source_alias_conflicts": {
+    "特应性皮炎": [
+      "小儿湿疹",
+      "湿疹"
+    ]
+  },
+  "alias_resolution": "Exact standard names take precedence; ambiguous aliases are retained for review.",
+  "corpus_files": 2218,
+  "corrupt_encoding_files": [],
+  "legacy_bad_department_faq_files": [],
+  "limits": [
+    "Edge direction is checked against the declared relation schema, not a universal symptom-to-drug direction.",
+    "No orphan graph nodes does not mean every possible medical question has coverage.",
+    "Clinical validity, duplicate aliases across languages, and live vector consistency require additional review."
+  ],
+  "live_vector_audit": {
+    "indexed": 12103,
+    "expected_chunks": 12103,
+    "blank_required_payloads": 0,
+    "replacement_character_points": 0,
+    "exact_duplicate_payload_groups": 0
+  },
+  "repairs": {
+    "department_faq_files": 139,
+    "added_vectors": 139,
+    "deleted_stale_vectors": 139,
+    "unit_tests": 31,
+    "screenshot_questions_verified": [
+      "膝盖摔伤挂什么科",
+      "头痛吃是什么药",
+      "头晕吃是什么药"
+    ]
+  }
+}

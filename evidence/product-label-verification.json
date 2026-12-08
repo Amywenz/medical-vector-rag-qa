@@ -1,0 +1,136 @@
+{
+  "verified_at": "2026-12-03T19:21:46+08:00",
+  "ready": {
+    "ready": true,
+    "checks": {
+      "qdrant": true,
+      "ollama": true,
+      "mongo": true
+    }
+  },
+  "graph": {
+    "nodes": 1551,
+    "edges": 2540,
+    "covered_diseases": 14,
+    "product_labels": 6,
+    "issues": []
+  },
+  "disease_queries": [
+    {
+      "disease": "感冒",
+      "product_id": "H20010394",
+      "brand": "泰诺林"
+    },
+    {
+      "disease": "流行性感冒",
+      "product_id": "H20010394",
+      "brand": "泰诺林"
+    },
+    {
+      "disease": "偏头痛",
+      "product_id": "H20010394",
+      "brand": "泰诺林"
+    },
+    {
+      "disease": "痛经",
+      "product_id": "H20010394",
+      "brand": "泰诺林"
+    },
+    {
+      "disease": "过敏性鼻炎",
+      "product_id": "H20070030",
+      "brand": "息斯敏"
+    },
+    {
+      "disease": "慢性荨麻疹",
+      "product_id": "H20070030",
+      "brand": "息斯敏"
+    },
+    {
+      "disease": "足癣",
+      "product_id": "H20043171",
+      "brand": "金达克宁"
+    },
+    {
+      "disease": "手癣",
+      "product_id": "H20043171",
+      "brand": "金达克宁"
+    },
+    {
+      "disease": "体癣",
+      "product_id": "H20043171",
+      "brand": "金达克宁"
+    },
+    {
+      "disease": "股癣",
+      "product_id": "H20043171",
+      "brand": "金达克宁"
+    },
+    {
+      "disease": "花斑糠疹",
+      "product_id": "H20043171",
+      "brand": "金达克宁"
+    },
+    {
+      "disease": "高血压",
+      "product_id": "H10950224",
+      "brand": "络活喜"
+    },
+    {
+      "disease": "功能性便秘",
+      "product_id": "HJ20171057",
+      "brand": "杜密克"
+    },
+    {
+      "disease": "2型糖尿病",
+      "product_id": "H20237004",
+      "brand": "捷诺维"
+    }
+  ],
+  "boundary_queries": [
+    {
+      "question": "8岁儿童体重30公斤息斯敏说明书",
+      "status": "ok"
+    },
+    {
+      "question": "8岁儿童体重31公斤息斯敏说明书",
+      "status": "ok"
+    },
+    {
+      "question": "5岁儿童息斯敏说明书用量",
+      "status": "ok"
+    },
+    {
+      "question": "12岁息斯敏每天用量",
+      "status": "ok"
+    },
+    {
+      "question": "5岁杜密克每天用量",
+      "status": "ok"
+    },
+    {
+      "question": "75岁高血压患者吃什么药",
+      "status": "ok"
+    },
+    {
+      "question": "15岁捷诺维每天吃多少",
+      "status": "ok"
+    },
+    {
+      "question": "糖尿病吃什么药",
+      "status": "clarify"
+    },
+    {
+      "question": "泰诺林混悬液用量",
+      "status": "clarify"
+    },
+    {
+      "question": "络活喜15mg说明书",
+      "status": "clarify"
+    },
+    {
+      "question": "儿童持续高热抽搐，泰诺林说明书用量",
+      "status": "safety"
+    }
+  ]
+}

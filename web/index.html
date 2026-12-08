@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0F6E56">
+<link rel="manifest" href="/manifest.json">
+<link rel="apple-touch-icon" href="/icon.png">
+<title>医药向量 RAG 问答系统 · 方案 B</title>
+<style>
+:root{
+  --bg:#f5f7f9; --card:#ffffff; --line:#dde3ea; --text:#1f2328; --muted:#5b6572;
+  --brand:#0F6E56; --brand2:#1D9E75; --brand-soft:#eef6f3;
+  --warn:#9a6700; --warn-soft:#fdf4e5; --bad:#b42318; --bad-soft:#fdecea;
+  --gray-soft:#eef1f5; --radius:14px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--text);
+  font:14px/1.65 system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1120px;margin:0 auto;padding:22px 18px 48px}
+.head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+h1{font-size:20px;margin:0 0 5px;font-weight:650;letter-spacing:.2px}
+.sub{color:var(--muted);font-size:12.5px}
+.badge{display:inline-block;padding:3px 9px;border-radius:7px;background:var(--brand-soft);
+  color:var(--brand);font-size:11.5px;font-weight:600;letter-spacing:.4px;vertical-align:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 17px;margin-bottom:13px}
+.card>h2{font-size:12.5px;margin:0 0 12px;font-weight:600;color:var(--muted);
+  letter-spacing:.8px;text-transform:uppercase}
+.row{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+input[type=text]{flex:1;min-width:260px;padding:11px 13px;border:1px solid var(--line);
+  border-radius:10px;font-size:14px;outline:none;background:#fff;color:var(--text);
+  font-family:inherit;transition:.15s}
+input[type=text]:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,110,86,.10)}
+button{padding:10px 15px;border:1px solid var(--line);border-radius:10px;background:#fff;
+  cursor:pointer;font-size:13px;color:var(--text);font-family:inherit;transition:.15s}
+button:hover{border-color:#b8c2cd;background:#fafcff}
+button:disabled{opacity:.5;cursor:default}
+button.primary{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:550}
+button.primary:hover{background:#0c5b47}
+button.ghost{background:transparent;color:var(--muted)}
+.chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px}
+.chip{padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:#fff;
+  font-size:12.5px;cursor:pointer;color:var(--muted);transition:.15s;user-select:none}
+.chip:hover{border-color:var(--brand2);color:var(--brand);background:var(--brand-soft)}
+.statusbar{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--muted)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#c8d0d9;
+  margin-right:6px;vertical-align:1px}
+.dot.on{background:var(--brand2);box-shadow:0 0 0 3px rgba(29,158,117,.16)}
+.dot.warn{background:#d9a12b;box-shadow:0 0 0 3px rgba(217,161,43,.16)}
+.dot.off{background:var(--bad);box-shadow:0 0 0 3px rgba(180,35,24,.14)}
+.ans-head{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:9px}
+.tag{display:inline-block;padding:2px 9px;border-radius:7px;font-size:11.5px;
+  font-weight:650;letter-spacing:.4px;background:var(--brand-soft);color:var(--brand)}
+.tag.empty{background:var(--warn-soft);color:var(--warn)}
+.tag.safety{background:var(--bad-soft);color:var(--bad)}
+.tag.clarify{background:var(--gray-soft);color:#3d4a5b}
+.tag.api_error{background:var(--bad-soft);color:var(--bad)}
+.tag.ok{background:var(--brand-soft);color:var(--brand)}
+.meta{font-size:12px;color:var(--muted)}
+.answer{white-space:pre-wrap;font-size:14.5px;line-height:1.9;word-break:break-word}
+.answer sup{color:var(--brand);font-weight:700;font-size:11px;margin:0 1px}
+.hint{color:var(--muted);font-size:12.5px}
+.ev{border-top:1px solid #eef2f6;padding:11px 0}
+.ev:first-of-type{border-top:none;padding-top:2px}
+.ev-top{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;font-size:13px}
+.ev-no{display:inline-block;min-width:19px;height:19px;line-height:19px;text-align:center;
+  border-radius:6px;background:var(--brand-soft);color:var(--brand);font-size:11.5px;
+  font-weight:700;flex:none}
+.ev-src{font-weight:600;color:var(--text)}
+.ev-sec{color:var(--muted);font-size:12px}
+.ev-score{margin-left:auto;font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.ev-sum{cursor:pointer;color:var(--muted);font-size:12px;margin-top:5px;list-style:none}
+.ev-sum::-webkit-details-marker{display:none}
+.ev-sum::before{content:"▸ ";color:var(--brand2)}
+details[open] .ev-sum::before{content:"▾ "}
+.ev-text{color:#4b5563;font-size:12.5px;line-height:1.75;margin-top:7px;
+  padding:9px 11px;background:#fafbfc;border-left:2px solid var(--brand2);border-radius:0 6px 6px 0}
+.timing{display:flex;align-items:center;gap:10px;font-size:12px;margin:6px 0;color:var(--muted)}
+.timing .name{width:62px;flex:none;font-variant-numeric:tabular-nums}
+.timing .track{flex:1;height:7px;background:#eef1f5;border-radius:4px;overflow:hidden}
+.timing .fill{height:100%;background:linear-gradient(90deg,#4fc3a1,var(--brand));border-radius:4px;
+  transition:width .35s ease}
+.timing .val{width:64px;text-align:right;font-variant-numeric:tabular-nums;color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kpi{background:#fbfcfd;border:1px solid #edf1f5;border-radius:11px;padding:10px 12px}
+.kpi .n{font-size:17px;font-weight:650;font-variant-numeric:tabular-nums;letter-spacing:-.2px}
+.kpi .k{font-size:11.5px;color:var(--muted);margin-top:2px}
+.breakdown{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.pill{padding:3px 9px;border-radius:7px;background:#f6f8fa;border:1px solid #eef1f5;
+  font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.pill b{color:var(--text);font-weight:600}
+pre{background:#fafbfc;border:1px solid #eef1f5;border-radius:9px;padding:11px;
+  overflow:auto;max-height:260px;font-size:11.5px;line-height:1.6;margin:8px 0 0;color:#39414b}
+.hidden{display:none}
+footer{color:var(--muted);font-size:11.5px;text-align:center;margin-top:20px;line-height:1.9}
+.spin{display:inline-block;width:12px;height:12px;border:2px solid rgba(15,110,86,.25);
+  border-top-color:var(--brand);border-radius:50%;animation:sp .7s linear infinite;
+  vertical-align:-2px;margin-right:6px}
+@keyframes sp{to{transform:rotate(360deg)}}
+@media (max-width:640px){
+  .wrap{padding:16px 12px 36px}
+  h1{font-size:17px}
+  input[type=text]{min-width:100%}
+  button{padding:9px 13px}
+}
+
+.table-scroll{overflow-x:auto;max-width:100%;white-space:normal;margin:18px 0}
+.medical-table{width:100%;min-width:900px;border-collapse:collapse;text-align:left;font-size:14px;line-height:1.75}
+.medical-table caption{text-align:left;font-weight:700;padding:0 0 14px;font-size:17px}
+.medical-table th,.medical-table td{border:1px solid var(--line);padding:12px;vertical-align:top;min-width:105px;white-space:normal;overflow-wrap:anywhere}
+.medical-table th{background:#f4f7fa;font-weight:650}
+.medical-table td:nth-child(4){min-width:250px}
+.medical-table a{color:var(--brand)}
+.dose-band+.dose-band{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.product-warning{white-space:normal;font-size:14px;line-height:1.8;margin:12px 0}
+.full-answer{margin-top:16px;white-space:normal}
+.full-answer>div{white-space:pre-wrap;margin-top:12px}
+.full-answer summary{cursor:pointer;color:var(--brand)}
+</style>
+<link rel="stylesheet" href="/assets/experience.css?v=20261204-tables">
+<script src="/assets/library.js" defer></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="#ask"><img src="/icon-192.png" width="36" height="36" alt=""><span>医药问答<small>方案 B</small></span></a>
+    <nav class="main-nav" aria-label="主导航">
+      <a href="#ask" data-panel="ask" aria-current="page">智能问答</a>
+      <a href="#library" data-panel="library">案例与科普</a>
+      <a href="#system" data-panel="system">系统状态</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+<main>
+<section id="panel-ask" aria-label="智能问答">
+  <div class="hero">
+    <div class="hero-copy">
+      <h1>健康疑问，<br>从一条有出处的回答开始。</h1>
+      <p>查询就医科室、药品说明与常见检查。多个问题可以一起问，答案按问题展开。</p>
+      <button class="hero-cta" type="button" id="start-question">开始提问 <span aria-hidden="true">↓</span></button>
+    </div>
+    <img class="hero-image" src="/assets/health-hero.png" alt="" fetchpriority="high" width="1536" height="1024">
+  </div>
+  <div class="dashboard-grid">
+  <div class="question-column">
+
+  <div class="card ask-card">
+    <h2><label for="q">你想了解什么？</label></h2>
+    <div class="row">
+      <input id="q" type="text" maxlength="200" placeholder="例如：偏头痛挂什么科、吃什么药">
+      <button class="primary" id="send">提问 <span aria-hidden="true">↗</span></button>
+      <button id="clear" class="ghost">清空</button>
+    </div>
+    <div class="chips" id="chips"></div>
+  </div>
+
+  <div class="card" id="answer-card">
+    <h2>问答结果</h2>
+    <div class="ans-head" id="ans-head">
+      <span class="hint">还没有提问。点击上方示例或输入问题后回车。</span>
+    </div>
+    <div class="answer" id="answer" aria-live="polite"></div>
+  </div>
+
+  <div class="card" id="info-card">
+    <h2>证据提炼表</h2>
+    <p class="hint">从本次回答提取，点击出处可查看证据；重新提问或清空后更新。</p>
+    <div id="info-table"><div class="hint">回答后生成。</div></div>
+  </div>
+
+  <div class="card" id="evidence-card">
+    <h2>证据片段（可点击展开原文）</h2>
+    <div id="evidence"><div class="hint">回答后显示检索到的片段、来源与相似度。</div></div>
+  </div>
+
+  <details class="card timing-card">
+    <summary>响应耗时</summary>
+    <div id="timing"><div class="hint">回答后显示 embed / search / llm / verify 四段耗时。</div></div>
+  </details>
+  </div>
+  <aside class="feature-rail" aria-labelledby="featured-title">
+    <div class="rail-title"><h2 id="featured-title">推荐阅读</h2><a href="#library">查看全部 ↗</a></div>
+    <div id="featured-articles"></div>
+  </aside>
+  </div>
+</section>
+
+<section id="panel-library" hidden aria-labelledby="library-title">
+  <div class="section-intro">
+    <h1 id="library-title">案例与科普</h1>
+    <p>从虚构就医情景练习提问，阅读有出处的日常防护与用药知识。</p>
+  </div>
+  <div class="library-tools">
+    <div class="library-filters" id="library-filters" role="group" aria-label="筛选内容">
+      <button type="button" data-filter="all" aria-pressed="true">全部</button>
+      <button type="button" data-filter="case" aria-pressed="false">医学案例</button>
+      <button type="button" data-filter="prevention" aria-pressed="false">疾病预防</button>
+      <button type="button" data-filter="science" aria-pressed="false">健康科普</button>
+      <button type="button" data-filter="saved" aria-pressed="false">我的收藏</button>
+    </div>
+    <input type="search" id="library-search" aria-label="搜索案例与科普" placeholder="搜索主题，如流感">
+  </div>
+  <p id="library-count" class="library-count" role="status"></p>
+  <div id="library-grid" class="library-grid"></div>
+</section>
+
+<section id="panel-system" hidden aria-labelledby="system-title">
+  <div class="section-intro"><h1 id="system-title">系统状态</h1></div>
+  <div class="card">
+    <h2>服务连接</h2>
+    <div class="statusbar" id="statusbar"><span><span class="dot"></span>正在检测服务…</span></div>
+  </div>
+
+  <div class="card">
+    <h2>知识库</h2>
+    <div class="grid" id="kb-grid"><div class="kpi"><div class="n">—</div><div class="k">读取中</div></div></div>
+    <div class="breakdown" id="kb-break"></div>
+    <div class="row" style="margin-top:12px">
+      <button id="btn-sync">手动同步知识库</button>
+      <button id="btn-regress">跑演示用例回归</button>
+      <button id="btn-eval">跑检索评测</button>
+      <button id="btn-logs" class="ghost">查看日志</button>
+    </div>
+    <div id="admin-out"></div>
+  </div>
+
+  <div class="card">
+    <h2>备份状态</h2>
+    <div id="backup"><div class="hint">读取中…</div></div>
+  </div>
+</section>
+</main>
+
+<dialog id="article-dialog" class="reader" aria-labelledby="article-title">
+  <div class="reader-inner">
+    <button type="button" id="article-close" aria-label="关闭文章" class="reader-close">×</button>
+    <div id="article-type" class="article-category"></div>
+    <h2 id="article-title"></h2>
+    <div id="article-body" class="reader-body"></div>
+    <div class="reader-references"><h3>参考来源</h3><div id="article-sources"></div></div>
+    <div class="reader-actions">
+      <button type="button" class="primary" id="article-try" hidden>带入问答 ↗</button>
+      <div id="article-save"></div>
+    </div>
+  </div>
+</dialog>
+
+  <footer>
+    医药问答 · 方案 B <span>健康知识仅供参考，不能替代专业诊断。</span>
+  </footer>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const fmt = (n) => (n === null || n === undefined || n === "") ? "—" : n;
+
+/* ---------------- 状态灯 ---------------- */
+function dot(cls){ return `<span class="dot ${cls}"></span>`; }
+
+async function loadHealth(){
+  const box = $("statusbar");
+  try{
+    const h = await (await fetch("/health")).json();
+    const v = h.vector || {}, e = h.embedding || {}, l = h.llm_api || {}, m = h.mongo || {};
+    const vOk = v.ok && (v.count > 0);
+    const eOk = e.reachable;
+    const lOk = l.reachable;
+    box.innerHTML = [
+      `<span>${dot(vOk?"on":"off")}向量库 ${v.backend||"-"} / ${fmt(v.count)} 条</span>`,
+      `<span>${dot(eOk?"on":(e.backend==="local"?"warn":"off"))}嵌入 ${e.backend||"-"} ${e.model?("/ "+e.model):""}</span>`,
+      `<span>${dot(lOk?"on":"off")}生成 ${l.backend||"-"}${l.model?(" / "+l.model):""}</span>`,
+      `<span>${dot(m.ok?"on":"warn")}元数据 ${m.backend||"-"}</span>`,
+      `<span>${dot(h.backup?.dry_run?"warn":"on")}备份 ${h.backup?.dry_run?"DRY_RUN":"已启用推送"}</span>`
+    ].join("");
+  }catch(err){
+    box.innerHTML = `<span>${dot("off")}服务不可达：${err.message}</span>`;
+  }
+}
+
+/* ---------------- 示例 ---------------- */
+async function loadCases(){
+  try{
+    const cases = await (await fetch("/demo/cases")).json();
+    $("chips").replaceChildren(...cases.map(c => {
+      const chip = document.createElement("button");
+      chip.type = "button";
+      chip.className = "chip";
+      chip.textContent = c;
+      chip.onclick = () => {
+        if ($("send").disabled) return;
+        $("q").value = c;
+        ask();
+      };
+      return chip;
+    }));
+  }catch(_){ /* 示例加载失败不影响提问 */ }
+}
+
+/* ---------------- 提问 ---------------- */
+function renderTiming(t){
+  const names = [["embed","向量化"],["search","检索"],["llm","生成"],["verify","校验"]];
+  const max = Math.max(...names.map(([k]) => t[k] || 0), 1);
+  $("timing").innerHTML = names.map(([k, label]) => {
+    const v = t[k] || 0;
+    const w = Math.max(2, (v / max) * 100);
+    return `<div class="timing"><span class="name">${label}</span>
+      <span class="track"><span class="fill" style="width:${w}%"></span></span>
+      <span class="val">${v.toFixed(1)} ms</span></div>`;
+  }).join("") + `<div class="timing"><span class="name">合计</span>
+      <span class="track"><span class="fill" style="width:100%;opacity:.45"></span></span>
+      <span class="val">${(t.total||0).toFixed(1)} ms</span></div>`;
+}
+
+function renderAnswer(r){
+  const st = r.status || "ok";
+  const labels = {ok:"ok 正常回答", empty:"empty 无相关证据", clarify:"clarify 请补充信息",
+                  safety:"safety 高风险就医提示", api_error:"api_error 生成服务异常"};
+  $("ans-head").innerHTML =
+    `<span class="tag ${Object.hasOwn(labels, st) ? st : ""}">${r.partial ? "部分问题有结果" : escapeText(labels[st] || st)}</span>
+     <span class="meta">${r.subquestions?.length ? "分项回答 " + r.subquestions.length + " 个问题" : "证据来源 " + escapeText(({product_catalog:"说明书用药资料", common_guidance:"常见问题参考资料", topic_guidance:"术语与辨证参考资料", evidence_mismatch:"相关性核验", dosage_reference:"说明书用量参考", medication_card:"具体产品用药资料", drug_label:"已核验药品资料", verified_guide:"已核验就医资料"})[r.retrieval_mode] || r.retrieval_mode || "-")} · 实体 ${escapeText((r.entities||[]).join("、") || "未匹配")}</span>`;
+  const body = r.subquestions?.length
+    ? r.subquestions.map((part, i) => `<section class="answer-part"><h3>${i + 1}. ${escapeText(part.question)}</h3><p>${withCitations(part.answer)}</p></section>`).join("") +
+      `<p class="answer-note">${escapeText(r.note || "")}</p>`
+    : withCitations(r.answer);
+  const products = r.medication_tables || [];
+  const productBody = products.length ? renderMedicationTable(products, r.evidence || []) +
+    products.map(p => p.precautions ? '<p class="product-warning">' + escapeText(p.brand) + ' · 注意事项 ' + escapeText(p.precautions) + '</p>' : '').join('') +
+    '<p class="answer-note">' + escapeText(r.note || '') + '</p>' +
+    '<details class="full-answer"><summary>完整回答与说明</summary><div>' + body + '</div></details>' : body;
+  $("answer").innerHTML = productBody || `<span class="hint">（无内容）</span>`;
+  const understood = r.query_understanding;
+  if(understood?.changed){
+    $("ans-head").innerHTML += `<div class="hint" style="width:100%;margin-top:8px">按「${escapeText(understood.normalized)}」检索 · 词语识别不代表诊断</div>`;
+  }
+
+}
+
+function withCitations(answer){
+  return escapeText(answer || "").replace(/\[(\d{1,3})\]/g,
+    '<sup><a class="citation-link" href="#evidence-$1" data-evidence="$1" aria-label="查看证据 $1">[$1]</a></sup>');
+}
+
+function escapeText(text){
+  return String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+
+function referenceLinks(numbers){
+  return (numbers || []).map(n => '<a href="#evidence-' + Number(n) + '" data-evidence="' + Number(n) + '">[' + Number(n) + ']</a>').join(' ');
+}
+
+function sourceLinks(numbers, evidence){
+  return (numbers || []).map(n => {
+    const e = evidence[n-1] || {};
+    const label = escapeText(e.source || '资料来源');
+    return e.source_url?.startsWith('https://')
+      ? '<a href="' + escapeText(e.source_url) + '" target="_blank" rel="noopener noreferrer">' + label + ' ↗</a>'
+      : '<span>' + label + '</span>';
+  }).join('<br>');
+}
+
+function renderMedicationTable(products, evidence){
+  return '<div class="table-scroll"><table class="medical-table"><caption>说明书用药资料</caption>' +
+    '<thead><tr><th>药品名称（品牌 / 通用名）</th><th>生产企业</th><th>规格 / 剂型</th><th>年龄 / 人群与具体用法用量</th><th>来源依据</th><th>说明书来源</th></tr></thead><tbody>' +
+    products.map(p => '<tr><td><strong>' + escapeText(p.brand) + '</strong><br>' + escapeText(p.drug) +
+      (p.indication ? '<p class="hint">' + escapeText(p.indication) + '</p>' : '') +
+      '</td><td>' + escapeText(p.manufacturer) + '</td><td>' + escapeText(p.specification) +
+      '</td><td>' + (p.doses.length ? p.doses.map(d => '<div class="dose-band"><strong>' + escapeText(d.group) +
+      '</strong><br>' + escapeText(d.text) + ' ' + referenceLinks(d.evidence_numbers) + '</div>').join('') :
+      '本次资料未提供已核验用量') +
+      '</td><td>' + referenceLinks(p.evidence_numbers) + '</td><td>' +
+      sourceLinks(p.evidence_numbers, evidence) + (p.version ? '<p class="hint">' + escapeText(p.version) + '</p>' : '') +
+      '</td></tr>').join('') + '</tbody></table></div>';
+}
+
+function renderInfoTable(r){
+  if (r.medication_tables?.length){
+    $("info-table").innerHTML = '<div class="table-scroll"><table class="medical-table"><thead><tr>' +
+      '<th>引用</th><th>来源</th><th>具体药品</th><th>生产企业</th><th>关键结论</th><th>剂量 / 用法</th><th>禁忌 / 注意</th></tr></thead><tbody>' +
+      (r.evidence || []).map((e,i) => {
+        const products = r.medication_tables.filter(p => p.evidence_numbers.includes(i+1));
+        if (!products.length) return '';
+        return '<tr><td>' + referenceLinks([i+1]) + '</td><td>' + sourceLinks([i+1],r.evidence) +
+          '</td><td>' + products.map(p => escapeText(p.brand + '（' + p.drug + '）')).join('<br>') +
+          '</td><td>' + products.map(p => escapeText(p.field_evidence?.['生产企业']?.includes(i+1) ? p.manufacturer : '本条来源未载明')).join('<br>') +
+          '</td><td>' + products.map(p => escapeText(p.field_evidence?.['适用范围']?.includes(i+1) ? p.indication : '具体产品对应关系，详见来源')).join('<br>') +
+          '</td><td>' + products.flatMap(p => p.doses.filter(d => d.evidence_numbers.includes(i+1)).map(d => escapeText(d.group + ' · ' + d.text))).join('<br>') +
+          '</td><td>' + products.map(p => escapeText(p.field_evidence?.['注意事项']?.includes(i+1) ? p.precautions : '本条来源未载明')).join('<br>') + '</td></tr>';
+      }).join('') + '</tbody></table></div>';
+    return;
+  }
+  const rows = r.info_table?.rows || [];
+  $("info-table").innerHTML = rows.length
+    ? `<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;text-align:left"><thead><tr><th scope="col">信息项</th><th scope="col">提取内容</th><th scope="col">出处</th></tr></thead><tbody>${rows.map(row => `<tr><th scope="row" style="padding:12px 8px;border-bottom:1px solid var(--line)">${escapeText(row.field)}</th><td style="padding:12px 8px;border-bottom:1px solid var(--line)">${escapeText(row.value)}</td><td style="padding:12px 8px;border-bottom:1px solid var(--line)">${(row.evidence_numbers||[]).map(n => `<a href="#evidence-${Number(n)}">[${Number(n)}]</a>`).join(" ")}</td></tr>`).join("")}</tbody></table></div>`
+    : `<div class="hint">本次没有可提取的、带来源的事实信息。</div>`;
+}
+
+function renderEvidence(r){
+  const ev = r.evidence || [];
+  if(!ev.length){
+    $("evidence").innerHTML = `<div class="hint">本次没有可用证据片段（对应 ${escapeText(r.status)} 状态，系统按规则拒答而非编造）。</div>`;
+    return;
+  }
+  $("evidence").innerHTML = ev.map((e, i) => {
+    const txt = escapeText(e.text || "");
+    const label = escapeText(e.source || e.doc_id || "-");
+    const source = e.source_url?.startsWith("https://")
+      ? `<a class="ev-src" href="${escapeText(e.source_url)}" target="_blank" rel="noopener noreferrer">${label}</a>`
+      : `<span class="ev-src">${label}</span>`;
+    return `<div class="ev" id="evidence-${i+1}" tabindex="-1">
+      <div class="ev-top">
+        <span class="ev-no">${i+1}</span>
+        ${source}
+        <span class="ev-sec">· ${escapeText(e.section || "正文")}${e.dept ? " · " + escapeText(e.dept) : ""}</span>
+        ${e.score == null ? "" : `<span class="ev-score">相似度 ${e.score.toFixed(4)}</span>`}
+      </div>
+      <details><summary class="ev-sum">展开原文</summary>
+        <div class="ev-text">${txt.replace(/\n/g, "<br>")}</div>
+      </details>
+    </div>`;
+  }).join("");
+}
+
+async function ask(){
+  const q = $("q").value.trim();
+  const btn = $("send");
+  if(!q || btn.disabled) return;
+  btn.disabled = true; btn.innerHTML = `<span class="spin"></span>检索中`;
+  $("clear").disabled = true;
+  $("ans-head").innerHTML = `<span class="hint">正在检索并生成…</span>`;
+  $("answer").textContent = "";
+  $("info-table").textContent = "正在生成…";
+  try{
+    const response = await fetch("/ask", {
+      method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({question:q, session_id:"web"})
+    });
+    if (!response.ok) throw new Error("请求未完成，请稍后重试。");
+    const r = await response.json();
+    renderAnswer(r); renderInfoTable(r); renderEvidence(r); renderTiming(r.timings || {});
+  }catch(err){
+    $("ans-head").innerHTML = `<span class="tag api_error">请求失败</span>`;
+    $("answer").textContent = String(err);
+    $("info-table").textContent = "请求失败，未生成临时表。";
+  }finally{
+    btn.disabled = false; btn.innerHTML = '提问 <span aria-hidden="true">↗</span>';
+    $("clear").disabled = false;
+  }
+}
+
+/* ---------------- 知识库 ---------------- */
+async function loadKb(){
+  try{
+    const s = await (await fetch("/admin/stats")).json();
+    const c = s.collection || {}, cor = s.corpus || {}, src = s.sources || {};
+    $("kb-grid").innerHTML = [
+      ["向量块", fmt(c.count)],
+      ["集合维度", fmt(c.dim)],
+      ["距离度量", fmt(c.distance)],
+      ["语料文件", fmt(src.documents ?? cor.corpus_files)],
+      ["FAQ 卡片", fmt(src.faq_cards ?? s.generated?.faq_cards)],
+      ["可检索数据", fmt(s.total_data)],
+    ].map(([k,v]) => `<div class="kpi"><div class="n">${v}</div><div class="k">${k}</div></div>`).join("");
+    const kinds = Object.entries(s.by_kind || {}).sort((a,b) => b[1]-a[1]).slice(0,8);
+    $("kb-break").innerHTML = kinds.map(([k,v]) => `<span class="pill">${k} <b>${v}</b></span>`).join("");
+  }catch(err){
+    $("kb-grid").innerHTML = `<div class="kpi"><div class="n">—</div><div class="k">统计不可用</div></div>`;
+  }
+}
+
+async function loadBackup(){
+  try{
+    const b = await (await fetch("/admin/backup/status")).json();
+    $("backup").innerHTML = `<div class="statusbar">
+      <span>${dot(b.dry_run ? "warn" : "on")}${b.dry_run ? "DRY_RUN（只打包不推送）" : "已启用推送"}</span>
+      <span>上次：${b.at || "未执行"}</span>
+      <span>结果：${b.status || "—"}</span>
+      <span>包：${b.package || "—"}</span>
+      <span>敏感命中：${fmt(b.sensitive_hits)}</span>
+    </div>`;
+  }catch(err){
+    $("backup").innerHTML = `<div class="hint">备份状态不可用：${err.message}</div>`;
+  }
+}
+
+/* ---------------- 管理动作 ---------------- */
+async function post(path, label){
+  const out = $("admin-out");
+  out.innerHTML = `<pre>执行中：${label}…</pre>`;
+  try{
+    const r = await (await fetch(path, {method:"POST"})).json();
+    out.innerHTML = `<pre>${escapeText(JSON.stringify(r, null, 1))}</pre>`;
+    return r;
+  }catch(err){
+    out.innerHTML = `<pre>失败：${escapeText(err.message)}</pre>`;
+  }
+}
+
+/* ---------------- 事件 ---------------- */
+$("send").onclick = ask;
+$("start-question").onclick = () => $("q").focus();
+$("q").addEventListener("keydown", e => { if(e.key === "Enter" && !e.isComposing) ask(); });
+document.addEventListener("click", event => {
+  const link = event.target.closest("[data-evidence]");
+  if (!link) return;
+  event.preventDefault();
+  const item = $("evidence-" + link.dataset.evidence);
+  if (!item) return;
+  item.querySelector("details").open = true;
+  item.focus();
+  item.scrollIntoView({block:"nearest"});
+});
+$("clear").onclick = () => {
+  $("q").value = ""; $("answer").textContent = "";
+  $("info-table").textContent = "回答后生成。";
+  $("ans-head").innerHTML = `<span class="hint">已清空，可重新提问。</span>`;
+  $("evidence").innerHTML = `<div class="hint">回答后显示检索到的片段、来源与相似度。</div>`;
+  $("timing").innerHTML = `<div class="hint">回答后显示 embed / search / llm / verify 四段耗时。</div>`;
+  $("admin-out").innerHTML = "";
+};
+$("btn-sync").onclick = async () => { await post("/admin/kb/sync", "同步知识库"); loadKb(); };
+$("btn-regress").onclick = () => post("/admin/regression", "演示用例回归");
+$("btn-eval").onclick = () => post("/admin/eval?run=true", "检索评测");
+$("btn-logs").onclick = async () => {
+  try{
+    const r = await (await fetch("/admin/logs?limit=20")).json();
+    $("admin-out").innerHTML = `<pre>${escapeText(JSON.stringify(r, null, 1))}</pre>`;
+  }catch(err){ $("admin-out").innerHTML = `<pre>${escapeText(err.message)}</pre>`; }
+};
+
+/* ---------------- 启动 ---------------- */
+let currentPanel;
+function showPanel(){
+  const panels = ["ask", "library", "system"];
+  const requested = location.hash.slice(1);
+  const panel = panels.includes(requested) ? requested : "ask";
+  if (currentPanel === panel) return;
+  currentPanel = panel;
+  panels.forEach(name => { $("panel-" + name).hidden = name !== panel; });
+  document.querySelectorAll(".main-nav [data-panel]").forEach(link => {
+    if (link.dataset.panel === panel) link.setAttribute("aria-current", "page");
+    else link.removeAttribute("aria-current");
+  });
+  if (panel === "system") { loadHealth(); loadKb(); loadBackup(); }
+  window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", showPanel);
+showPanel();
+loadCases();
+setInterval(() => { if (currentPanel === "system") loadHealth(); }, 20000);
+
+if("serviceWorker" in navigator){
+  window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "医药向量 RAG 问答系统 · 方案 B",
+  "short_name": "医药问答B",
+  "description": "本地 0.6B 嵌入 + Qdrant 混合检索 + 在线生成 + 逐句引用校验",
+  "lang": "zh-CN",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f7f9",
+  "theme_color": "#0F6E56",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "提问", "url": "/#ask" },
+    { "name": "移动端", "url": "/mobile" }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "corpus_files": 2326,
+ "product_labels": 6,
+ "labeled_diseases": 14,
+ "diseases": 139,
+ "drugs": 319,
+ "symptoms": 498,
+ "checks": 280,
+ "interactions": 26,
+ "faq_cards": 4774,
+ "faq_files": 956,
+ "entities": 1411,
+ "eval_rows": 412,
+ "additional_conditions": 100,
+ "condition_directory_entries": 246
+}
